@@ -1,0 +1,2567 @@
+{
+  "TH": {
+    "dishes": [
+      {
+        "n": "Pad thai",
+        "d": "Stir-fried rice noodles with egg, peanuts, and tamarind, usually with shrimp or chicken."
+      },
+      {
+        "n": "Green curry",
+        "d": "Coconut curry with Thai basil, green chilies, and meat or vegetables."
+      },
+      {
+        "n": "Som tam",
+        "d": "Spicy green papaya salad with lime, chili, and peanuts."
+      },
+      {
+        "n": "Mango sticky rice",
+        "d": "Sweet sticky rice with fresh mango and coconut cream."
+      }
+    ],
+    "veg": "Easy in cities and tourist areas. Ask for no fish sauce, which is in many savory dishes.",
+    "breakfast": "Rice soup (khao tom or jok, a savory congee), or grab-and-go pa-thong-ko (fried dough) with warm soy milk.",
+    "drink": "Thai iced tea (cha yen) and fresh coconut; Singha and Chang beer, and cheap Sang Som rum.",
+    "cities": {
+      "phuket": {
+        "name": "Phuket",
+        "note": "Phuket Town is a UNESCO City of Gastronomy, where southern Thai cooking meets Hokkien Chinese roots - milder and more braised than Bangkok street food, plus Andaman seafood.",
+        "dishes": [
+          {
+            "n": "Mee Hokkien",
+            "d": "Phuket-style stir-fried yellow noodles in a rich, savory gravy."
+          },
+          {
+            "n": "Moo hong",
+            "d": "Pork belly braised soft in soy, garlic, and black pepper, a Hokkien-Phuket classic."
+          },
+          {
+            "n": "Oh aew",
+            "d": "A local shaved-ice dessert set with banana-flour jelly and red beans."
+          },
+          {
+            "n": "Andaman seafood",
+            "d": "Grilled prawns, crab, and whole fish, best at the Rawai and Nai Harn seafood spots."
+          }
+        ]
+      },
+      "krabi": {
+        "name": "Krabi",
+        "note": "Southern Thai cooking - hotter, with turmeric and shrimp paste - plus fresh Andaman seafood at Ao Nang and the Krabi Town night market.",
+        "dishes": [
+          {
+            "n": "Gaeng tai pla",
+            "d": "A pungent, fiery southern curry of fish and vegetables."
+          },
+          {
+            "n": "Khao yam",
+            "d": "A refreshing southern rice salad with herbs, toasted coconut, and a fish-based dressing."
+          },
+          {
+            "n": "Grilled seafood",
+            "d": "Prawns, squid, and whole fish from the Ao Nang and town markets."
+          },
+          {
+            "n": "Roti",
+            "d": "Southern Muslim flatbread, savory with curry or sweet with banana and condensed milk."
+          }
+        ]
+      }
+    }
+  },
+  "VN": {
+    "dishes": [
+      {
+        "n": "Pho",
+        "d": "Rice-noodle soup in a slow-simmered beef or chicken broth with herbs."
+      },
+      {
+        "n": "Banh mi",
+        "d": "Baguette sandwich with pate, pickled vegetables, herbs, and meat."
+      },
+      {
+        "n": "Bun cha",
+        "d": "Grilled pork with rice noodles, herbs, and a dipping sauce."
+      },
+      {
+        "n": "Fresh spring rolls",
+        "d": "Rice paper rolls with shrimp, pork, herbs, and noodles, served cold."
+      }
+    ],
+    "veg": "Doable in cities, harder in small towns. Broths and dipping sauces often contain fish or shrimp.",
+    "breakfast": "A bowl of pho or a banh mi, or xoi (sticky rice), with strong iced coffee.",
+    "drink": "Strong iced coffee (ca phe sua da) and egg coffee; fresh bia hoi draft beer on street corners.",
+    "cities": {
+      "da nang": {
+        "name": "Da Nang",
+        "note": "Central Vietnamese food, distinct from Hanoi and Saigon: bolder, turmeric-and-chili flavors, tied to nearby Hoi An and Hue.",
+        "dishes": [
+          {
+            "n": "Mi Quang",
+            "d": "Turmeric-yellow noodles with just a little broth, pork and shrimp, herbs, peanuts, and a rice cracker."
+          },
+          {
+            "n": "Banh xeo",
+            "d": "Crispy rice-flour crepes with shrimp and pork, wrapped in rice paper with herbs."
+          },
+          {
+            "n": "Bun cha ca",
+            "d": "Fish-cake noodle soup in a clear, tangy broth, a Da Nang staple."
+          },
+          {
+            "n": "Banh trang cuon thit heo",
+            "d": "Rice-paper rolls of boiled pork belly, greens, and herbs with a fermented dipping sauce."
+          },
+          {
+            "n": "Cao lau",
+            "d": "Hoi An's chewy pork-and-noodle dish, worth the short trip south."
+          }
+        ]
+      }
+    }
+  },
+  "KH": {
+    "dishes": [
+      {
+        "n": "Fish amok",
+        "d": "Steamed fish in a coconut curry mousse with lemongrass and kaffir lime."
+      },
+      {
+        "n": "Lok lak",
+        "d": "Stir-fried marinated beef served over lettuce with a lime-pepper dip."
+      },
+      {
+        "n": "Nom banh chok",
+        "d": "Rice noodles topped with a green fish curry and fresh vegetables."
+      }
+    ],
+    "veg": "Limited outside tourist spots. Many dishes use fish paste (prahok), so ask.",
+    "breakfast": "Rice porridge (bobor) or kuy teav, a pork-and-noodle soup.",
+    "drink": "Iced coffee and sugarcane juice; Angkor and Cambodia lagers."
+  },
+  "ID": {
+    "dishes": [
+      {
+        "n": "Nasi goreng",
+        "d": "Fried rice with sweet soy sauce, often topped with a fried egg."
+      },
+      {
+        "n": "Satay",
+        "d": "Grilled meat skewers with a peanut or soy dipping sauce."
+      },
+      {
+        "n": "Rendang",
+        "d": "Beef slow-cooked in coconut milk and spices until dark and tender."
+      },
+      {
+        "n": "Gado-gado",
+        "d": "Vegetable and egg salad in a warm peanut sauce."
+      }
+    ],
+    "veg": "Manageable. Tofu and tempeh are everywhere, but check that dishes are free of shrimp paste.",
+    "breakfast": "Nasi goreng (fried rice) or bubur ayam, a chicken rice porridge; nasi uduk on the go.",
+    "drink": "Kopi (often kopi tubruk) and young coconut; Bintang beer, with a cocktail scene in Bali.",
+    "cities": {
+      "yogyakarta": {
+        "name": "Yogyakarta",
+        "note": "Javanese food is sweet and rich - Yogyakarta's icon is gudeg, a sweet jackfruit stew eaten from breakfast on.",
+        "dishes": [
+          {
+            "n": "Gudeg",
+            "d": "Young jackfruit slow-stewed in palm sugar and coconut milk, the city's signature."
+          },
+          {
+            "n": "Ayam goreng",
+            "d": "Javanese fried chicken, first simmered in spices."
+          },
+          {
+            "n": "Sate klathak",
+            "d": "Goat satay grilled on metal bicycle spokes over charcoal."
+          },
+          {
+            "n": "Bakpia",
+            "d": "Small mung-bean-filled pastries, the classic edible souvenir."
+          },
+          {
+            "n": "Wedang ronde",
+            "d": "A warm ginger drink with chewy glutinous-rice balls."
+          }
+        ]
+      }
+    }
+  },
+  "MY": {
+    "dishes": [
+      {
+        "n": "Nasi lemak",
+        "d": "Coconut rice with sambal, peanuts, anchovies, and egg."
+      },
+      {
+        "n": "Char kway teow",
+        "d": "Flat rice noodles stir-fried with prawns, egg, and bean sprouts."
+      },
+      {
+        "n": "Laksa",
+        "d": "Spicy noodle soup in a coconut or tamarind broth."
+      },
+      {
+        "n": "Roti canai",
+        "d": "Flaky flatbread served with a lentil or fish curry for dipping."
+      }
+    ],
+    "veg": "Fairly easy. Indian and Chinese vegetarian food is common, especially near temples.",
+    "breakfast": "Nasi lemak (coconut rice with sambal, egg, and anchovies), roti canai with dhal, or kaya toast.",
+    "drink": "Teh tarik (pulled milk tea) and kopi; alcohol is available but pricier here.",
+    "cities": {
+      "george town": {
+        "name": "George Town",
+        "note": "Malaysia's street-food capital and a UNESCO city where Malay, Chinese, and Indian cooking collide. The real dining rooms are the hawker centers and old kopitiam coffee shops.",
+        "dishes": [
+          {
+            "n": "Char kway teow",
+            "d": "Flat rice noodles seared in a hot wok with prawns, cockles, egg, and Chinese sausage."
+          },
+          {
+            "n": "Penang assam laksa",
+            "d": "Tamarind-sour fish noodle soup with mackerel, mint, and pineapple; the island's signature."
+          },
+          {
+            "n": "Nasi kandar",
+            "d": "Rice topped with a mix of curries, an Indian-Muslim Penang institution served all day."
+          },
+          {
+            "n": "Hokkien mee",
+            "d": "Penang prawn mee: yellow noodles in a deep, dark prawn-and-pork broth."
+          },
+          {
+            "n": "Cendol",
+            "d": "Shaved ice with green rice-flour jelly, coconut milk, and palm sugar, to cool off."
+          }
+        ]
+      },
+      "kuala lumpur": {
+        "name": "Kuala Lumpur",
+        "note": "A nonstop mix of Malay, Chinese, and Indian cooking. Jalan Alor's street-food row and the all-night mamak stalls are where the city eats.",
+        "dishes": [
+          {
+            "n": "Nasi lemak",
+            "d": "Coconut rice with sambal, fried anchovies, peanuts, and egg; the national dish, eaten any time."
+          },
+          {
+            "n": "KL Hokkien mee",
+            "d": "Thick yellow noodles braised in dark soy with pork and crispy lard, different from Penang's."
+          },
+          {
+            "n": "Roti canai",
+            "d": "Flaky griddled flatbread with dhal or curry, the mamak-stall staple."
+          },
+          {
+            "n": "Satay",
+            "d": "Skewers of grilled marinated meat with a rich peanut sauce."
+          },
+          {
+            "n": "Bak kut teh",
+            "d": "Herbal pork-rib soup simmered with garlic and spices, from nearby Klang."
+          }
+        ]
+      }
+    }
+  },
+  "SG": {
+    "dishes": [
+      {
+        "n": "Hainanese chicken rice",
+        "d": "Poached chicken with rice cooked in the broth and a chili-ginger sauce."
+      },
+      {
+        "n": "Chili crab",
+        "d": "Whole crab in a sweet, spicy tomato-and-egg gravy."
+      },
+      {
+        "n": "Laksa",
+        "d": "Spicy coconut noodle soup with prawns and fish cake."
+      },
+      {
+        "n": "Kaya toast",
+        "d": "Toast with coconut-egg jam and butter, a classic breakfast."
+      }
+    ],
+    "veg": "Easy. Hawker centers have dedicated vegetarian stalls and plenty of Indian options.",
+    "breakfast": "Kaya toast with soft-boiled eggs and a strong local coffee (kopi); or nasi lemak.",
+    "drink": "Kopi and teh at the kopitiams; Tiger beer and the original Singapore Sling.",
+    "cities": {
+      "singapore": {
+        "name": "Singapore",
+        "note": "A hawker-center paradise where Chinese, Malay, and Indian food meet and become a cuisine of their own.",
+        "dishes": [
+          {
+            "n": "Hainanese chicken rice",
+            "d": "Poached chicken with fragrant oiled rice, the national dish."
+          },
+          {
+            "n": "Chilli crab",
+            "d": "Crab stir-fried in a sweet-spicy tomato-chili gravy, mopped up with buns."
+          },
+          {
+            "n": "Laksa",
+            "d": "Coconut-curry noodle soup, Katong style with cut-up noodles."
+          },
+          {
+            "n": "Char kway teow",
+            "d": "Wok-fried flat noodles with cockles and Chinese sausage."
+          },
+          {
+            "n": "Kaya toast",
+            "d": "Coconut-jam toast with soft eggs and kopi, the breakfast set."
+          }
+        ]
+      }
+    }
+  },
+  "PH": {
+    "dishes": [
+      {
+        "n": "Adobo",
+        "d": "Meat braised in soy sauce, vinegar, garlic, and bay leaf."
+      },
+      {
+        "n": "Sinigang",
+        "d": "Sour tamarind soup with pork or shrimp and vegetables."
+      },
+      {
+        "n": "Lechon",
+        "d": "Whole roast pig with crisp skin, a fiesta centerpiece."
+      },
+      {
+        "n": "Halo-halo",
+        "d": "Shaved-ice dessert with sweet beans, fruit, jelly, and milk."
+      }
+    ],
+    "veg": "Harder here. The food is very meat- and seafood-focused, though cities have some options.",
+    "breakfast": "A 'silog' plate: garlic fried rice, a fried egg, and cured meat (tapsilog, longsilog), plus pandesal rolls.",
+    "drink": "San Miguel beer, Tanduay rum, and strong barako coffee; sweet halo-halo to cool off.",
+    "cities": {
+      "manila": {
+        "name": "Manila",
+        "note": "Filipino comfort food at full volume - sweet, salty, and sour flavors and a legendary sweet tooth - with Binondo as the Chinatown food trail.",
+        "dishes": [
+          {
+            "n": "Adobo",
+            "d": "Meat braised in soy, vinegar, and garlic, the national dish."
+          },
+          {
+            "n": "Sinigang",
+            "d": "A sour tamarind soup with pork or seafood."
+          },
+          {
+            "n": "Lechon",
+            "d": "Whole spit-roasted pig with shatteringly crisp skin."
+          },
+          {
+            "n": "Sisig",
+            "d": "Sizzling chopped pork with onion, chili, and calamansi."
+          },
+          {
+            "n": "Halo-halo",
+            "d": "Shaved ice piled with beans, jellies, ube, and leche flan."
+          }
+        ]
+      },
+      "cebu": {
+        "name": "Cebu",
+        "note": "The lechon capital of the Philippines - Cebuano roast pig is famous nationwide - plus fresh seafood and dried mangoes.",
+        "dishes": [
+          {
+            "n": "Cebu lechon",
+            "d": "The crispiest, most-seasoned roast pig in the country."
+          },
+          {
+            "n": "Puso",
+            "d": "Rice steamed in woven coconut-leaf pouches, eaten with grilled meat."
+          },
+          {
+            "n": "Sutukil",
+            "d": "A market spread of sugba (grill), tula (soup), and kilaw (ceviche)."
+          },
+          {
+            "n": "Dried mangoes",
+            "d": "The region's famous sweet-tart snack."
+          }
+        ]
+      },
+      "siargao": {
+        "name": "Siargao",
+        "note": "Island food is simple and fresh - grilled seafood, coconut, and kinilaw straight off the boat.",
+        "dishes": [
+          {
+            "n": "Kinilaw",
+            "d": "Raw fish cured in vinegar and coconut, the local ceviche."
+          },
+          {
+            "n": "Grilled seafood",
+            "d": "The daily catch cooked over coals."
+          },
+          {
+            "n": "Kanduli soup",
+            "d": "A tangy local catfish soup."
+          },
+          {
+            "n": "Fresh coconut & tuba",
+            "d": "Young coconut, and tuba, the local palm wine."
+          }
+        ]
+      }
+    }
+  },
+  "JP": {
+    "dishes": [
+      {
+        "n": "Sushi",
+        "d": "Vinegared rice with raw fish or seafood."
+      },
+      {
+        "n": "Ramen",
+        "d": "Wheat noodles in a rich broth, often pork or miso, with toppings."
+      },
+      {
+        "n": "Tempura",
+        "d": "Seafood and vegetables in a light, crisp batter."
+      },
+      {
+        "n": "Okonomiyaki",
+        "d": "Savory cabbage pancake with sauce, often with pork or seafood."
+      }
+    ],
+    "veg": "Trickier than it looks. Many broths and sauces use fish stock (dashi), even in vegetable dishes.",
+    "breakfast": "Rice, miso soup, grilled fish, natto, and pickles; or a simple tamago (egg) sandwich.",
+    "drink": "Sake, shochu, and whisky highballs; matcha and superb convenience-store coffee."
+  },
+  "KR": {
+    "dishes": [
+      {
+        "n": "Bibimbap",
+        "d": "Rice bowl topped with vegetables, egg, and gochujang chili paste."
+      },
+      {
+        "n": "Korean BBQ",
+        "d": "Meat grilled at the table, wrapped in lettuce with sides."
+      },
+      {
+        "n": "Kimchi jjigae",
+        "d": "Hearty stew of aged kimchi, pork, and tofu."
+      },
+      {
+        "n": "Tteokbokki",
+        "d": "Chewy rice cakes in a sweet, spicy sauce."
+      }
+    ],
+    "veg": "Getting easier in Seoul. Watch for anchovy or beef stock in soups and side dishes.",
+    "breakfast": "Rice, a soup, and small banchan side dishes; toast from a street stall on busy mornings.",
+    "drink": "Soju is the national spirit, alongside makgeolli rice wine and a big cafe culture.",
+    "cities": {
+      "seoul": {
+        "name": "Seoul",
+        "note": "Korea's food capital - sizzling barbecue, bubbling stews, and endless banchan - plus the street-food markets of Gwangjang and Myeongdong.",
+        "dishes": [
+          {
+            "n": "Korean BBQ",
+            "d": "Samgyeopsal (pork belly) and galbi grilled at your table."
+          },
+          {
+            "n": "Bibimbap",
+            "d": "Rice topped with vegetables, egg, and gochujang, mixed together."
+          },
+          {
+            "n": "Tteokbokki",
+            "d": "Chewy rice cakes in a sweet-spicy red sauce, the classic street snack."
+          },
+          {
+            "n": "Kimchi jjigae",
+            "d": "A sour, spicy stew of aged kimchi and pork."
+          },
+          {
+            "n": "Chimaek",
+            "d": "Korean fried chicken with beer, a national obsession."
+          }
+        ]
+      },
+      "busan": {
+        "name": "Busan",
+        "note": "A port city, so seafood rules - raw fish (hoe) at Jagalchi - plus dishes born in Busan like dwaeji gukbap and milmyeon.",
+        "dishes": [
+          {
+            "n": "Dwaeji gukbap",
+            "d": "Pork-and-rice soup, the Busan signature."
+          },
+          {
+            "n": "Milmyeon",
+            "d": "Cold wheat noodles in an icy broth, a Busan invention."
+          },
+          {
+            "n": "Hoe",
+            "d": "Korean-style raw fish, freshest at Jagalchi Market."
+          },
+          {
+            "n": "Ssiat hotteok",
+            "d": "A Busan street pancake stuffed with seeds and syrup."
+          },
+          {
+            "n": "Eomuk",
+            "d": "Fish-cake skewers served in hot broth."
+          }
+        ]
+      }
+    }
+  },
+  "CN": {
+    "dishes": [
+      {
+        "n": "Dumplings",
+        "d": "Filled dough parcels, steamed, boiled, or pan-fried."
+      },
+      {
+        "n": "Peking duck",
+        "d": "Roast duck with crisp skin, served with pancakes and hoisin."
+      },
+      {
+        "n": "Mapo tofu",
+        "d": "Tofu in a spicy, numbing Sichuan sauce with minced meat."
+      },
+      {
+        "n": "Hot pot",
+        "d": "Simmering broth at the table for cooking meat and vegetables."
+      }
+    ],
+    "veg": "Possible but ask carefully. Many vegetable dishes are cooked with meat stock or lard.",
+    "breakfast": "Congee (rice porridge) with youtiao (fried dough) and soy milk, or steamed baozi buns and noodles.",
+    "drink": "Tea is central; baijiu is the fierce national spirit and Tsingtao the classic beer."
+  },
+  "IN": {
+    "dishes": [
+      {
+        "n": "Butter chicken",
+        "d": "Chicken in a mild, creamy tomato-and-butter sauce."
+      },
+      {
+        "n": "Biryani",
+        "d": "Fragrant layered rice with spiced meat or vegetables."
+      },
+      {
+        "n": "Masala dosa",
+        "d": "Crisp rice-and-lentil crepe filled with spiced potato."
+      },
+      {
+        "n": "Chaat",
+        "d": "Savory street snacks with crunch, chutneys, and yogurt."
+      }
+    ],
+    "veg": "Very easy. Vegetarian food is everywhere and usually marked. Vegan is harder, since dairy is common.",
+    "breakfast": "Regional: idli, dosa, or vada with chutney in the south; paratha or poha in the north; chai everywhere.",
+    "drink": "Masala chai everywhere, plus lassi and fresh lime soda. Alcohol rules vary by state.",
+    "cities": {
+      "goa": {
+        "name": "Goa",
+        "note": "A Konkani-Portuguese hybrid unlike anywhere else in India - coconut, vinegar, and pork, with plenty of seafood and beach shacks.",
+        "dishes": [
+          {
+            "n": "Fish curry rice",
+            "d": "The everyday coconut-and-tamarind fish curry over rice."
+          },
+          {
+            "n": "Pork vindaloo",
+            "d": "Fiery vinegar-and-garlic pork, from the Portuguese vinha d'alhos."
+          },
+          {
+            "n": "Prawn balchao",
+            "d": "A tangy, spicy pickled-prawn dish."
+          },
+          {
+            "n": "Bebinca",
+            "d": "A layered egg-and-coconut dessert."
+          },
+          {
+            "n": "Feni",
+            "d": "The local cashew or coconut spirit."
+          }
+        ]
+      },
+      "rishikesh": {
+        "name": "Rishikesh",
+        "note": "A holy city on the Ganges, so it's strictly vegetarian and alcohol-free - pure-veg thalis, chaat, and traveler cafe fare.",
+        "dishes": [
+          {
+            "n": "Sattvic thali",
+            "d": "A simple, wholesome all-vegetarian plate."
+          },
+          {
+            "n": "Chole bhature",
+            "d": "Spiced chickpeas with a puffy fried bread, a North Indian breakfast."
+          },
+          {
+            "n": "Chaat",
+            "d": "Tangy street snacks like aloo tikki and gol gappe."
+          },
+          {
+            "n": "Ganga-view cafe food",
+            "d": "Banana pancakes and healthy bowls for the yoga crowd."
+          },
+          {
+            "n": "Lassi & masala chai",
+            "d": "Thick yogurt drinks and spiced tea."
+          }
+        ]
+      }
+    }
+  },
+  "LK": {
+    "dishes": [
+      {
+        "n": "Rice and curry",
+        "d": "Rice with several small curries of vegetables, lentils, and meat or fish."
+      },
+      {
+        "n": "Hoppers",
+        "d": "Bowl-shaped fermented rice pancakes, often with an egg in the center."
+      },
+      {
+        "n": "Kottu",
+        "d": "Chopped flatbread stir-fried with vegetables, egg, and meat."
+      },
+      {
+        "n": "Pol sambol",
+        "d": "Grated coconut relish with chili, lime, and onion."
+      }
+    ],
+    "veg": "Easy. Rice and curry usually includes plenty of vegetable and lentil dishes.",
+    "breakfast": "Hoppers (bowl-shaped rice pancakes) with egg, string hoppers, or kiribath (milk rice) with sambol.",
+    "drink": "Ceylon tea, of course, plus king-coconut water and arrack (coconut spirit).",
+    "cities": {
+      "colombo": {
+        "name": "Colombo",
+        "note": "Sri Lankan food is fiery and coconut-rich, quite distinct from Indian - rice and curry, hoppers, and short eats, with a lively street scene.",
+        "dishes": [
+          {
+            "n": "Rice & curry",
+            "d": "A spread of curries, sambols, and dhal heaped around rice."
+          },
+          {
+            "n": "Hoppers",
+            "d": "Bowl-shaped fermented rice pancakes, often with an egg in the middle."
+          },
+          {
+            "n": "Kottu roti",
+            "d": "Chopped flatbread stir-fried with vegetables and egg, heard before it's seen."
+          },
+          {
+            "n": "Fish ambul thiyal",
+            "d": "A sour, dry fish curry preserved with goraka."
+          },
+          {
+            "n": "Pol sambol",
+            "d": "A fresh relish of grated coconut, chili, and lime."
+          }
+        ]
+      },
+      "ella": {
+        "name": "Ella",
+        "note": "Tea-country cooking in the hills - simple rice and curry, roadside short eats, and Ceylon tea straight from the estates.",
+        "dishes": [
+          {
+            "n": "Rice & curry",
+            "d": "The highland home-cooked spread of curries and sambols."
+          },
+          {
+            "n": "Kottu roti",
+            "d": "The ubiquitous chopped-flatbread stir-fry."
+          },
+          {
+            "n": "Ceylon tea",
+            "d": "Fresh from the surrounding plantations."
+          },
+          {
+            "n": "Curd & treacle",
+            "d": "Buffalo-milk curd with sweet kithul palm syrup."
+          }
+        ]
+      }
+    }
+  },
+  "NP": {
+    "dishes": [
+      {
+        "n": "Momo",
+        "d": "Steamed or fried dumplings filled with meat or vegetables."
+      },
+      {
+        "n": "Dal bhat",
+        "d": "Lentil soup over rice with vegetable sides, the everyday meal."
+      },
+      {
+        "n": "Sel roti",
+        "d": "Sweet, ring-shaped fried rice bread."
+      }
+    ],
+    "veg": "Easy. Dal bhat is naturally vegetarian and served everywhere.",
+    "breakfast": "Early milk tea, then a full daal bhaat; or chiura (beaten rice) with curd."
+  },
+  "BD": {
+    "dishes": [
+      {
+        "n": "Biryani",
+        "d": "Fragrant layered rice with spiced meat, a Dhaka specialty."
+      },
+      {
+        "n": "Ilish",
+        "d": "Hilsa fish, the national favorite, often in a mustard sauce."
+      },
+      {
+        "n": "Bhorta",
+        "d": "Mashed vegetables or fish with mustard oil, chili, and onion."
+      }
+    ],
+    "veg": "Doable with lentils and vegetable bhortas, but fish is central to most meals.",
+    "breakfast": "Paratha with egg or dal, or panta bhat (fermented rice); roti with vegetables."
+  },
+  "TR": {
+    "dishes": [
+      {
+        "n": "Kebab",
+        "d": "Grilled or roasted meat, from doner to skewered adana."
+      },
+      {
+        "n": "Meze",
+        "d": "A spread of small cold and hot starters to share."
+      },
+      {
+        "n": "Pide",
+        "d": "Boat-shaped flatbread topped with cheese, egg, or meat."
+      },
+      {
+        "n": "Baklava",
+        "d": "Layered pastry with nuts, soaked in syrup."
+      }
+    ],
+    "veg": "Fairly easy. Meze, lentil soup, and vegetable dishes are plentiful.",
+    "breakfast": "A big spread (kahvaltı): bread, cheeses, olives, tomato, cucumber, jam, honey, and eggs, with black tea.",
+    "drink": "Cay in tulip glasses and thick Turkish coffee; raki (anise spirit) and salty ayran.",
+    "cities": {
+      "antalya": {
+        "name": "Antalya",
+        "note": "Mediterranean Turkish food - grilled fish, mezes, and citrus - with the region's own piyaz and slow-roast tandir.",
+        "dishes": [
+          {
+            "n": "Meze spread",
+            "d": "An array of cold dips and starters to open a meal."
+          },
+          {
+            "n": "Grilled fish",
+            "d": "The day's Mediterranean catch."
+          },
+          {
+            "n": "Antalya piyaz",
+            "d": "A white-bean salad bound with tahini, the local version."
+          },
+          {
+            "n": "Tandir kebab",
+            "d": "Lamb slow-roasted in a pit oven until it falls apart."
+          },
+          {
+            "n": "Kunefe",
+            "d": "Shredded-pastry-and-cheese dessert soaked in syrup."
+          }
+        ]
+      },
+      "goreme": {
+        "name": "Goreme",
+        "note": "Central Anatolian home cooking, and the theatrical testi kebab - a stew cooked and cracked open in a clay pot.",
+        "dishes": [
+          {
+            "n": "Testi kebab",
+            "d": "Meat and vegetables slow-cooked in a sealed clay jug, broken open at the table."
+          },
+          {
+            "n": "Manti",
+            "d": "Tiny lamb dumplings under garlicky yogurt."
+          },
+          {
+            "n": "Gozleme",
+            "d": "Hand-rolled flatbread stuffed with cheese, potato, or greens."
+          },
+          {
+            "n": "Kuru fasulye",
+            "d": "The Anatolian staple stew of white beans."
+          },
+          {
+            "n": "Cappadocian wine",
+            "d": "Reds and whites from the region's volcanic-soil vineyards."
+          }
+        ]
+      }
+    }
+  },
+  "EG": {
+    "dishes": [
+      {
+        "n": "Koshari",
+        "d": "Rice, lentils, and pasta topped with tomato sauce and fried onions."
+      },
+      {
+        "n": "Ful medames",
+        "d": "Slow-cooked fava beans with olive oil, lemon, and cumin."
+      },
+      {
+        "n": "Molokhia",
+        "d": "Jute-leaf stew, thick and green, over rice."
+      },
+      {
+        "n": "Taameya",
+        "d": "Egyptian falafel made from fava beans."
+      }
+    ],
+    "veg": "Easy. Koshari, ful, and taameya are staples and naturally meat-free.",
+    "breakfast": "Ful medames (stewed fava beans) and ta'ameya (falafel) with flatbread and eggs.",
+    "drink": "Sweet black tea (shai) and hibiscus karkade; Stella beer where it's sold."
+  },
+  "MA": {
+    "dishes": [
+      {
+        "n": "Tagine",
+        "d": "Slow-cooked stew of meat or vegetables with fruit and spices."
+      },
+      {
+        "n": "Couscous",
+        "d": "Steamed semolina with a vegetable-and-meat stew, the Friday meal."
+      },
+      {
+        "n": "Pastilla",
+        "d": "Sweet-savory pie of poultry, almonds, and cinnamon in thin pastry."
+      },
+      {
+        "n": "Harira",
+        "d": "Tomato-and-lentil soup, often eaten to break the fast."
+      }
+    ],
+    "veg": "Doable. Vegetable tagines and couscous are common, but confirm the broth is meat-free.",
+    "breakfast": "Breads like msemen and baghrir with olive oil, honey, and jam, plus mint tea.",
+    "drink": "Sweet mint tea is the ritual drink, plus fresh orange juice; alcohol is limited."
+  },
+  "JO": {
+    "dishes": [
+      {
+        "n": "Mansaf",
+        "d": "Lamb cooked in fermented dried yogurt over rice, the national dish."
+      },
+      {
+        "n": "Falafel",
+        "d": "Fried chickpea patties, a breakfast and street staple."
+      },
+      {
+        "n": "Maqluba",
+        "d": "Upside-down pot of rice, meat, and fried vegetables."
+      }
+    ],
+    "veg": "Easy for vegetarians. Falafel, hummus, and mezze are everywhere.",
+    "breakfast": "Hummus, ful, falafel, and labneh with olive oil and bread."
+  },
+  "AE": {
+    "dishes": [
+      {
+        "n": "Shawarma",
+        "d": "Spit-roasted meat wrapped in flatbread with garlic sauce and pickles."
+      },
+      {
+        "n": "Machboos",
+        "d": "Spiced rice with meat or fish, the Gulf's signature dish."
+      },
+      {
+        "n": "Hummus",
+        "d": "Chickpea and tahini dip with olive oil."
+      },
+      {
+        "n": "Luqaimat",
+        "d": "Crisp fried dough balls in date syrup."
+      }
+    ],
+    "veg": "Easy in the cities, with huge Indian, Lebanese, and international choices.",
+    "breakfast": "Shakshuka and foul with breads, or balaleet (sweet vermicelli with egg), plus karak tea.",
+    "drink": "Karak tea and Arabic coffee (gahwa); alcohol only in licensed hotels and bars.",
+    "cities": {
+      "dubai": {
+        "name": "Dubai",
+        "note": "A global melting pot where you can eat anything, but the local threads are Emirati and Levantine - shawarma stands, Iranian bakeries, and saffron and dried lime.",
+        "dishes": [
+          {
+            "n": "Shawarma",
+            "d": "The spit-roasted meat wrap, Dubai's everyday street food."
+          },
+          {
+            "n": "Machboos",
+            "d": "Spiced rice with meat or fish, the Emirati and Gulf classic (kabsa)."
+          },
+          {
+            "n": "Al harees",
+            "d": "A slow-cooked wheat-and-meat porridge, especially at Ramadan."
+          },
+          {
+            "n": "Luqaimat",
+            "d": "Crisp little dumplings drizzled with date syrup."
+          },
+          {
+            "n": "Karak chai",
+            "d": "Strong, sweet spiced milk tea, drunk everywhere."
+          }
+        ]
+      }
+    }
+  },
+  "ZA": {
+    "dishes": [
+      {
+        "n": "Braai",
+        "d": "South African barbecue, a social event as much as a meal."
+      },
+      {
+        "n": "Bobotie",
+        "d": "Spiced minced meat baked under an egg custard topping."
+      },
+      {
+        "n": "Boerewors",
+        "d": "Coiled farmer's sausage, a braai staple."
+      },
+      {
+        "n": "Bunny chow",
+        "d": "A hollowed loaf of bread filled with curry."
+      }
+    ],
+    "veg": "Doable in cities like Cape Town, harder in small towns where meat dominates.",
+    "breakfast": "Mielie pap (maize porridge) with sides, or a cooked fry-up with boerewors and eggs.",
+    "drink": "Excellent Cape wine, rooibos tea, and Castle lager."
+  },
+  "KE": {
+    "dishes": [
+      {
+        "n": "Nyama choma",
+        "d": "Grilled meat, usually goat or beef, eaten with the hands."
+      },
+      {
+        "n": "Ugali",
+        "d": "Stiff maize porridge, the everyday staple, eaten with stews."
+      },
+      {
+        "n": "Sukuma wiki",
+        "d": "Collard greens sauteed with onion and tomato."
+      },
+      {
+        "n": "Pilau",
+        "d": "Spiced rice cooked with meat, of coastal Swahili origin."
+      }
+    ],
+    "veg": "Doable. Ugali with sukuma wiki and beans is a common meat-free plate.",
+    "breakfast": "Uji (millet or maize porridge) or mandazi (fried dough) with chai; sometimes chapati."
+  },
+  "NG": {
+    "dishes": [
+      {
+        "n": "Jollof rice",
+        "d": "Rice simmered in a spiced tomato-and-pepper sauce."
+      },
+      {
+        "n": "Suya",
+        "d": "Spicy grilled meat skewers coated in a peanut spice mix."
+      },
+      {
+        "n": "Egusi soup",
+        "d": "Melon-seed stew with leafy greens and meat or fish."
+      },
+      {
+        "n": "Pounded yam",
+        "d": "Smooth, stretchy yam dough eaten with soups."
+      }
+    ],
+    "veg": "Harder. Most soups and stews are built on meat or fish stock.",
+    "breakfast": "Akara (bean fritters) with pap (ogi), or bread with egg; yam and eggs."
+  },
+  "ET": {
+    "dishes": [
+      {
+        "n": "Injera",
+        "d": "Spongy sour flatbread that doubles as the plate and the utensil."
+      },
+      {
+        "n": "Doro wat",
+        "d": "Spicy chicken stew with berbere and a hard-boiled egg."
+      },
+      {
+        "n": "Kitfo",
+        "d": "Minced raw beef seasoned with spiced butter and chili."
+      },
+      {
+        "n": "Shiro",
+        "d": "Ground chickpea stew, a fasting-day favorite."
+      }
+    ],
+    "veg": "Easy. Orthodox fasting days mean many vegan lentil and vegetable dishes are standard.",
+    "breakfast": "Often injera with leftovers, or ful; genfo, a thick barley porridge."
+  },
+  "GR": {
+    "dishes": [
+      {
+        "n": "Souvlaki",
+        "d": "Grilled meat skewers, often served in pita with sauce."
+      },
+      {
+        "n": "Moussaka",
+        "d": "Layered eggplant, potato, and minced meat under bechamel."
+      },
+      {
+        "n": "Greek salad",
+        "d": "Tomato, cucumber, olives, and feta with olive oil."
+      },
+      {
+        "n": "Gyros",
+        "d": "Spit-roasted meat wrapped in pita with tzatziki and fries."
+      }
+    ],
+    "veg": "Easy. Salads, beans, stuffed vegetables, and many meze are meat-free.",
+    "breakfast": "Light: coffee with a koulouri (sesame bread ring) or bougatsa, a custard pastry.",
+    "drink": "Greek coffee and summer frappe; ouzo and tsipouro with meze."
+  },
+  "IT": {
+    "dishes": [
+      {
+        "n": "Pasta",
+        "d": "Endless regional shapes and sauces, the heart of the table."
+      },
+      {
+        "n": "Pizza",
+        "d": "Thin-crust, wood-fired, born in Naples."
+      },
+      {
+        "n": "Risotto",
+        "d": "Creamy slow-cooked rice, a northern specialty."
+      },
+      {
+        "n": "Gelato",
+        "d": "Dense, intensely flavored Italian ice cream."
+      }
+    ],
+    "veg": "Very easy. Countless pasta, pizza, and vegetable dishes are naturally vegetarian.",
+    "breakfast": "Light and sweet: an espresso or cappuccino with a cornetto (croissant) or a few biscuits.",
+    "drink": "Espresso culture (no cappuccino after lunch), wine, Aperol spritz, and bitter amari."
+  },
+  "ES": {
+    "dishes": [
+      {
+        "n": "Paella",
+        "d": "Saffron rice with seafood, meat, or vegetables, cooked in a wide pan."
+      },
+      {
+        "n": "Tapas",
+        "d": "Small plates meant for sharing over drinks."
+      },
+      {
+        "n": "Jamon iberico",
+        "d": "Cured ham from acorn-fed black pigs."
+      },
+      {
+        "n": "Tortilla espanola",
+        "d": "Thick potato-and-egg omelette."
+      }
+    ],
+    "veg": "Doable but watch for ham, which hides in many dishes. Tortilla and vegetable tapas are safe bets.",
+    "breakfast": "Coffee with tostada, toast rubbed with tomato and olive oil, or churros with thick chocolate.",
+    "drink": "Wine and vermouth, small cana beers, and cafe con leche; sangria is mostly for tourists.",
+    "cities": {
+      "valencia": {
+        "name": "Valencia",
+        "note": "The birthplace of paella and horchata - the Valencian rice dishes here are the real thing, cooked over wood.",
+        "dishes": [
+          {
+            "n": "Paella Valenciana",
+            "d": "The original, with chicken, rabbit, and beans - not seafood."
+          },
+          {
+            "n": "Arroz negro",
+            "d": "Squid-ink black rice, one of many classic Valencian rice dishes."
+          },
+          {
+            "n": "Fideua",
+            "d": "A paella made with short noodles instead of rice."
+          },
+          {
+            "n": "Horchata & fartons",
+            "d": "A chilled tiger-nut drink with sweet dipping pastries."
+          },
+          {
+            "n": "Agua de Valencia",
+            "d": "A cava-and-orange-juice cocktail."
+          }
+        ]
+      },
+      "las palmas": {
+        "name": "Las Palmas",
+        "note": "Canarian cooking is its own thing - wrinkly potatoes with mojo sauces, fresh Atlantic fish, and gofio, with African and Latin American touches.",
+        "dishes": [
+          {
+            "n": "Papas arrugadas con mojo",
+            "d": "Salt-wrinkled potatoes with red and green mojo sauces."
+          },
+          {
+            "n": "Fresh fish",
+            "d": "Grilled local Atlantic fish like vieja and cherne."
+          },
+          {
+            "n": "Gofio",
+            "d": "Toasted grain flour, worked into escaldon and desserts."
+          },
+          {
+            "n": "Ropa vieja canaria",
+            "d": "A hearty chickpea-and-shredded-meat stew."
+          },
+          {
+            "n": "Bienmesabe",
+            "d": "A rich almond-and-honey dessert."
+          }
+        ]
+      },
+      "seville": {
+        "name": "Seville",
+        "note": "The home of tapas culture - small plates crawled bar to bar - and Andalusian classics eaten late into warm evenings.",
+        "dishes": [
+          {
+            "n": "Tapas crawl",
+            "d": "Jamon iberico, espinacas con garbanzos, and montaditos, bar to bar."
+          },
+          {
+            "n": "Salmorejo",
+            "d": "A thick, chilled tomato cream topped with egg and ham."
+          },
+          {
+            "n": "Pescaito frito",
+            "d": "Lightly battered small fish, fried and eaten by hand."
+          },
+          {
+            "n": "Solomillo al whisky",
+            "d": "Pork tenderloin in a garlic-and-whisky sauce."
+          },
+          {
+            "n": "Sherry",
+            "d": "Fino and manzanilla from nearby Jerez, the classic pairing."
+          }
+        ]
+      }
+    }
+  },
+  "PT": {
+    "dishes": [
+      {
+        "n": "Bacalhau",
+        "d": "Salted cod, said to have a recipe for every day of the year."
+      },
+      {
+        "n": "Pastel de nata",
+        "d": "Custard tart with a caramelized top and flaky crust."
+      },
+      {
+        "n": "Francesinha",
+        "d": "Layered meat sandwich under melted cheese and a beer sauce."
+      },
+      {
+        "n": "Grilled sardines",
+        "d": "Charcoal-grilled sardines, a summer festival staple."
+      }
+    ],
+    "veg": "Harder. Fish and meat are central, though cities have more options now.",
+    "breakfast": "Coffee with a pastel de nata or torrada (buttered toast); a galão to drink.",
+    "drink": "Port and vinho verde, strong bica espresso, and ginjinha cherry liqueur.",
+    "cities": {
+      "funchal": {
+        "name": "Funchal",
+        "note": "Madeiran food is island fare - big beef skewers, black scabbardfish, and the sweet Madeira wine and honey cake.",
+        "dishes": [
+          {
+            "n": "Espetada",
+            "d": "Beef skewered on a bay-laurel stick and grilled over coals."
+          },
+          {
+            "n": "Bolo do caco",
+            "d": "A flat garlic-butter flatbread cooked on a hot stone."
+          },
+          {
+            "n": "Espada com banana",
+            "d": "Black scabbardfish fillet served with fried banana."
+          },
+          {
+            "n": "Madeira wine",
+            "d": "The island's fortified wine, from dry aperitif to sweet dessert."
+          },
+          {
+            "n": "Poncha",
+            "d": "A local drink of cane spirit, honey, and citrus."
+          }
+        ]
+      },
+      "faro": {
+        "name": "Faro",
+        "note": "Algarve cooking is all about the sea - clams, tuna, and the famous cataplana - plus almond-and-fig sweets.",
+        "dishes": [
+          {
+            "n": "Cataplana de marisco",
+            "d": "Seafood steamed in a hinged copper pan."
+          },
+          {
+            "n": "Ameijoas a Bulhao Pato",
+            "d": "Clams with garlic, coriander, and white wine."
+          },
+          {
+            "n": "Grilled sardines",
+            "d": "The summer grill staple along the coast."
+          },
+          {
+            "n": "Dom Rodrigo",
+            "d": "An egg-and-almond Algarve sweet."
+          },
+          {
+            "n": "Medronho",
+            "d": "The local arbutus-berry firewater."
+          }
+        ]
+      }
+    }
+  },
+  "FR": {
+    "dishes": [
+      {
+        "n": "Croissant",
+        "d": "Buttery, flaky laminated pastry."
+      },
+      {
+        "n": "Steak frites",
+        "d": "Seared steak with crisp fries, the bistro standard."
+      },
+      {
+        "n": "Coq au vin",
+        "d": "Chicken braised slowly in red wine with mushrooms and onion."
+      },
+      {
+        "n": "Crepes",
+        "d": "Thin pancakes, sweet or savory (galettes)."
+      }
+    ],
+    "veg": "Doable in cities, trickier in rural areas. Watch for lardons and meat stock.",
+    "breakfast": "Coffee or hot chocolate with a croissant, or baguette with butter and jam.",
+    "drink": "Wine with everything, espresso, kir, and pastis in the south."
+  },
+  "DE": {
+    "dishes": [
+      {
+        "n": "Schnitzel",
+        "d": "Breaded, pan-fried pork or veal cutlet."
+      },
+      {
+        "n": "Bratwurst",
+        "d": "Grilled sausage, often served with mustard in a roll."
+      },
+      {
+        "n": "Pretzel",
+        "d": "Chewy salted knot of bread, best fresh and warm."
+      },
+      {
+        "n": "Currywurst",
+        "d": "Sliced sausage in curried ketchup, a Berlin street classic."
+      }
+    ],
+    "veg": "Improving fast in cities. Traditional food is meat-heavy, but vegetarian spots are common now.",
+    "breakfast": "Bread rolls (Brötchen) with cold cuts, cheese, jam, and a boiled egg.",
+    "drink": "Beer is taken seriously; also Riesling wine and refreshing Apfelschorle."
+  },
+  "NL": {
+    "dishes": [
+      {
+        "n": "Stroopwafel",
+        "d": "Two thin waffles pressed around a caramel syrup filling."
+      },
+      {
+        "n": "Bitterballen",
+        "d": "Crisp fried meat-ragout balls, served with mustard."
+      },
+      {
+        "n": "Herring",
+        "d": "Raw, lightly cured herring eaten with onion."
+      },
+      {
+        "n": "Poffertjes",
+        "d": "Small, fluffy pancakes dusted with powdered sugar."
+      }
+    ],
+    "veg": "Easy in cities like Amsterdam, with lots of modern vegetarian and vegan spots.",
+    "breakfast": "Bread with cheese and cold cuts, or with hagelslag (chocolate sprinkles).",
+    "drink": "Coffee culture and jenever (Dutch gin); plenty of good beer."
+  },
+  "BE": {
+    "dishes": [
+      {
+        "n": "Moules-frites",
+        "d": "Mussels steamed in broth, served with fries."
+      },
+      {
+        "n": "Waffles",
+        "d": "Light Brussels or dense, sugary Liege waffles."
+      },
+      {
+        "n": "Belgian fries",
+        "d": "Twice-fried and crisp, served with mayonnaise."
+      },
+      {
+        "n": "Carbonnade",
+        "d": "Beef slow-braised in dark beer."
+      }
+    ],
+    "veg": "Doable in cities. Fries and waffles are easy, main dishes lean meaty.",
+    "breakfast": "Bread with jam or chocolate spread, sometimes a pastry."
+  },
+  "AT": {
+    "dishes": [
+      {
+        "n": "Wiener schnitzel",
+        "d": "Breaded, pan-fried veal cutlet."
+      },
+      {
+        "n": "Sachertorte",
+        "d": "Dense chocolate cake with apricot jam and a dark glaze."
+      },
+      {
+        "n": "Tafelspitz",
+        "d": "Boiled beef in broth with apple-horseradish sauce."
+      }
+    ],
+    "veg": "Doable in Vienna. Look for cheese dumplings (Kaspressknodel) and vegetable dishes.",
+    "breakfast": "Bread rolls with butter, jam, cheese, or cold cuts, and coffee."
+  },
+  "CH": {
+    "dishes": [
+      {
+        "n": "Fondue",
+        "d": "Melted cheese in a communal pot for dipping bread."
+      },
+      {
+        "n": "Raclette",
+        "d": "Melted cheese scraped over potatoes and pickles."
+      },
+      {
+        "n": "Rosti",
+        "d": "Crisp pan-fried grated-potato cake."
+      }
+    ],
+    "veg": "Easy for vegetarians thanks to the cheese and potato classics.",
+    "breakfast": "Bread with butter and jam, cheese, and Bircher muesli.",
+    "cities": {
+      "zurich": {
+        "name": "Zurich",
+        "note": "Swiss-German comfort food - cheese, veal, and rosti - plus Zurich's own creamy veal dish and a serious chocolate tradition.",
+        "dishes": [
+          {
+            "n": "Zurcher geschnetzeltes",
+            "d": "Sliced veal in a creamy mushroom-and-white-wine sauce, with rosti."
+          },
+          {
+            "n": "Fondue & raclette",
+            "d": "The melted-cheese classics, best in the colder months."
+          },
+          {
+            "n": "Rosti",
+            "d": "The crisp pan-fried grated-potato cake."
+          },
+          {
+            "n": "Luxemburgerli",
+            "d": "The airy mini-macarons from Sprungli."
+          },
+          {
+            "n": "Swiss chocolate",
+            "d": "Lindt and Sprungli, at the source."
+          }
+        ]
+      },
+      "interlaken": {
+        "name": "Interlaken",
+        "note": "Alpine mountain food - cheese, cured meat, and rosti in the valleys - hearty fare to fuel a day in the peaks.",
+        "dishes": [
+          {
+            "n": "Fondue & raclette",
+            "d": "The melted-cheese Alpine staples."
+          },
+          {
+            "n": "Rosti",
+            "d": "The crisp grated-potato cake, often topped with cheese or egg."
+          },
+          {
+            "n": "Alpine cheese & cured meats",
+            "d": "A Berner platter from the local mountain dairies."
+          },
+          {
+            "n": "Meringue with cream",
+            "d": "A Berner Oberland specialty, said to come from nearby Meiringen."
+          }
+        ]
+      }
+    }
+  },
+  "PL": {
+    "dishes": [
+      {
+        "n": "Pierogi",
+        "d": "Filled dumplings, from potato-and-cheese to meat or fruit."
+      },
+      {
+        "n": "Bigos",
+        "d": "Hunter's stew of sauerkraut, cabbage, and assorted meats."
+      },
+      {
+        "n": "Zurek",
+        "d": "Sour rye soup, often with sausage and egg."
+      },
+      {
+        "n": "Kielbasa",
+        "d": "Smoked Polish sausage, grilled or in stews."
+      }
+    ],
+    "veg": "Doable. Pierogi ruskie (potato and cheese) and vegetable dishes are common.",
+    "breakfast": "Bread with cold cuts, cheese, and eggs; open sandwiches (kanapki).",
+    "drink": "Vodka is the classic, alongside a strong craft-beer scene."
+  },
+  "GB": {
+    "dishes": [
+      {
+        "n": "Fish and chips",
+        "d": "Battered fish with thick-cut fries, a seaside classic."
+      },
+      {
+        "n": "Full breakfast",
+        "d": "Eggs, bacon, sausage, beans, and toast on one plate."
+      },
+      {
+        "n": "Sunday roast",
+        "d": "Roast meat with potatoes, vegetables, and gravy."
+      },
+      {
+        "n": "Pie and mash",
+        "d": "Savory meat pie with mashed potato and gravy."
+      }
+    ],
+    "veg": "Easy. Vegetarian and vegan options are widely available and clearly labeled.",
+    "breakfast": "A 'full English' (eggs, bacon, sausage, beans, toast) on weekends; toast or cereal on weekdays.",
+    "drink": "Tea with milk, cask ale in the pub, gin, and Pimm's in summer.",
+    "cities": {
+      "leicester": {
+        "name": "Leicester",
+        "note": "One of Britain's great cities for Indian food. Belgrave Road, the 'Golden Mile', runs on Gujarati vegetarian cooking, chaat, and sweet shops, and lights up for one of the biggest Diwali celebrations outside India.",
+        "dishes": [
+          {
+            "n": "Golden Mile Gujarati food",
+            "d": "Belgrave Road's strip of vegetarian thalis, dosas, chaat, and Indian sweets (mithai)."
+          },
+          {
+            "n": "Red Leicester",
+            "d": "The mild, crumbly orange cheese that takes its name from the county."
+          },
+          {
+            "n": "Melton Mowbray pork pie",
+            "d": "The hand-raised pork pie from the market town nearby in Leicestershire."
+          },
+          {
+            "n": "Walkers crisps",
+            "d": "Britain's best-known crisp brand began here in 1948 as a Leicester pork butcher."
+          }
+        ]
+      }
+    }
+  },
+  "IE": {
+    "dishes": [
+      {
+        "n": "Irish stew",
+        "d": "Lamb or mutton slow-cooked with potato and onion."
+      },
+      {
+        "n": "Soda bread",
+        "d": "Dense quick bread leavened with baking soda."
+      },
+      {
+        "n": "Boxty",
+        "d": "Potato pancake, part grated and part mashed potato."
+      },
+      {
+        "n": "Full Irish breakfast",
+        "d": "Eggs, sausage, bacon, pudding, and soda bread."
+      }
+    ],
+    "veg": "Doable in cities, with vegetarian options common in pubs and cafes.",
+    "breakfast": "A 'full Irish' fry with soda bread and black-and-white pudding; or porridge.",
+    "drink": "Stout (Guinness) and Irish whiskey; tea is the everyday drink."
+  },
+  "MX": {
+    "dishes": [
+      {
+        "n": "Tacos",
+        "d": "Soft corn tortillas with fillings like grilled meat, onion, and cilantro."
+      },
+      {
+        "n": "Mole",
+        "d": "Rich sauce of chilies, spices, and sometimes chocolate, over chicken or turkey."
+      },
+      {
+        "n": "Tamales",
+        "d": "Corn dough steamed in a husk, filled with meat, cheese, or chili."
+      },
+      {
+        "n": "Chiles en nogada",
+        "d": "Stuffed poblano peppers with walnut sauce and pomegranate."
+      }
+    ],
+    "veg": "Fairly easy. Beans, cheese, and corn are everywhere; check that beans aren't cooked with lard.",
+    "breakfast": "Hearty: huevos rancheros, chilaquiles, or tamales, with coffee or atole.",
+    "drink": "Tequila and mezcal, micheladas, horchata, and fresh agua frescas.",
+    "cities": {
+      "merida": {
+        "name": "Merida",
+        "note": "The heart of Yucatecan cooking, which is its own tradition apart from central Mexican food - Maya roots, achiote, sour orange, and habanero rather than the usual chiles.",
+        "dishes": [
+          {
+            "n": "Cochinita pibil",
+            "d": "Pork marinated in achiote and sour orange, wrapped in banana leaf and slow-roasted."
+          },
+          {
+            "n": "Sopa de lima",
+            "d": "Light lime soup with shredded turkey or chicken and crisp tortilla strips."
+          },
+          {
+            "n": "Papadzules",
+            "d": "Egg tacos bathed in a pumpkin-seed sauce, a pre-Hispanic dish."
+          },
+          {
+            "n": "Panuchos & salbutes",
+            "d": "Fried tortilla antojitos topped with turkey, pickled onion, and avocado."
+          },
+          {
+            "n": "Marquesitas",
+            "d": "A crisp rolled street-dessert crepe, classically filled with Edam cheese and Nutella."
+          }
+        ]
+      },
+      "tulum": {
+        "name": "Tulum",
+        "note": "A beach town where Yucatecan cooking meets a big international and health-food scene - taquerias in the pueblo, ceviche and smoothie bowls by the sea.",
+        "dishes": [
+          {
+            "n": "Tacos al pastor",
+            "d": "Spit-roasted marinated pork tacos, the pueblo's late-night staple."
+          },
+          {
+            "n": "Aguachile & ceviche",
+            "d": "Lime-cured Caribbean shrimp and fish, bright with chili and herbs."
+          },
+          {
+            "n": "Cochinita pibil",
+            "d": "The Yucatan's achiote-and-sour-orange slow-roasted pork."
+          },
+          {
+            "n": "Marquesitas",
+            "d": "Crisp rolled street-crepes, a Yucatecan dessert."
+          }
+        ]
+      },
+      "san miguel de allende": {
+        "name": "San Miguel de Allende",
+        "note": "A colonial food town with a celebrated restaurant and rooftop-bar scene alongside Guanajuato-state Mexican classics, near a growing wine region.",
+        "dishes": [
+          {
+            "n": "Enchiladas mineras",
+            "d": "Guanajuato-style enchiladas with potato and carrot, a regional classic."
+          },
+          {
+            "n": "Gorditas & carnitas",
+            "d": "Stuffed masa pockets and slow-cooked pork, the market staples."
+          },
+          {
+            "n": "Rooftop dining",
+            "d": "The town's renowned restaurant scene, with sunset views over the parroquia."
+          },
+          {
+            "n": "Mexican wine",
+            "d": "Bottles from the nearby Guanajuato and Queretaro wine route."
+          }
+        ]
+      }
+    }
+  },
+  "BR": {
+    "dishes": [
+      {
+        "n": "Feijoada",
+        "d": "Black-bean stew with pork, served with rice and orange."
+      },
+      {
+        "n": "Pao de queijo",
+        "d": "Chewy, cheesy baked bread rolls."
+      },
+      {
+        "n": "Coxinha",
+        "d": "Teardrop-shaped fried dough filled with shredded chicken."
+      },
+      {
+        "n": "Acai",
+        "d": "Frozen Amazonian berry pulp, served as a bowl with toppings."
+      }
+    ],
+    "veg": "Doable. Rice, beans, and the huge salad-and-buffet culture help.",
+    "breakfast": "Coffee with milk, bread rolls (pão francês) with butter, cheese and ham, and fruit.",
+    "drink": "Caipirinha (cachaca and lime), ice-cold draft beer (chopp), and little cafezinhos.",
+    "cities": {
+      "florianopolis": {
+        "name": "Florianopolis",
+        "note": "An island of Azorean fishing heritage, so oysters and seafood are the stars, alongside Brazilian beach-bar staples.",
+        "dishes": [
+          {
+            "n": "Ostras",
+            "d": "Farmed oysters, with Santo Antonio de Lisboa their famous home."
+          },
+          {
+            "n": "Sequencia de camarao",
+            "d": "An endless shrimp feast, served many ways in a row."
+          },
+          {
+            "n": "Pastel & tapioca",
+            "d": "Fried pastries and cassava crepes at the markets."
+          },
+          {
+            "n": "Acai na tigela",
+            "d": "The frozen Amazon-berry bowl, a beach staple."
+          }
+        ]
+      }
+    }
+  },
+  "AR": {
+    "dishes": [
+      {
+        "n": "Asado",
+        "d": "Barbecue of assorted cuts grilled over wood or coals."
+      },
+      {
+        "n": "Empanadas",
+        "d": "Baked or fried pastries with meat, cheese, or corn."
+      },
+      {
+        "n": "Milanesa",
+        "d": "Breaded, pan-fried beef cutlet."
+      },
+      {
+        "n": "Dulce de leche",
+        "d": "Thick caramel made from slowly cooked milk."
+      }
+    ],
+    "veg": "Limited. The food is very meat-focused, though Buenos Aires has good vegetarian spots.",
+    "breakfast": "Light: coffee with medialunas (small croissants), and mate through the morning.",
+    "drink": "Yerba mate everywhere, Malbec wine, and Fernet with cola."
+  },
+  "PE": {
+    "dishes": [
+      {
+        "n": "Ceviche",
+        "d": "Raw fish cured in lime juice with chili and onion."
+      },
+      {
+        "n": "Lomo saltado",
+        "d": "Stir-fried beef with onion, tomato, and fries, over rice."
+      },
+      {
+        "n": "Aji de gallina",
+        "d": "Shredded chicken in a creamy yellow-chili sauce."
+      },
+      {
+        "n": "Anticuchos",
+        "d": "Grilled skewers of marinated beef heart."
+      }
+    ],
+    "veg": "Doable in Lima. Potatoes and the causa (potato terrine) are good meat-free options.",
+    "breakfast": "Bread rolls with avocado or cheese, tamales, or pan con chicharrón, with coffee.",
+    "drink": "The pisco sour is the national drink, alongside chicha morada and Inca Kola."
+  },
+  "CO": {
+    "dishes": [
+      {
+        "n": "Bandeja paisa",
+        "d": "A loaded platter of beans, rice, pork, egg, plantain, and avocado."
+      },
+      {
+        "n": "Arepas",
+        "d": "Grilled or fried corn cakes, split and filled."
+      },
+      {
+        "n": "Ajiaco",
+        "d": "Bogota chicken-and-potato soup with corn and the herb guascas."
+      },
+      {
+        "n": "Empanadas",
+        "d": "Fried corn pastries with meat or potato."
+      }
+    ],
+    "veg": "Doable. Arepas, beans, and fresh fruit help, but many mains center on meat.",
+    "breakfast": "Arepas with cheese and eggs, or changua (a milk-and-egg soup), with hot chocolate.",
+    "drink": "Coffee (a tinto), aguardiente (anise spirit), and fresh fruit juices."
+  },
+  "CL": {
+    "dishes": [
+      {
+        "n": "Empanadas",
+        "d": "Baked pastries, the pino filling mixes beef, onion, egg, and olive."
+      },
+      {
+        "n": "Pastel de choclo",
+        "d": "Sweet-corn pie baked over meat, chicken, and egg."
+      },
+      {
+        "n": "Completo",
+        "d": "A loaded hot dog with avocado, tomato, and mayonnaise."
+      },
+      {
+        "n": "Cazuela",
+        "d": "Clear broth with meat, corn, potato, and pumpkin."
+      }
+    ],
+    "veg": "Doable in Santiago. Beans, corn, and the strong produce help.",
+    "breakfast": "Marraqueta bread with avocado (palta), cheese, or ham, and tea or coffee.",
+    "drink": "Wine, especially Carmenere, and the pisco sour; mote con huesillo in summer."
+  },
+  "GE": {
+    "dishes": [
+      {
+        "n": "Khachapuri",
+        "d": "Cheese-filled bread, the Adjaran version boat-shaped with an egg."
+      },
+      {
+        "n": "Khinkali",
+        "d": "Twisted soup dumplings, eaten by hand."
+      },
+      {
+        "n": "Mtsvadi",
+        "d": "Skewered grilled meat over grapevine coals."
+      },
+      {
+        "n": "Lobio",
+        "d": "Seasoned bean stew, often served in a clay pot."
+      }
+    ],
+    "veg": "Easy. Cheese breads, bean dishes, and walnut-dressed vegetables are everywhere.",
+    "breakfast": "Often leftover khachapuri or bread with cheese; a light spread.",
+    "drink": "Ancient qvevri wine and fiery chacha (grape spirit).",
+    "cities": {
+      "batumi": {
+        "name": "Batumi",
+        "note": "Adjaran cooking on the Black Sea - the home of the boat-shaped cheese bread - plus Georgian classics and seaside fish.",
+        "dishes": [
+          {
+            "n": "Acharuli khachapuri",
+            "d": "The Adjaran boat of cheese bread with butter and a runny egg."
+          },
+          {
+            "n": "Khinkali",
+            "d": "Juicy soup dumplings twisted at the top and eaten by hand."
+          },
+          {
+            "n": "Grilled Black Sea fish",
+            "d": "Fresh from the coast, simply grilled."
+          },
+          {
+            "n": "Borano",
+            "d": "An Adjaran dish of cheese melted in butter."
+          },
+          {
+            "n": "Wine & chacha",
+            "d": "Georgian wine and the fiery grape spirit."
+          }
+        ]
+      }
+    }
+  },
+  "US": {
+    "dishes": [
+      {
+        "n": "Burgers",
+        "d": "Grilled beef patties in a bun, endlessly varied by region."
+      },
+      {
+        "n": "Barbecue",
+        "d": "Slow-smoked meats with regional sauces and rubs."
+      },
+      {
+        "n": "Regional specialties",
+        "d": "From New York pizza to Tex-Mex to Southern soul food, it varies by state."
+      }
+    ],
+    "veg": "Easy. Vegetarian and vegan options are widely available, especially in cities.",
+    "breakfast": "Varies: eggs and bacon, pancakes, or cereal and toast, with coffee on the go.",
+    "drink": "Craft beer and cocktails, bottomless diner coffee, and California wine."
+  },
+  "CA": {
+    "dishes": [
+      {
+        "n": "Poutine",
+        "d": "Fries topped with cheese curds and gravy."
+      },
+      {
+        "n": "Butter tarts",
+        "d": "Small pastry tarts with a gooey butter-sugar filling."
+      },
+      {
+        "n": "Nanaimo bars",
+        "d": "No-bake layered bar of crumb, custard, and chocolate."
+      },
+      {
+        "n": "Maple syrup",
+        "d": "Poured on pancakes and used in everything from bacon to candy."
+      }
+    ],
+    "veg": "Easy in cities, with plenty of vegetarian and vegan spots.",
+    "breakfast": "Eggs and toast, cereal, or pancakes with maple syrup, and coffee.",
+    "drink": "Craft beer, ice wine, rye whisky, and Tim Hortons coffee."
+  },
+  "SE": {
+    "dishes": [
+      {
+        "n": "Kottbullar",
+        "d": "Swedish meatballs with lingonberry jam and cream sauce."
+      },
+      {
+        "n": "Gravlax",
+        "d": "Cured salmon with dill, sliced thin."
+      },
+      {
+        "n": "Smorgasbord",
+        "d": "A spread of cold and hot dishes to graze on."
+      },
+      {
+        "n": "Kanelbulle",
+        "d": "Cardamom-spiced cinnamon bun, the star of a Swedish fika."
+      }
+    ],
+    "veg": "Easy in cities. Sweden has a strong vegetarian and vegan scene.",
+    "breakfast": "Open sandwiches on crispbread or bread with cheese and cucumber, filmjölk or yogurt with muesli, porridge, and coffee."
+  },
+  "NO": {
+    "dishes": [
+      {
+        "n": "Salmon",
+        "d": "Fresh or cured, a cornerstone of Norwegian food."
+      },
+      {
+        "n": "Brunost",
+        "d": "Sweet caramel-brown whey cheese, sliced onto bread."
+      },
+      {
+        "n": "Farikal",
+        "d": "Lamb and cabbage stew, the national dish."
+      },
+      {
+        "n": "Lefse",
+        "d": "Soft potato flatbread, often with butter and sugar."
+      }
+    ],
+    "veg": "Doable in cities, harder in rural areas where fish and meat dominate.",
+    "breakfast": "Open sandwiches (smørbrød) with cheese (including brown cheese), cold cuts, or jam; sometimes porridge."
+  },
+  "DK": {
+    "dishes": [
+      {
+        "n": "Smorrebrod",
+        "d": "Open-faced rye sandwiches with elaborate toppings."
+      },
+      {
+        "n": "Frikadeller",
+        "d": "Pan-fried pork meatballs."
+      },
+      {
+        "n": "Danish pastry",
+        "d": "Flaky, buttery pastries known locally as wienerbrod."
+      },
+      {
+        "n": "Stegt flaesk",
+        "d": "Crisp fried pork belly with potatoes and parsley sauce."
+      }
+    ],
+    "veg": "Easy in Copenhagen, which has a thriving plant-based scene.",
+    "breakfast": "Rye bread (rugbrød) with toppings, a pastry (wienerbrød), or oats, with coffee.",
+    "cities": {
+      "copenhagen": {
+        "name": "Copenhagen",
+        "note": "The birthplace of New Nordic cuisine sits beside classic open sandwiches and pastry culture; the street-food halls are a cheaper way in.",
+        "dishes": [
+          {
+            "n": "Smorrebrod",
+            "d": "Open-faced rye sandwiches with herring, prawns, or roast beef."
+          },
+          {
+            "n": "Wienerbrod",
+            "d": "Danish pastry - the flaky spandauer and cinnamon swirls."
+          },
+          {
+            "n": "Stegt flaesk",
+            "d": "Crisp fried pork with parsley sauce and potatoes, a national favorite."
+          },
+          {
+            "n": "Polser",
+            "d": "The classic hot dog from a street polsevogn."
+          },
+          {
+            "n": "New Nordic tasting menus",
+            "d": "The world-famous fine-dining scene, led by Noma."
+          }
+        ]
+      }
+    }
+  },
+  "FI": {
+    "dishes": [
+      {
+        "n": "Karjalanpiirakka",
+        "d": "Rye pastry filled with rice porridge, topped with egg butter."
+      },
+      {
+        "n": "Salmon soup",
+        "d": "Creamy soup of salmon, potato, and dill."
+      },
+      {
+        "n": "Rye bread",
+        "d": "Dense, dark sourdough rye, eaten daily."
+      },
+      {
+        "n": "Korvapuusti",
+        "d": "Cinnamon-cardamom bun."
+      }
+    ],
+    "veg": "Doable in cities; Helsinki has good vegetarian options.",
+    "breakfast": "Rye bread, porridge (puuro) with berries, and yogurt or viili, with coffee."
+  },
+  "IS": {
+    "dishes": [
+      {
+        "n": "Lamb soup",
+        "d": "Hearty broth of lamb and root vegetables (kjotsupa)."
+      },
+      {
+        "n": "Skyr",
+        "d": "Thick, protein-rich cultured dairy, like a mild yogurt."
+      },
+      {
+        "n": "Pylsur",
+        "d": "Icelandic hot dog with crispy and raw onions and remoulade."
+      },
+      {
+        "n": "Rugbraud",
+        "d": "Dense, slightly sweet rye bread, traditionally baked with geothermal heat."
+      }
+    ],
+    "veg": "Reykjavik has options, but traditional food is very meat- and fish-based.",
+    "breakfast": "Skyr (thick yogurt), oatmeal (hafragrautur), or bread with toppings, and coffee.",
+    "cities": {
+      "reykjavik": {
+        "name": "Reykjavik",
+        "note": "Icelandic food leans on lamb, fish, and skyr, with a few dares for the adventurous - and a surprisingly beloved hot-dog stand.",
+        "dishes": [
+          {
+            "n": "Icelandic lamb",
+            "d": "Free-grazed lamb, in a hearty soup (kjotsupa) or slow-roasted."
+          },
+          {
+            "n": "Plokkfiskur",
+            "d": "A comforting mash of fish, potato, and onion."
+          },
+          {
+            "n": "Pylsa",
+            "d": "The lamb-based hot dog 'with everything', from Baejarins Beztu."
+          },
+          {
+            "n": "Skyr",
+            "d": "The thick, tangy cultured dairy, eaten like yogurt."
+          },
+          {
+            "n": "Rugbraud",
+            "d": "Dense dark rye traditionally baked with geothermal heat."
+          }
+        ]
+      }
+    }
+  },
+  "HR": {
+    "dishes": [
+      {
+        "n": "Cevapi",
+        "d": "Grilled minced-meat fingers with flatbread and onion."
+      },
+      {
+        "n": "Black risotto",
+        "d": "Squid-ink risotto with cuttlefish, from the coast."
+      },
+      {
+        "n": "Peka",
+        "d": "Meat and vegetables slow-cooked under a bell-shaped lid."
+      },
+      {
+        "n": "Fritule",
+        "d": "Small fried dough fritters, often with citrus zest."
+      }
+    ],
+    "veg": "Doable on the coast with seafood-free options; inland leans meaty.",
+    "breakfast": "Coffee with bread, cheese, and cured ham (pršut); or burek, a savory pastry.",
+    "drink": "Coffee is a social ritual; rakija (fruit brandy) and coastal wines.",
+    "cities": {
+      "split": {
+        "name": "Split",
+        "note": "Dalmatian coast cooking - grilled fish, olive oil, and slow-baked peka - lighter and more Italian-influenced than inland Croatia.",
+        "dishes": [
+          {
+            "n": "Grilled fish & seafood",
+            "d": "The daily catch, simply grilled with olive oil and blitva (chard and potato)."
+          },
+          {
+            "n": "Peka",
+            "d": "Meat or octopus slow-baked under an iron bell covered in embers."
+          },
+          {
+            "n": "Crni rizot",
+            "d": "Black risotto colored and flavored with cuttlefish ink."
+          },
+          {
+            "n": "Pasticada",
+            "d": "Beef slow-braised in a sweet wine sauce, served with gnocchi."
+          }
+        ]
+      },
+      "zagreb": {
+        "name": "Zagreb",
+        "note": "Hearty continental Croatian food, closer to Central Europe - meat, cheese, and freshwater fish, at the old taverns and Dolac market.",
+        "dishes": [
+          {
+            "n": "Strukli",
+            "d": "Baked or boiled dough parcels of soft cottage cheese."
+          },
+          {
+            "n": "Cevapi",
+            "d": "Grilled minced-meat fingers with onion and flatbread."
+          },
+          {
+            "n": "Purica s mlincima",
+            "d": "Roast turkey with baked pasta sheets, a Zagorje classic."
+          },
+          {
+            "n": "Kremsnita",
+            "d": "A tall custard-and-cream slice, famous in nearby Samobor."
+          }
+        ]
+      }
+    }
+  },
+  "CZ": {
+    "dishes": [
+      {
+        "n": "Svickova",
+        "d": "Beef in a creamy root-vegetable sauce with bread dumplings."
+      },
+      {
+        "n": "Goulash",
+        "d": "Rich beef stew, usually with dumplings."
+      },
+      {
+        "n": "Roast pork",
+        "d": "Roast pork with dumplings and sauerkraut (vepro-knedlo-zelo)."
+      },
+      {
+        "n": "Trdelnik",
+        "d": "Spit-roasted sugar-crusted pastry (a tourist favorite, not traditional)."
+      }
+    ],
+    "veg": "Easy in Prague; traditional dishes are meat-heavy but fried cheese is common.",
+    "breakfast": "Bread or rolls with butter, cheese, ham, or jam, sometimes eggs.",
+    "drink": "Some of the world's best beer (pilsner), plus Becherovka herbal liqueur."
+  },
+  "HU": {
+    "dishes": [
+      {
+        "n": "Goulash",
+        "d": "Paprika-rich beef and vegetable soup, the national dish."
+      },
+      {
+        "n": "Chicken paprikash",
+        "d": "Chicken in a creamy paprika sauce with nokedli dumplings."
+      },
+      {
+        "n": "Langos",
+        "d": "Deep-fried dough topped with sour cream and cheese."
+      },
+      {
+        "n": "Chimney cake",
+        "d": "Sweet spit-roasted pastry (kurtoskalacs)."
+      }
+    ],
+    "veg": "Doable in Budapest; langos and cheese dishes are meat-free.",
+    "breakfast": "Bread with cold cuts, cheese, peppers, and tomato; or a pastry."
+  },
+  "RO": {
+    "dishes": [
+      {
+        "n": "Sarmale",
+        "d": "Cabbage rolls stuffed with spiced minced meat and rice."
+      },
+      {
+        "n": "Mamaliga",
+        "d": "Cornmeal polenta, often with cheese and sour cream."
+      },
+      {
+        "n": "Mici",
+        "d": "Grilled skinless minced-meat rolls."
+      },
+      {
+        "n": "Papanasi",
+        "d": "Fried cheese doughnuts with sour cream and jam."
+      }
+    ],
+    "veg": "Doable; Orthodox fasting means many bean and vegetable dishes exist.",
+    "breakfast": "Bread with telemea cheese, cold cuts, and eggs; sometimes mămăligă (polenta)."
+  },
+  "BG": {
+    "dishes": [
+      {
+        "n": "Banitsa",
+        "d": "Flaky filo pastry layered with white brine cheese and egg, eaten any time of day."
+      },
+      {
+        "n": "Shopska salad",
+        "d": "Tomato, cucumber, pepper, and onion under a mound of grated sirene cheese."
+      },
+      {
+        "n": "Kebapche & kyufte",
+        "d": "Grilled minced-meat rolls and patties, the staple of the grill house (skara)."
+      },
+      {
+        "n": "Tarator",
+        "d": "Cold cucumber-and-yogurt soup with dill, garlic, and walnuts, a summer standard."
+      },
+      {
+        "n": "Kavarma",
+        "d": "Slow-cooked meat and vegetable stew, usually served in a clay pot."
+      }
+    ],
+    "veg": "Easy. Salads, banitsa, lyutenitsa (pepper relish), grilled vegetables, and beans are everywhere, though many dishes are dairy-heavy.",
+    "breakfast": "Banitsa (cheese-filled filo pastry) with a glass of ayran or boza; or mekitsi, fried dough with jam or cheese.",
+    "drink": "Rakia (fruit brandy) is the national drink, plus good local wine (Mavrud, Melnik); boza and ayran are the everyday non-alcoholic ones.",
+    "cities": {
+      "plovdiv": {
+        "name": "Plovdiv",
+        "note": "Kapana, the 'trap' of narrow lanes in the center, is the city's craft-food and cafe quarter - bakeries, wine bars, and small kitchens. Plovdiv sits in the Thracian Valley, Bulgaria's main wine country.",
+        "dishes": [
+          {
+            "n": "Thracian wine",
+            "d": "Reds from the surrounding valley, especially the local Mavrud grape; many cellars run tastings."
+          },
+          {
+            "n": "Katmi",
+            "d": "Thin Rhodope-style pancakes, served with cheese, honey, or jam."
+          }
+        ]
+      },
+      "varna": {
+        "name": "Varna",
+        "note": "The Black Sea coast's main city, so the draw is fresh seafood along the Sea Garden and harbor - a change from Bulgaria's meat-and-dairy interior.",
+        "dishes": [
+          {
+            "n": "Grilled Black Sea fish",
+            "d": "Small fried or grilled fish like tsatsa (sprat) and safrid (horse mackerel), eaten whole."
+          },
+          {
+            "n": "Rapana",
+            "d": "Black Sea sea snails, usually pan-fried with butter and garlic."
+          },
+          {
+            "n": "Midi",
+            "d": "Black Sea mussels, breaded and fried or cooked in a pan."
+          }
+        ]
+      }
+    }
+  },
+  "AU": {
+    "dishes": [
+      {
+        "n": "Meat pie",
+        "d": "Handheld pie of minced meat and gravy."
+      },
+      {
+        "n": "Barbecue",
+        "d": "The classic Aussie barbie, from snags to seafood."
+      },
+      {
+        "n": "Vegemite on toast",
+        "d": "Salty yeast spread on buttered toast, an acquired taste."
+      },
+      {
+        "n": "Lamington",
+        "d": "Sponge cake cubes coated in chocolate and coconut."
+      }
+    ],
+    "veg": "Very easy. Cities have an excellent vegetarian and vegan scene.",
+    "breakfast": "Toast with Vegemite, cafe avocado toast, or eggs, with a flat white.",
+    "drink": "A serious flat-white coffee scene, cold beer, and superb wine."
+  },
+  "NZ": {
+    "dishes": [
+      {
+        "n": "Hangi",
+        "d": "Meat and vegetables steamed in an earth oven, a Maori tradition."
+      },
+      {
+        "n": "Pavlova",
+        "d": "Meringue dessert topped with cream and fruit."
+      },
+      {
+        "n": "Meat pie",
+        "d": "Flaky handheld pie, a Kiwi staple."
+      },
+      {
+        "n": "Whitebait fritter",
+        "d": "Tiny fish bound in a light egg batter."
+      }
+    ],
+    "veg": "Easy in cities and tourist areas.",
+    "breakfast": "Toast and eggs, or cafe fare like eggs Benedict, with a flat white.",
+    "drink": "Home of the flat white, plus Sauvignon Blanc and craft beer."
+  },
+  "IL": {
+    "dishes": [
+      {
+        "n": "Falafel",
+        "d": "Fried chickpea balls, usually in pita with salad and tahini."
+      },
+      {
+        "n": "Hummus",
+        "d": "Chickpea and tahini dip, often a whole meal with toppings."
+      },
+      {
+        "n": "Shakshuka",
+        "d": "Eggs poached in a spiced tomato and pepper sauce."
+      },
+      {
+        "n": "Sabich",
+        "d": "Pita filled with fried eggplant, egg, and salads."
+      }
+    ],
+    "veg": "Very easy. One of the best countries in the world for vegetarians and vegans.",
+    "breakfast": "Shakshuka, or a spread of chopped salads, eggs, cheeses, bread, and hummus."
+  },
+  "QA": {
+    "dishes": [
+      {
+        "n": "Machboos",
+        "d": "Spiced rice with meat or fish, the Gulf's signature dish."
+      },
+      {
+        "n": "Harees",
+        "d": "Slow-cooked wheat and meat porridge."
+      },
+      {
+        "n": "Shawarma",
+        "d": "Spit-roasted meat wrapped in flatbread."
+      },
+      {
+        "n": "Luqaimat",
+        "d": "Crisp fried dough balls in date syrup."
+      }
+    ],
+    "veg": "Easy in Doha, with abundant Indian and Lebanese options.",
+    "breakfast": "Breads with cheese and honey, foul, and eggs, or balaleet, with karak tea."
+  },
+  "OM": {
+    "dishes": [
+      {
+        "n": "Shuwa",
+        "d": "Marinated meat slow-cooked underground for a day, a celebration dish."
+      },
+      {
+        "n": "Majboos",
+        "d": "Spiced rice with meat, saffron, and dried lime."
+      },
+      {
+        "n": "Omani halwa",
+        "d": "Dense, fragrant sweet of sugar, rosewater, and nuts."
+      },
+      {
+        "n": "Mishkak",
+        "d": "Grilled marinated meat skewers from street stalls."
+      }
+    ],
+    "veg": "Doable in cities with Indian and Lebanese food; traditional dishes are meaty.",
+    "breakfast": "Breads with honey and cheese, foul, or an omelet with paratha."
+  },
+  "SA": {
+    "dishes": [
+      {
+        "n": "Kabsa",
+        "d": "Spiced rice with meat, the national dish."
+      },
+      {
+        "n": "Jareesh",
+        "d": "Cracked-wheat porridge cooked with meat."
+      },
+      {
+        "n": "Shawarma",
+        "d": "Spit-roasted meat in flatbread with garlic sauce."
+      },
+      {
+        "n": "Kunafa",
+        "d": "Cheese pastry soaked in sweet syrup."
+      }
+    ],
+    "veg": "Easier in big cities with international and South Asian options.",
+    "breakfast": "Foul and ta'ameya, shakshuka, or masoub, with dates and Arabic coffee (gahwa)."
+  },
+  "TW": {
+    "dishes": [
+      {
+        "n": "Beef noodle soup",
+        "d": "Braised beef and noodles in a rich broth, a national favorite."
+      },
+      {
+        "n": "Xiao long bao",
+        "d": "Soup-filled steamed dumplings."
+      },
+      {
+        "n": "Bubble tea",
+        "d": "Sweet milk tea with chewy tapioca pearls, invented here."
+      },
+      {
+        "n": "Stinky tofu",
+        "d": "Pungent fermented tofu, deep-fried at night markets."
+      }
+    ],
+    "veg": "Easy. A strong Buddhist vegetarian tradition means clearly marked veg eateries.",
+    "breakfast": "Soy milk (dou jiang) with youtiao, egg pancakes (dan bing), or rice rolls (fan tuan).",
+    "cities": {
+      "taipei": {
+        "name": "Taipei",
+        "note": "The island's night-market capital, blending Hokkien, Hakka, Japanese, and mainland Chinese roots - eat your way through Shilin and Raohe.",
+        "dishes": [
+          {
+            "n": "Beef noodle soup",
+            "d": "Braised beef and noodles in a rich broth, Taiwan's unofficial national dish."
+          },
+          {
+            "n": "Xiaolongbao",
+            "d": "Soup dumplings; Din Tai Fung began here."
+          },
+          {
+            "n": "Gua bao",
+            "d": "A steamed bun folded around braised pork belly and pickles."
+          },
+          {
+            "n": "Stinky tofu",
+            "d": "Fermented, deep-fried tofu, a night-market rite of passage."
+          },
+          {
+            "n": "Bubble tea",
+            "d": "The tapioca-pearl milk tea invented in Taiwan."
+          }
+        ]
+      }
+    }
+  },
+  "HK": {
+    "dishes": [
+      {
+        "n": "Dim sum",
+        "d": "Small steamed and fried plates shared over tea."
+      },
+      {
+        "n": "Wonton noodles",
+        "d": "Egg noodles with shrimp-and-pork wontons in broth."
+      },
+      {
+        "n": "Roast goose",
+        "d": "Crisp-skinned roast goose over rice."
+      },
+      {
+        "n": "Egg tart",
+        "d": "Flaky or cookie-crust tart with a silky egg custard."
+      }
+    ],
+    "veg": "Possible with vegetarian dim sum and Buddhist restaurants; ask, as stock is common.",
+    "breakfast": "Congee and cheung fun, or a cha chaan teng set: milk tea, eggs, toast, and macaroni soup."
+  },
+  "CR": {
+    "dishes": [
+      {
+        "n": "Gallo pinto",
+        "d": "Rice and beans with cilantro and Lizano sauce, the breakfast staple."
+      },
+      {
+        "n": "Casado",
+        "d": "A plate of rice, beans, plantain, salad, and a protein."
+      },
+      {
+        "n": "Ceviche",
+        "d": "Fish cured in lime with cilantro and onion."
+      },
+      {
+        "n": "Patacones",
+        "d": "Twice-fried green plantain slices."
+      }
+    ],
+    "veg": "Easy. Gallo pinto and casado are naturally vegetarian-friendly.",
+    "breakfast": "Gallo pinto (rice and beans) with eggs and tortillas, and coffee."
+  },
+  "DO": {
+    "dishes": [
+      {
+        "n": "La bandera",
+        "d": "Rice, beans, and stewed meat, the everyday meal."
+      },
+      {
+        "n": "Mangu",
+        "d": "Mashed plantains, often with fried cheese, egg, and salami."
+      },
+      {
+        "n": "Sancocho",
+        "d": "Hearty stew of several meats and root vegetables."
+      },
+      {
+        "n": "Tostones",
+        "d": "Fried green plantain rounds."
+      }
+    ],
+    "veg": "Doable with rice, beans, and plantains, but meat is central.",
+    "breakfast": "Mangú (mashed plantains) with eggs, fried cheese, and salami - 'los tres golpes'."
+  },
+  "PA": {
+    "dishes": [
+      {
+        "n": "Sancocho",
+        "d": "Chicken and root-vegetable soup, the comfort dish."
+      },
+      {
+        "n": "Ropa vieja",
+        "d": "Shredded stewed beef in tomato sauce."
+      },
+      {
+        "n": "Ceviche",
+        "d": "Fish cured in lime, a classic at the fish market."
+      },
+      {
+        "n": "Patacones",
+        "d": "Fried green plantain slices."
+      }
+    ],
+    "veg": "Doable with rice, beans, and plantains; Panama City has more options.",
+    "breakfast": "Fried breads like hojaldre or a thick tortilla with eggs and coffee."
+  },
+  "TZ": {
+    "dishes": [
+      {
+        "n": "Ugali",
+        "d": "Stiff maize porridge eaten with stews and greens."
+      },
+      {
+        "n": "Nyama choma",
+        "d": "Grilled meat, a social favorite."
+      },
+      {
+        "n": "Pilau",
+        "d": "Spiced rice cooked with meat, of Swahili-coast origin."
+      },
+      {
+        "n": "Zanzibar mix",
+        "d": "Coconut-broth street soup with bhajia, potato, and chutney."
+      }
+    ],
+    "veg": "Doable. Ugali with beans and greens is common, and the coast has Indian food.",
+    "breakfast": "Chai with mandazi or chapati, or uji (porridge)."
+  },
+  "TN": {
+    "dishes": [
+      {
+        "n": "Couscous",
+        "d": "Steamed semolina with a spiced vegetable-and-meat stew."
+      },
+      {
+        "n": "Brik",
+        "d": "Thin pastry filled with egg and tuna, fried crisp."
+      },
+      {
+        "n": "Lablabi",
+        "d": "Chickpea soup over torn bread with harissa and egg."
+      },
+      {
+        "n": "Harissa",
+        "d": "Fiery chili paste served with almost everything."
+      }
+    ],
+    "veg": "Doable with vegetable couscous and lablabi; confirm broths are meat-free.",
+    "breakfast": "Bread with olive oil, or lablabi (a chickpea soup); sometimes eggs."
+  },
+  "RS": {
+    "cities": {
+      "belgrade": {
+        "name": "Belgrade",
+        "note": "A meat-lover's feast built around the grill (rostilj) and big portions, best in the kafanas of Skadarlija.",
+        "dishes": [
+          {
+            "n": "Cevapi",
+            "d": "Grilled minced-meat fingers with kajmak and raw onion."
+          },
+          {
+            "n": "Pljeskavica",
+            "d": "A large grilled meat patty, the Serbian burger."
+          },
+          {
+            "n": "Karadjordjeva snicla",
+            "d": "A rolled, breaded veal or pork cutlet oozing kajmak."
+          },
+          {
+            "n": "Ajvar & kajmak",
+            "d": "Roasted-red-pepper relish and a rich clotted cream, served with everything."
+          },
+          {
+            "n": "Rakija",
+            "d": "The fruit brandy that opens every Serbian meal."
+          }
+        ]
+      }
+    }
+  },
+  "EE": {
+    "cities": {
+      "tallinn": {
+        "name": "Tallinn",
+        "note": "Estonian food is hearty and northern - black bread, pork, and potatoes - with a medieval-themed old-town scene and a modern new-Nordic streak.",
+        "dishes": [
+          {
+            "n": "Black bread (leib)",
+            "d": "Dense, dark rye, the staple Estonians miss most abroad."
+          },
+          {
+            "n": "Verivorst",
+            "d": "Blood sausage with lingonberry jam, a Christmas classic."
+          },
+          {
+            "n": "Mulgipuder",
+            "d": "A comforting barley-and-potato mash with pork."
+          },
+          {
+            "n": "Kohuke",
+            "d": "A glazed sweet curd-cheese bar, the beloved everyday snack."
+          },
+          {
+            "n": "Marzipan",
+            "d": "Tallinn claims to have invented it; the old town is full of it."
+          }
+        ]
+      }
+    }
+  }
+}

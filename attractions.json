@@ -1,0 +1,4811 @@
+{
+  "TH": {
+    "main": [
+      {
+        "n": "Grand Palace",
+        "d": "Former royal palace and temple complex in Bangkok, home to the Emerald Buddha."
+      },
+      {
+        "n": "Wat Pho",
+        "d": "Bangkok temple of the giant Reclining Buddha, next to the Grand Palace."
+      },
+      {
+        "n": "Ayutthaya",
+        "d": "Ruins of the old Siamese capital, an easy day trip from Bangkok."
+      },
+      {
+        "n": "Chiang Mai Old City",
+        "d": "Walkable old town of temples ringed by mountains and night markets."
+      },
+      {
+        "n": "Railay Beach",
+        "d": "Limestone cliffs and clear water near Krabi, reached only by longtail boat."
+      }
+    ],
+    "more": [
+      {
+        "n": "Phu Chi Fa",
+        "d": "Cliff-top sunrise viewpoint over a sea of clouds near the Laos border."
+      },
+      {
+        "n": "Sukhothai Historical Park",
+        "d": "Quieter ruins of Thailand's first capital, best explored by bike."
+      }
+    ],
+    "cities": {
+      "bangkok": {
+        "name": "Bangkok",
+        "main": [
+          {
+            "n": "Grand Palace & Wat Phra Kaew",
+            "d": "The royal complex and the Emerald Buddha."
+          },
+          {
+            "n": "Wat Pho",
+            "d": "The temple of the giant Reclining Buddha."
+          },
+          {
+            "n": "Wat Arun",
+            "d": "The riverside 'Temple of Dawn' with its tall spire."
+          },
+          {
+            "n": "Chatuchak Weekend Market",
+            "d": "A vast maze of thousands of market stalls."
+          }
+        ],
+        "more": [
+          {
+            "n": "Chinatown (Yaowarat)",
+            "d": "Neon-lit lanes of street food after dark."
+          }
+        ]
+      },
+      "chiang mai": {
+        "name": "Chiang Mai",
+        "main": [
+          {
+            "n": "Old City temples",
+            "d": "Wat Chedi Luang and others within the moated old town."
+          },
+          {
+            "n": "Doi Suthep",
+            "d": "A gold temple on the mountain overlooking the city."
+          },
+          {
+            "n": "Sunday Walking Street",
+            "d": "A big weekly craft and food market."
+          },
+          {
+            "n": "Elephant sanctuaries",
+            "d": "Ethical, no-riding elephant refuges in the hills."
+          }
+        ],
+        "more": [
+          {
+            "n": "Doi Inthanon",
+            "d": "Thailand's highest peak and waterfalls, a day trip."
+          }
+        ]
+      },
+      "phuket": {
+        "name": "Phuket",
+        "main": [
+          {
+            "n": "Old Phuket Town",
+            "d": "Sino-Portuguese shophouses, cafes, and street art in the island's historic center."
+          },
+          {
+            "n": "Promthep Cape",
+            "d": "The classic sunset viewpoint at the island's southern tip, just past Nai Harn."
+          },
+          {
+            "n": "Big Buddha",
+            "d": "A 45m marble Buddha on Nakkerd Hill with panoramic views over the south of the island."
+          },
+          {
+            "n": "Nai Harn Beach",
+            "d": "A quiet, clean beach with a lagoon behind it, on the calmer southern coast."
+          }
+        ],
+        "more": [
+          {
+            "n": "Phang Nga Bay",
+            "d": "Limestone islands and sea caves, including James Bond Island, on a boat day trip."
+          },
+          {
+            "n": "Phi Phi Islands",
+            "d": "The famous cliff-ringed bays, reached by ferry or speedboat."
+          }
+        ]
+      },
+      "krabi": {
+        "name": "Krabi",
+        "main": [
+          {
+            "n": "Railay Beach",
+            "d": "Cliff-ringed beaches reached only by longtail boat, a rock-climbing mecca."
+          },
+          {
+            "n": "Ao Nang",
+            "d": "The main beach town and the hub for island-hopping boats."
+          },
+          {
+            "n": "Four Islands tour",
+            "d": "Chicken Island, Tup, and Poda by longtail, with snorkeling stops."
+          },
+          {
+            "n": "Tiger Cave Temple",
+            "d": "Over 1,200 steps up to a summit shrine and huge views."
+          }
+        ],
+        "more": [
+          {
+            "n": "Emerald Pool & hot springs",
+            "d": "Jungle pools and warm waterfalls inland."
+          },
+          {
+            "n": "Hong Islands",
+            "d": "A lagoon-centered island group, quieter than Phi Phi."
+          }
+        ]
+      }
+    }
+  },
+  "VN": {
+    "main": [
+      {
+        "n": "Ha Long Bay",
+        "d": "Thousands of limestone karsts rising from emerald water, toured by boat."
+      },
+      {
+        "n": "Hoi An Ancient Town",
+        "d": "Lantern-lit riverside old town of tailors and yellow shophouses."
+      },
+      {
+        "n": "Hanoi Old Quarter",
+        "d": "Dense maze of street food, markets, and colonial-era streets."
+      },
+      {
+        "n": "Cu Chi Tunnels",
+        "d": "Wartime tunnel network near Ho Chi Minh City you can crawl through."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ha Giang Loop",
+        "d": "Remote mountain motorbike route through terraced valleys near the China border."
+      },
+      {
+        "n": "Phong Nha-Ke Bang",
+        "d": "National park with some of the world's largest caves."
+      }
+    ],
+    "cities": {
+      "hanoi": {
+        "name": "Hanoi",
+        "main": [
+          {
+            "n": "Old Quarter",
+            "d": "The dense maze of trade streets and street food."
+          },
+          {
+            "n": "Hoan Kiem Lake",
+            "d": "The central lake with Ngoc Son Temple on an islet."
+          },
+          {
+            "n": "Ho Chi Minh Mausoleum",
+            "d": "The solemn memorial complex to the leader."
+          },
+          {
+            "n": "Temple of Literature",
+            "d": "Vietnam's first university, a serene walled temple."
+          }
+        ],
+        "more": [
+          {
+            "n": "Ha Long Bay",
+            "d": "The karst-studded bay, a popular day or overnight trip."
+          }
+        ]
+      },
+      "ho chi minh city": {
+        "name": "Ho Chi Minh City",
+        "main": [
+          {
+            "n": "War Remnants Museum",
+            "d": "A stark museum of the Vietnam War."
+          },
+          {
+            "n": "Ben Thanh Market",
+            "d": "The landmark central market of goods and food."
+          },
+          {
+            "n": "Notre-Dame & Central Post Office",
+            "d": "French colonial landmarks side by side."
+          },
+          {
+            "n": "Cu Chi Tunnels",
+            "d": "The wartime tunnel network outside the city."
+          }
+        ],
+        "more": [
+          {
+            "n": "Mekong Delta",
+            "d": "Floating markets and river life, a day trip south."
+          }
+        ]
+      },
+      "da nang": {
+        "name": "Da Nang",
+        "main": [
+          {
+            "n": "My Khe Beach",
+            "d": "A long stretch of city beach."
+          },
+          {
+            "n": "Marble Mountains",
+            "d": "Cave shrines inside limestone hills."
+          },
+          {
+            "n": "Dragon Bridge",
+            "d": "The bridge that breathes fire on weekend nights."
+          },
+          {
+            "n": "Ba Na Hills",
+            "d": "A hill station reached by cable car, with the Golden Bridge."
+          }
+        ],
+        "more": [
+          {
+            "n": "Hoi An",
+            "d": "The lantern-lit ancient town, 45 minutes south."
+          }
+        ]
+      }
+    }
+  },
+  "KH": {
+    "main": [
+      {
+        "n": "Angkor Wat",
+        "d": "The vast temple city near Siem Reap, best at sunrise."
+      },
+      {
+        "n": "Bayon",
+        "d": "Angkor temple famous for its many giant stone faces."
+      },
+      {
+        "n": "Ta Prohm",
+        "d": "Jungle temple where huge tree roots swallow the ruins."
+      },
+      {
+        "n": "Royal Palace",
+        "d": "Phnom Penh's royal complex with the Silver Pagoda."
+      }
+    ],
+    "more": [
+      {
+        "n": "Koh Rong",
+        "d": "Island with white-sand beaches and bioluminescent plankton at night."
+      }
+    ]
+  },
+  "ID": {
+    "main": [
+      {
+        "n": "Borobudur",
+        "d": "The world's largest Buddhist temple, a stepped stone mountain in Java."
+      },
+      {
+        "n": "Prambanan",
+        "d": "Towering Hindu temple complex near Yogyakarta."
+      },
+      {
+        "n": "Ubud",
+        "d": "Bali's cultural heart, ringed by rice terraces and temples."
+      },
+      {
+        "n": "Mount Bromo",
+        "d": "Active volcano famous for its otherworldly sunrise crater views."
+      }
+    ],
+    "more": [
+      {
+        "n": "Komodo National Park",
+        "d": "Islands home to Komodo dragons and pink-sand beaches."
+      },
+      {
+        "n": "Tana Toraja",
+        "d": "Highland region known for dramatic cliff graves and rituals."
+      }
+    ],
+    "cities": {
+      "ubud": {
+        "name": "Ubud",
+        "main": [
+          {
+            "n": "Sacred Monkey Forest",
+            "d": "A temple sanctuary of long-tailed macaques."
+          },
+          {
+            "n": "Tegalalang Rice Terraces",
+            "d": "Sculpted green rice paddies north of town."
+          },
+          {
+            "n": "Ubud Palace",
+            "d": "The royal compound with evening dance performances."
+          },
+          {
+            "n": "Campuhan Ridge Walk",
+            "d": "An easy green ridge walk, best at sunrise."
+          }
+        ],
+        "more": [
+          {
+            "n": "Tegenungan Waterfall",
+            "d": "A popular jungle waterfall nearby."
+          }
+        ]
+      },
+      "canggu": {
+        "name": "Canggu",
+        "main": [
+          {
+            "n": "Echo Beach",
+            "d": "A surf-and-sunset black-sand beach."
+          },
+          {
+            "n": "Tanah Lot",
+            "d": "A sea temple on a rock, dramatic at sunset."
+          },
+          {
+            "n": "Rice-field cafes",
+            "d": "Cafes and beach clubs set among the paddies."
+          }
+        ]
+      },
+      "jakarta": {
+        "name": "Jakarta",
+        "main": [
+          {
+            "n": "National Monument (Monas)",
+            "d": "The obelisk in the central square."
+          },
+          {
+            "n": "Kota Tua",
+            "d": "The old town of Dutch colonial buildings."
+          },
+          {
+            "n": "Istiqlal Mosque",
+            "d": "Southeast Asia's largest mosque, facing the cathedral."
+          }
+        ]
+      },
+      "yogyakarta": {
+        "name": "Yogyakarta",
+        "main": [
+          {
+            "n": "Borobudur",
+            "d": "The colossal 9th-century Buddhist temple, breathtaking at sunrise (UNESCO)."
+          },
+          {
+            "n": "Prambanan",
+            "d": "The towering Hindu temple complex just east of the city (UNESCO)."
+          },
+          {
+            "n": "Kraton",
+            "d": "The Sultan's Palace, a living royal court in the city center."
+          },
+          {
+            "n": "Malioboro Street",
+            "d": "The main market and shopping thoroughfare."
+          }
+        ],
+        "more": [
+          {
+            "n": "Mount Merapi",
+            "d": "Jeep tours around the slopes of the active volcano."
+          },
+          {
+            "n": "Taman Sari",
+            "d": "The old royal water castle and its bathing pools."
+          }
+        ]
+      }
+    }
+  },
+  "MY": {
+    "main": [
+      {
+        "n": "Petronas Towers",
+        "d": "Kuala Lumpur's twin skyscrapers with a sky bridge and observation deck."
+      },
+      {
+        "n": "Batu Caves",
+        "d": "Hilltop Hindu shrine reached by a rainbow staircase past a giant statue."
+      },
+      {
+        "n": "George Town",
+        "d": "Penang's old town of street art, colonial shophouses, and food."
+      }
+    ],
+    "more": [
+      {
+        "n": "Cameron Highlands",
+        "d": "Cool hills of tea plantations and mossy forest."
+      }
+    ],
+    "cities": {
+      "george town": {
+        "name": "George Town",
+        "main": [
+          {
+            "n": "UNESCO Old Town",
+            "d": "Streets of Straits-Chinese shophouses, temples, and clan houses, best explored on foot."
+          },
+          {
+            "n": "Clan Jetties",
+            "d": "Waterfront stilt villages of the Chinese clans; Chew Jetty is the largest."
+          },
+          {
+            "n": "Kek Lok Si Temple",
+            "d": "A vast hillside Buddhist temple complex above Air Itam, lit up for Chinese New Year."
+          },
+          {
+            "n": "Penang Hill",
+            "d": "A funicular railway climbs to cool hilltop views over the city and strait."
+          },
+          {
+            "n": "Street art",
+            "d": "Ernest Zacharevic's murals and wrought-iron cartoons scattered through the old town."
+          }
+        ],
+        "more": [
+          {
+            "n": "Pinang Peranakan Mansion",
+            "d": "A lavishly restored Baba-Nyonya merchant's house and museum."
+          },
+          {
+            "n": "Penang National Park",
+            "d": "Jungle trails to Monkey Beach and a meromictic lake at the island's tip."
+          }
+        ]
+      },
+      "kuala lumpur": {
+        "name": "Kuala Lumpur",
+        "main": [
+          {
+            "n": "Petronas Twin Towers",
+            "d": "The steel-clad twin skyscrapers with a skybridge and an observation deck."
+          },
+          {
+            "n": "Batu Caves",
+            "d": "A Hindu cave shrine up 272 rainbow steps, guarded by a giant golden statue."
+          },
+          {
+            "n": "Merdeka Square & old town",
+            "d": "The colonial square and the Moorish Sultan Abdul Samad building."
+          },
+          {
+            "n": "Petaling Street",
+            "d": "The bustling market heart of Chinatown, temples and stalls."
+          }
+        ],
+        "more": [
+          {
+            "n": "KL Tower (Menara KL)",
+            "d": "A hilltop telecom tower with a Sky Box viewing deck."
+          },
+          {
+            "n": "KL Bird Park",
+            "d": "A huge walk-in aviary in the Lake Gardens."
+          }
+        ]
+      }
+    }
+  },
+  "SG": {
+    "main": [
+      {
+        "n": "Gardens by the Bay",
+        "d": "Futuristic gardens with the giant Supertree grove and cooled domes."
+      },
+      {
+        "n": "Marina Bay Sands",
+        "d": "The boat-topped hotel with a rooftop infinity pool and skyline views."
+      },
+      {
+        "n": "Sentosa",
+        "d": "Resort island with beaches, Universal Studios, and cable cars."
+      }
+    ],
+    "more": [
+      {
+        "n": "Tiong Bahru",
+        "d": "Low-rise Art Deco neighborhood of indie cafes and a classic market."
+      }
+    ],
+    "cities": {
+      "singapore": {
+        "name": "Singapore",
+        "main": [
+          {
+            "n": "Gardens by the Bay",
+            "d": "The Supertree grove and the cooled Flower Dome and Cloud Forest domes."
+          },
+          {
+            "n": "Marina Bay waterfront",
+            "d": "The boat-topped Marina Bay Sands, Merlion Park, and the nightly light show."
+          },
+          {
+            "n": "Chinatown, Little India & Kampong Glam",
+            "d": "The historic ethnic quarters, each great for food and temples."
+          },
+          {
+            "n": "Sentosa",
+            "d": "The resort island of beaches, Universal Studios, and cable cars."
+          }
+        ],
+        "more": [
+          {
+            "n": "Singapore Botanic Gardens",
+            "d": "A UNESCO garden with the National Orchid Garden."
+          },
+          {
+            "n": "Hawker centres",
+            "d": "Maxwell and Old Airport Road, the heart of local eating."
+          }
+        ]
+      }
+    }
+  },
+  "PH": {
+    "main": [
+      {
+        "n": "El Nido",
+        "d": "Palawan bay of limestone cliffs, lagoons, and island-hopping tours."
+      },
+      {
+        "n": "Chocolate Hills",
+        "d": "Bohol's landscape of hundreds of symmetrical grassy mounds."
+      },
+      {
+        "n": "Banaue Rice Terraces",
+        "d": "Ancient terraces carved into the mountains of Luzon."
+      }
+    ],
+    "more": [
+      {
+        "n": "Siargao",
+        "d": "Surf island of palm forests, lagoons, and tidal rock pools."
+      }
+    ],
+    "cities": {
+      "manila": {
+        "name": "Manila",
+        "main": [
+          {
+            "n": "Intramuros",
+            "d": "The walled Spanish colonial old city, with Fort Santiago."
+          },
+          {
+            "n": "San Agustin Church",
+            "d": "The oldest stone church in the Philippines, a UNESCO site."
+          },
+          {
+            "n": "Rizal Park",
+            "d": "The central park honoring the national hero, Jose Rizal."
+          },
+          {
+            "n": "Binondo",
+            "d": "The world's oldest Chinatown, a paradise for food."
+          }
+        ],
+        "more": [
+          {
+            "n": "National Museum complex",
+            "d": "Fine arts, anthropology, and natural history, free to enter."
+          },
+          {
+            "n": "Manila Bay sunset",
+            "d": "The classic baywalk sunset over the harbor."
+          }
+        ]
+      },
+      "cebu": {
+        "name": "Cebu",
+        "main": [
+          {
+            "n": "Magellan's Cross & Basilica",
+            "d": "The cross and Santo Nino basilica, the birthplace of Philippine Christianity."
+          },
+          {
+            "n": "Kawasan Falls",
+            "d": "Turquoise tiered falls and canyoneering, in the south of the island."
+          },
+          {
+            "n": "Oslob & Moalboal",
+            "d": "Whale sharks at Oslob and the sardine run at Moalboal, down the coast."
+          },
+          {
+            "n": "Temple of Leah & Sirao",
+            "d": "A grand hilltop 'temple' and flower garden above the city."
+          }
+        ],
+        "more": [
+          {
+            "n": "Bohol",
+            "d": "The Chocolate Hills and tiny tarsiers, a ferry away."
+          },
+          {
+            "n": "Malapascua & Bantayan",
+            "d": "Diving and white-sand island escapes to the north."
+          }
+        ]
+      },
+      "siargao": {
+        "name": "Siargao",
+        "main": [
+          {
+            "n": "Cloud 9",
+            "d": "The famous reef surf break with its long boardwalk."
+          },
+          {
+            "n": "Island hopping",
+            "d": "Naked, Daku, and Guyam, the white-sand islets offshore."
+          },
+          {
+            "n": "Sugba Lagoon",
+            "d": "A jade lagoon for kayaking, with a diving platform."
+          },
+          {
+            "n": "Magpupungko rock pools",
+            "d": "Tidal rock pools that emerge by the sea at low tide."
+          }
+        ],
+        "more": [
+          {
+            "n": "Maasin River",
+            "d": "The famous leaning coconut palm over the water."
+          },
+          {
+            "n": "Coconut viewpoint",
+            "d": "A lookout over the island's vast palm forest."
+          }
+        ]
+      }
+    }
+  },
+  "JP": {
+    "main": [
+      {
+        "n": "Fushimi Inari Shrine",
+        "d": "Kyoto shrine with thousands of vermilion torii gates up a hillside."
+      },
+      {
+        "n": "Senso-ji",
+        "d": "Tokyo's oldest temple, reached through a lantern-hung market street."
+      },
+      {
+        "n": "Mount Fuji",
+        "d": "The iconic volcano, climbed in summer and admired year-round."
+      },
+      {
+        "n": "Itsukushima Shrine",
+        "d": "Miyajima's floating torii gate that stands in the sea at high tide."
+      },
+      {
+        "n": "Nara Park",
+        "d": "Park of free-roaming deer among ancient temples and a giant Buddha."
+      }
+    ],
+    "more": [
+      {
+        "n": "Kanazawa",
+        "d": "Well-preserved geisha and samurai districts and a famed garden."
+      },
+      {
+        "n": "Koya-san",
+        "d": "Mountaintop temple town where you can stay overnight with monks."
+      }
+    ],
+    "cities": {
+      "tokyo": {
+        "name": "Tokyo",
+        "main": [
+          {
+            "n": "Senso-ji",
+            "d": "The city's oldest temple, reached through a market street in Asakusa."
+          },
+          {
+            "n": "Shibuya Crossing",
+            "d": "The famous scramble crossing, busiest at night."
+          },
+          {
+            "n": "Meiji Shrine",
+            "d": "A forested Shinto shrine beside Harajuku."
+          },
+          {
+            "n": "Tokyo Skytree",
+            "d": "The 634-meter tower with observation decks."
+          },
+          {
+            "n": "teamLab",
+            "d": "Immersive digital-art museums (book ahead)."
+          }
+        ],
+        "more": [
+          {
+            "n": "Tsukiji Outer Market",
+            "d": "Stalls of fresh seafood and street food."
+          }
+        ]
+      },
+      "kyoto": {
+        "name": "Kyoto",
+        "main": [
+          {
+            "n": "Fushimi Inari Shrine",
+            "d": "Thousands of vermilion torii gates up a hillside."
+          },
+          {
+            "n": "Kiyomizu-dera",
+            "d": "A hillside temple on stilts with city views."
+          },
+          {
+            "n": "Arashiyama Bamboo Grove",
+            "d": "A path through towering green bamboo."
+          },
+          {
+            "n": "Kinkaku-ji",
+            "d": "The gold-leaf-covered Golden Pavilion by a pond."
+          },
+          {
+            "n": "Gion",
+            "d": "The historic geisha district of wooden teahouses."
+          }
+        ],
+        "more": [
+          {
+            "n": "Nishiki Market",
+            "d": "A narrow arcade of Kyoto food specialties."
+          }
+        ]
+      },
+      "osaka": {
+        "name": "Osaka",
+        "main": [
+          {
+            "n": "Osaka Castle",
+            "d": "The reconstructed keep in a moated park."
+          },
+          {
+            "n": "Dotonbori",
+            "d": "The neon canal district of street food and the Glico sign."
+          },
+          {
+            "n": "Universal Studios Japan",
+            "d": "The theme park, with Super Nintendo World."
+          }
+        ],
+        "more": [
+          {
+            "n": "Kuromon Market",
+            "d": "A covered market known as 'Osaka's kitchen'."
+          }
+        ]
+      }
+    }
+  },
+  "KR": {
+    "main": [
+      {
+        "n": "Gyeongbokgung",
+        "d": "Seoul's grand royal palace with a changing-of-the-guard ceremony."
+      },
+      {
+        "n": "Bukchon Hanok Village",
+        "d": "Hilly lanes of traditional wooden houses between two palaces."
+      },
+      {
+        "n": "Gamcheon Culture Village",
+        "d": "Busan hillside of brightly painted houses and murals."
+      }
+    ],
+    "more": [
+      {
+        "n": "Jeju Island",
+        "d": "Volcanic island of craters, lava tubes, and coastal trails."
+      }
+    ],
+    "cities": {
+      "seoul": {
+        "name": "Seoul",
+        "main": [
+          {
+            "n": "Gyeongbokgung Palace",
+            "d": "The grand Joseon royal palace with a changing-of-the-guard ceremony."
+          },
+          {
+            "n": "Bukchon Hanok Village",
+            "d": "Lanes of traditional hanok houses set between the palaces."
+          },
+          {
+            "n": "N Seoul Tower",
+            "d": "The Namsan hilltop tower with sweeping city views."
+          },
+          {
+            "n": "Gwangjang Market",
+            "d": "A classic market for bindaetteok, mayak gimbap, and street eats."
+          },
+          {
+            "n": "Myeongdong",
+            "d": "The packed shopping and street-food district."
+          }
+        ],
+        "more": [
+          {
+            "n": "Bukhansan National Park",
+            "d": "Granite peaks and temples right on the city's edge."
+          },
+          {
+            "n": "DMZ tours",
+            "d": "Guided trips to the Korean border zone, north of the city."
+          }
+        ]
+      },
+      "busan": {
+        "name": "Busan",
+        "main": [
+          {
+            "n": "Gamcheon Culture Village",
+            "d": "A hillside of brightly painted houses, murals, and art."
+          },
+          {
+            "n": "Haeundae Beach",
+            "d": "The city's famous beach and boardwalk."
+          },
+          {
+            "n": "Jagalchi Market",
+            "d": "Korea's largest seafood market, right on the water."
+          },
+          {
+            "n": "Haedong Yonggungsa",
+            "d": "A rare Buddhist temple set on the seaside rocks."
+          }
+        ],
+        "more": [
+          {
+            "n": "Beomeosa Temple",
+            "d": "A serene mountainside temple above the city."
+          },
+          {
+            "n": "Taejongdae",
+            "d": "Cliffs and a lighthouse on the southern headland."
+          }
+        ]
+      }
+    }
+  },
+  "CN": {
+    "main": [
+      {
+        "n": "Great Wall",
+        "d": "The vast ancient wall, with popular restored sections near Beijing."
+      },
+      {
+        "n": "Forbidden City",
+        "d": "Beijing's enormous imperial palace complex."
+      },
+      {
+        "n": "Terracotta Army",
+        "d": "Thousands of life-size clay soldiers guarding a tomb near Xi'an."
+      },
+      {
+        "n": "Li River",
+        "d": "Karst peaks along the river between Guilin and Yangshuo."
+      }
+    ],
+    "more": [
+      {
+        "n": "Zhangjiajie",
+        "d": "Towering sandstone pillars that inspired the floating peaks in Avatar."
+      }
+    ],
+    "cities": {
+      "beijing": {
+        "name": "Beijing",
+        "main": [
+          {
+            "n": "Great Wall at Mutianyu",
+            "d": "A well-restored, less-crowded section with a cable car."
+          },
+          {
+            "n": "Forbidden City",
+            "d": "The vast imperial palace at the city's heart."
+          },
+          {
+            "n": "Temple of Heaven",
+            "d": "A serene circular temple set in a large park."
+          },
+          {
+            "n": "Summer Palace",
+            "d": "Imperial lakeside gardens and pavilions."
+          },
+          {
+            "n": "Tiananmen Square",
+            "d": "The monumental central square by the Forbidden City."
+          }
+        ]
+      },
+      "shanghai": {
+        "name": "Shanghai",
+        "main": [
+          {
+            "n": "The Bund",
+            "d": "The riverfront promenade of colonial-era facades facing the skyline."
+          },
+          {
+            "n": "Yu Garden",
+            "d": "A classical Ming-era garden and bazaar in the old town."
+          },
+          {
+            "n": "Oriental Pearl Tower",
+            "d": "The landmark TV tower in Pudong."
+          },
+          {
+            "n": "Nanjing Road",
+            "d": "The famous pedestrian shopping street."
+          }
+        ],
+        "more": [
+          {
+            "n": "Zhujiajiao",
+            "d": "A canal water town on the city's outskirts."
+          }
+        ]
+      },
+      "xi an": {
+        "name": "Xi'an",
+        "main": [
+          {
+            "n": "Terracotta Army",
+            "d": "Thousands of life-size clay soldiers guarding an emperor's tomb."
+          },
+          {
+            "n": "Xi'an City Wall",
+            "d": "The intact Ming-era wall you can cycle around."
+          },
+          {
+            "n": "Muslim Quarter",
+            "d": "Lantern-lit lanes of street food near the Drum Tower."
+          },
+          {
+            "n": "Big Wild Goose Pagoda",
+            "d": "A Tang-dynasty Buddhist pagoda."
+          }
+        ]
+      },
+      "chengdu": {
+        "name": "Chengdu",
+        "main": [
+          {
+            "n": "Giant Panda Breeding Base",
+            "d": "See giant pandas up close, best in the morning."
+          },
+          {
+            "n": "Jinli Ancient Street",
+            "d": "A restored old street of snacks and teahouses."
+          },
+          {
+            "n": "People's Park",
+            "d": "Locals' teahouses, matchmaking corner, and dancing."
+          }
+        ],
+        "more": [
+          {
+            "n": "Leshan Giant Buddha",
+            "d": "A 71-meter cliff-carved Buddha, a day trip south."
+          }
+        ]
+      },
+      "guilin": {
+        "name": "Guilin",
+        "main": [
+          {
+            "n": "Li River cruise",
+            "d": "The famous karst-peak river cruise to Yangshuo."
+          },
+          {
+            "n": "Reed Flute Cave",
+            "d": "A colorfully lit limestone cavern."
+          },
+          {
+            "n": "Elephant Trunk Hill",
+            "d": "The city's emblematic riverside rock arch."
+          }
+        ]
+      }
+    }
+  },
+  "IN": {
+    "main": [
+      {
+        "n": "Taj Mahal",
+        "d": "The white-marble mausoleum in Agra, best at dawn."
+      },
+      {
+        "n": "Amber Fort",
+        "d": "Hilltop fort-palace above Jaipur, reached by a winding ramp."
+      },
+      {
+        "n": "Varanasi Ghats",
+        "d": "Riverside steps on the Ganges where pilgrims bathe and cremate."
+      },
+      {
+        "n": "Golden Temple",
+        "d": "Amritsar's gilded Sikh shrine set in a sacred pool."
+      }
+    ],
+    "more": [
+      {
+        "n": "Hampi",
+        "d": "Boulder-strewn landscape scattered with ruined temples of a lost empire."
+      },
+      {
+        "n": "Backwaters of Kerala",
+        "d": "Palm-lined canals cruised on converted rice barges."
+      }
+    ],
+    "cities": {
+      "delhi": {
+        "name": "Delhi",
+        "main": [
+          {
+            "n": "Red Fort",
+            "d": "The vast Mughal fort of red sandstone in Old Delhi."
+          },
+          {
+            "n": "Qutub Minar",
+            "d": "A 73-meter medieval victory tower and complex."
+          },
+          {
+            "n": "Humayun's Tomb",
+            "d": "The garden tomb that foreshadowed the Taj Mahal."
+          },
+          {
+            "n": "India Gate",
+            "d": "The war-memorial arch on the ceremonial avenue."
+          },
+          {
+            "n": "Jama Masjid",
+            "d": "India's largest mosque, in Old Delhi."
+          }
+        ],
+        "more": [
+          {
+            "n": "Lotus Temple",
+            "d": "A serene Baha'i house of worship shaped like a lotus."
+          }
+        ]
+      },
+      "mumbai": {
+        "name": "Mumbai",
+        "main": [
+          {
+            "n": "Gateway of India",
+            "d": "The waterfront arch overlooking the harbor."
+          },
+          {
+            "n": "Marine Drive",
+            "d": "The seafront promenade known as the Queen's Necklace."
+          },
+          {
+            "n": "Elephanta Caves",
+            "d": "Rock-cut Hindu cave temples on an island by ferry."
+          },
+          {
+            "n": "Chhatrapati Shivaji Terminus",
+            "d": "The ornate Victorian Gothic railway station."
+          }
+        ],
+        "more": [
+          {
+            "n": "Dhobi Ghat",
+            "d": "The city's vast open-air laundry."
+          }
+        ]
+      },
+      "jaipur": {
+        "name": "Jaipur",
+        "main": [
+          {
+            "n": "Amber Fort",
+            "d": "The hilltop fort-palace above a lake outside the city."
+          },
+          {
+            "n": "Hawa Mahal",
+            "d": "The pink 'Palace of Winds' with its honeycomb facade."
+          },
+          {
+            "n": "City Palace",
+            "d": "The still-royal complex of courtyards and museums."
+          },
+          {
+            "n": "Jantar Mantar",
+            "d": "An 18th-century observatory of giant stone instruments."
+          }
+        ]
+      },
+      "agra": {
+        "name": "Agra",
+        "main": [
+          {
+            "n": "Taj Mahal",
+            "d": "The white-marble mausoleum, best at dawn."
+          },
+          {
+            "n": "Agra Fort",
+            "d": "The red-sandstone Mughal fort with Taj views."
+          }
+        ],
+        "more": [
+          {
+            "n": "Fatehpur Sikri",
+            "d": "A ghost city of red palaces, an hour west."
+          }
+        ]
+      },
+      "goa": {
+        "name": "Goa",
+        "main": [
+          {
+            "n": "North Goa beaches",
+            "d": "Baga, Calangute, and Anjuna, with the Wednesday flea market."
+          },
+          {
+            "n": "Old Goa churches",
+            "d": "The Basilica of Bom Jesus and Se Cathedral, a UNESCO site."
+          },
+          {
+            "n": "Fort Aguada",
+            "d": "A Portuguese clifftop fort and lighthouse over the sea."
+          },
+          {
+            "n": "South Goa beaches",
+            "d": "Palolem and Agonda, the calmer, palm-fringed southern coast."
+          }
+        ],
+        "more": [
+          {
+            "n": "Dudhsagar Falls",
+            "d": "A towering four-tiered waterfall inland, by jeep or train."
+          },
+          {
+            "n": "Spice plantations",
+            "d": "Guided walks through the plantations of the interior."
+          }
+        ]
+      },
+      "rishikesh": {
+        "name": "Rishikesh",
+        "main": [
+          {
+            "n": "Laxman Jhula & Ram Jhula",
+            "d": "The iconic suspension footbridges over the Ganges."
+          },
+          {
+            "n": "Triveni Ghat aarti",
+            "d": "The mesmerizing evening river fire ceremony."
+          },
+          {
+            "n": "Yoga & ashrams",
+            "d": "The 'yoga capital of the world', including the ruined Beatles Ashram."
+          },
+          {
+            "n": "White-water rafting",
+            "d": "Grade II-IV Ganges rapids in the valley upstream."
+          }
+        ],
+        "more": [
+          {
+            "n": "Neelkanth Mahadev",
+            "d": "A revered hilltop Shiva temple, a trek or drive above town."
+          },
+          {
+            "n": "Waterfall hikes",
+            "d": "Short jungle walks to swimming falls around the valley."
+          }
+        ]
+      }
+    }
+  },
+  "LK": {
+    "main": [
+      {
+        "n": "Sigiriya",
+        "d": "Ancient rock fortress rising sheer from the plain, climbed via frescoes."
+      },
+      {
+        "n": "Temple of the Tooth",
+        "d": "Kandy shrine housing a relic of the Buddha's tooth."
+      },
+      {
+        "n": "Galle Fort",
+        "d": "Walled Dutch colonial town on the south coast."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ella",
+        "d": "Hill-country town of tea fields, waterfalls, and the Nine Arch Bridge."
+      }
+    ],
+    "cities": {
+      "colombo": {
+        "name": "Colombo",
+        "main": [
+          {
+            "n": "Galle Face Green",
+            "d": "The seafront promenade, best in the evening for its food stalls."
+          },
+          {
+            "n": "Gangaramaya Temple",
+            "d": "An eclectic, treasure-filled Buddhist temple."
+          },
+          {
+            "n": "Pettah Market",
+            "d": "The frenetic bazaar district around the red-and-white Jami Ul-Alfar mosque."
+          },
+          {
+            "n": "Old Dutch Hospital",
+            "d": "A restored colonial precinct of shops and restaurants."
+          }
+        ],
+        "more": [
+          {
+            "n": "National Museum",
+            "d": "The country's largest, in a grand colonial building."
+          },
+          {
+            "n": "Mount Lavinia",
+            "d": "The beach suburb just south of the center."
+          }
+        ]
+      },
+      "ella": {
+        "name": "Ella",
+        "main": [
+          {
+            "n": "Nine Arch Bridge",
+            "d": "The colonial railway viaduct arching through the jungle."
+          },
+          {
+            "n": "Little Adam's Peak",
+            "d": "An easy hike to a viewpoint over the tea country."
+          },
+          {
+            "n": "Ella Rock",
+            "d": "A tougher hike rewarded with sweeping highland views."
+          },
+          {
+            "n": "Ravana Falls",
+            "d": "A wide roadside waterfall just outside town."
+          }
+        ],
+        "more": [
+          {
+            "n": "The Kandy-Ella train",
+            "d": "One of the world's great scenic rail journeys."
+          },
+          {
+            "n": "Tea plantations",
+            "d": "Factory tours and walks through the hillside estates."
+          }
+        ]
+      }
+    }
+  },
+  "NP": {
+    "main": [
+      {
+        "n": "Boudhanath",
+        "d": "One of the world's largest Buddhist stupas, circled by pilgrims."
+      },
+      {
+        "n": "Durbar Square",
+        "d": "Kathmandu's old royal plaza of temples and palaces."
+      },
+      {
+        "n": "Pokhara",
+        "d": "Lakeside town and gateway to the Annapurna treks."
+      }
+    ],
+    "more": [
+      {
+        "n": "Bandipur",
+        "d": "Preserved hilltop trading town with Himalayan views."
+      }
+    ]
+  },
+  "TR": {
+    "main": [
+      {
+        "n": "Hagia Sophia",
+        "d": "Istanbul's monumental former church and mosque under a vast dome."
+      },
+      {
+        "n": "Blue Mosque",
+        "d": "Istanbul mosque famed for its cascade of domes and blue tilework."
+      },
+      {
+        "n": "Cappadocia",
+        "d": "Surreal rock valleys, cave dwellings, and dawn hot-air balloons."
+      },
+      {
+        "n": "Pamukkale",
+        "d": "White travertine terraces of mineral pools beside ancient Hierapolis."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ephesus",
+        "d": "Extensive Greco-Roman ruins including a grand library facade."
+      }
+    ],
+    "cities": {
+      "istanbul": {
+        "name": "Istanbul",
+        "main": [
+          {
+            "n": "Hagia Sophia",
+            "d": "The monumental former church and mosque under a vast dome."
+          },
+          {
+            "n": "Blue Mosque",
+            "d": "The imperial mosque of cascading domes and blue tilework."
+          },
+          {
+            "n": "Topkapi Palace",
+            "d": "The Ottoman sultans' palace over the Bosphorus."
+          },
+          {
+            "n": "Grand Bazaar",
+            "d": "One of the world's oldest and largest covered markets."
+          },
+          {
+            "n": "Bosphorus cruise",
+            "d": "A boat between the European and Asian shores."
+          }
+        ],
+        "more": [
+          {
+            "n": "Basilica Cistern",
+            "d": "The atmospheric underground Roman cistern."
+          }
+        ]
+      },
+      "antalya": {
+        "name": "Antalya",
+        "main": [
+          {
+            "n": "Kaleici",
+            "d": "The walled old town of Ottoman houses wrapped around a yacht marina."
+          },
+          {
+            "n": "Hadrian's Gate",
+            "d": "The ornate Roman triumphal gate into the old town."
+          },
+          {
+            "n": "Duden Waterfalls",
+            "d": "Falls that tumble straight into the Mediterranean."
+          },
+          {
+            "n": "Konyaalti & Lara beaches",
+            "d": "The city's long stretches of Mediterranean beach."
+          }
+        ],
+        "more": [
+          {
+            "n": "Aspendos & Perge",
+            "d": "A superb Roman theatre and ancient ruins nearby."
+          },
+          {
+            "n": "Antalya Museum",
+            "d": "One of Turkey's finest archaeological museums."
+          }
+        ]
+      },
+      "goreme": {
+        "name": "Goreme",
+        "main": [
+          {
+            "n": "Hot-air balloons",
+            "d": "The famous sunrise flights over Cappadocia's fairy chimneys."
+          },
+          {
+            "n": "Goreme Open-Air Museum",
+            "d": "Rock-cut churches with Byzantine frescoes (UNESCO)."
+          },
+          {
+            "n": "Valley hikes",
+            "d": "Trails through the Rose, Love, and Pigeon valleys of eroded rock."
+          },
+          {
+            "n": "Underground cities",
+            "d": "Vast subterranean refuges at Derinkuyu and Kaymakli."
+          }
+        ],
+        "more": [
+          {
+            "n": "Uchisar Castle",
+            "d": "The tallest rock citadel, with panoramic views."
+          },
+          {
+            "n": "Cave hotels",
+            "d": "Sleeping in a carved-rock room is part of the experience."
+          }
+        ]
+      }
+    }
+  },
+  "EG": {
+    "main": [
+      {
+        "n": "Pyramids of Giza",
+        "d": "The last standing ancient wonder, with the Great Sphinx nearby."
+      },
+      {
+        "n": "Karnak Temple",
+        "d": "Luxor's immense temple complex of columns and obelisks."
+      },
+      {
+        "n": "Valley of the Kings",
+        "d": "Royal tombs cut into the desert hills near Luxor."
+      },
+      {
+        "n": "Abu Simbel",
+        "d": "Colossal rock-cut temples of Ramses II near the Sudan border."
+      }
+    ],
+    "more": [
+      {
+        "n": "White Desert",
+        "d": "Wind-carved chalk formations glowing in the Sahara."
+      }
+    ],
+    "cities": {
+      "cairo": {
+        "name": "Cairo",
+        "main": [
+          {
+            "n": "Pyramids of Giza & Sphinx",
+            "d": "The last ancient wonder, on the city's edge."
+          },
+          {
+            "n": "Egyptian Museum",
+            "d": "Antiquities including Tutankhamun's treasures."
+          },
+          {
+            "n": "Khan el-Khalili",
+            "d": "The sprawling medieval bazaar."
+          },
+          {
+            "n": "Islamic Cairo",
+            "d": "Historic mosques and gates in the old city."
+          }
+        ],
+        "more": [
+          {
+            "n": "Coptic Cairo",
+            "d": "Ancient churches in the old Christian quarter."
+          }
+        ]
+      }
+    }
+  },
+  "MA": {
+    "main": [
+      {
+        "n": "Jemaa el-Fnaa",
+        "d": "Marrakech's famous square of food stalls, musicians, and snake charmers."
+      },
+      {
+        "n": "Chefchaouen",
+        "d": "The blue-washed mountain town of the Rif."
+      },
+      {
+        "n": "Fes el-Bali",
+        "d": "Fes's medieval walled medina, one of the world's largest car-free areas."
+      },
+      {
+        "n": "Sahara at Merzouga",
+        "d": "Golden dunes reached by camel, with overnight desert camps."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ait Benhaddou",
+        "d": "Fortified earthen village and film location on an old caravan route."
+      }
+    ],
+    "cities": {
+      "marrakech": {
+        "name": "Marrakech",
+        "main": [
+          {
+            "n": "Jemaa el-Fnaa",
+            "d": "The famous square of food stalls, musicians, and performers."
+          },
+          {
+            "n": "Medina & souks",
+            "d": "The walled old city's maze of markets."
+          },
+          {
+            "n": "Bahia Palace",
+            "d": "A 19th-century palace of courtyards and tilework."
+          },
+          {
+            "n": "Majorelle Garden",
+            "d": "The cobalt-blue garden once owned by Yves Saint Laurent."
+          }
+        ],
+        "more": [
+          {
+            "n": "Atlas Mountains",
+            "d": "Berber villages and peaks, a day trip away."
+          }
+        ]
+      }
+    }
+  },
+  "JO": {
+    "main": [
+      {
+        "n": "Petra",
+        "d": "The rose-red city carved into rock, entered through a narrow gorge."
+      },
+      {
+        "n": "Wadi Rum",
+        "d": "Desert of red sand and sandstone cliffs, toured by jeep or camel."
+      },
+      {
+        "n": "Dead Sea",
+        "d": "The lowest point on land, where you float in salt-heavy water."
+      }
+    ],
+    "more": [
+      {
+        "n": "Jerash",
+        "d": "Remarkably intact Roman city of colonnaded streets and theaters."
+      }
+    ]
+  },
+  "AE": {
+    "main": [
+      {
+        "n": "Burj Khalifa",
+        "d": "The world's tallest building, with observation decks over Dubai."
+      },
+      {
+        "n": "Sheikh Zayed Grand Mosque",
+        "d": "Abu Dhabi's vast white marble mosque with reflective pools."
+      },
+      {
+        "n": "Dubai Mall",
+        "d": "Enormous mall with an aquarium, fountains, and the tower at its doorstep."
+      }
+    ],
+    "more": [
+      {
+        "n": "Al Fahidi",
+        "d": "Dubai's restored old quarter of wind-tower houses and the creek."
+      }
+    ],
+    "cities": {
+      "dubai": {
+        "name": "Dubai",
+        "main": [
+          {
+            "n": "Burj Khalifa",
+            "d": "The world's tallest building, with 'At the Top' observation decks."
+          },
+          {
+            "n": "Dubai Mall & Fountain",
+            "d": "The vast mall beside the choreographed fountain show."
+          },
+          {
+            "n": "Old Dubai & the Creek",
+            "d": "Al Fahidi's wind-tower lanes, the gold and spice souks, and abra boats."
+          },
+          {
+            "n": "Palm Jumeirah",
+            "d": "The palm-shaped island with Atlantis and the beach boardwalk."
+          }
+        ],
+        "more": [
+          {
+            "n": "Desert safari",
+            "d": "Dune drives, camels, and dinner in the sands outside the city."
+          },
+          {
+            "n": "Museum of the Future",
+            "d": "A striking calligraphy-clad building of immersive exhibits."
+          }
+        ]
+      }
+    }
+  },
+  "ZA": {
+    "main": [
+      {
+        "n": "Table Mountain",
+        "d": "Cape Town's flat-topped peak, reached by cableway or hiking."
+      },
+      {
+        "n": "Kruger National Park",
+        "d": "One of Africa's great safari parks for the Big Five."
+      },
+      {
+        "n": "Cape of Good Hope",
+        "d": "Dramatic headland at the tip of the Cape Peninsula."
+      },
+      {
+        "n": "Robben Island",
+        "d": "The prison island where Mandela was held, toured from Cape Town."
+      }
+    ],
+    "more": [
+      {
+        "n": "Blyde River Canyon",
+        "d": "One of the world's largest green canyons, on the Panorama Route."
+      }
+    ],
+    "cities": {
+      "cape town": {
+        "name": "Cape Town",
+        "main": [
+          {
+            "n": "Table Mountain",
+            "d": "The flat-topped peak, by cableway or hiking."
+          },
+          {
+            "n": "V&A Waterfront",
+            "d": "The harbor of shops, restaurants, and the aquarium."
+          },
+          {
+            "n": "Cape of Good Hope",
+            "d": "The dramatic headland at the peninsula's tip."
+          },
+          {
+            "n": "Robben Island",
+            "d": "The prison island where Mandela was held, by ferry."
+          }
+        ],
+        "more": [
+          {
+            "n": "Boulders Beach",
+            "d": "A colony of African penguins near Simon's Town."
+          }
+        ]
+      }
+    }
+  },
+  "KE": {
+    "main": [
+      {
+        "n": "Maasai Mara",
+        "d": "Savanna reserve famed for big cats and the wildebeest migration."
+      },
+      {
+        "n": "Amboseli",
+        "d": "Elephant-rich park with views of Kilimanjaro across the border."
+      },
+      {
+        "n": "Diani Beach",
+        "d": "White-sand Indian Ocean coast south of Mombasa."
+      }
+    ],
+    "more": [
+      {
+        "n": "Hell's Gate",
+        "d": "Rift Valley park you can walk or cycle among the wildlife."
+      }
+    ]
+  },
+  "ET": {
+    "main": [
+      {
+        "n": "Lalibela",
+        "d": "Medieval churches carved down into solid rock, still in use."
+      },
+      {
+        "n": "Simien Mountains",
+        "d": "Jagged highland range with gelada monkeys and big views."
+      },
+      {
+        "n": "Danakil Depression",
+        "d": "One of the hottest places on earth, with sulphur springs and a lava lake."
+      }
+    ],
+    "more": [
+      {
+        "n": "Gondar",
+        "d": "Old imperial capital with a walled compound of castles."
+      }
+    ]
+  },
+  "GR": {
+    "main": [
+      {
+        "n": "Acropolis",
+        "d": "Athens's ancient citadel crowned by the Parthenon."
+      },
+      {
+        "n": "Santorini",
+        "d": "Cliff-top white villages above a flooded volcanic caldera."
+      },
+      {
+        "n": "Meteora",
+        "d": "Monasteries perched atop towering rock pillars."
+      },
+      {
+        "n": "Delphi",
+        "d": "Mountainside ruins of the ancient oracle sanctuary."
+      }
+    ],
+    "more": [
+      {
+        "n": "Nafplio",
+        "d": "Elegant seaside old town below a Venetian hilltop fortress."
+      }
+    ],
+    "cities": {
+      "athens": {
+        "name": "Athens",
+        "main": [
+          {
+            "n": "Acropolis & Parthenon",
+            "d": "The ancient citadel crowning the city."
+          },
+          {
+            "n": "Acropolis Museum",
+            "d": "Sculptures and finds in a glass building below the hill."
+          },
+          {
+            "n": "Plaka",
+            "d": "The old quarter of neoclassical lanes under the Acropolis."
+          },
+          {
+            "n": "Ancient Agora",
+            "d": "The civic heart of classical Athens, with the Temple of Hephaestus."
+          }
+        ],
+        "more": [
+          {
+            "n": "Lycabettus Hill",
+            "d": "The city's highest point, for sunset views."
+          }
+        ]
+      }
+    }
+  },
+  "IT": {
+    "main": [
+      {
+        "n": "Colosseum",
+        "d": "Rome's giant ancient amphitheater."
+      },
+      {
+        "n": "Vatican Museums",
+        "d": "Galleries leading to the Sistine Chapel ceiling."
+      },
+      {
+        "n": "Grand Canal",
+        "d": "Venice's main waterway, best seen by vaporetto or gondola."
+      },
+      {
+        "n": "Florence Duomo",
+        "d": "The cathedral crowned by Brunelleschi's vast brick dome."
+      },
+      {
+        "n": "Cinque Terre",
+        "d": "Five cliff-side fishing villages linked by coastal trails."
+      }
+    ],
+    "more": [
+      {
+        "n": "Matera",
+        "d": "Ancient town of cave dwellings carved into a ravine."
+      }
+    ],
+    "cities": {
+      "rome": {
+        "name": "Rome",
+        "main": [
+          {
+            "n": "Colosseum",
+            "d": "The giant ancient amphitheater (book with the Forum)."
+          },
+          {
+            "n": "Vatican Museums & Sistine Chapel",
+            "d": "Galleries leading to Michelangelo's ceiling."
+          },
+          {
+            "n": "St. Peter's Basilica",
+            "d": "The vast church, with a climb up the dome."
+          },
+          {
+            "n": "Trevi Fountain",
+            "d": "The baroque fountain where you toss a coin."
+          },
+          {
+            "n": "Pantheon",
+            "d": "The remarkably intact ancient temple with its open oculus."
+          }
+        ],
+        "more": [
+          {
+            "n": "Roman Forum & Palatine",
+            "d": "The ruined civic heart of ancient Rome."
+          }
+        ]
+      },
+      "florence": {
+        "name": "Florence",
+        "main": [
+          {
+            "n": "Florence Duomo",
+            "d": "The cathedral crowned by Brunelleschi's dome (climbable)."
+          },
+          {
+            "n": "Uffizi Gallery",
+            "d": "Renaissance masterpieces including Botticelli's Venus."
+          },
+          {
+            "n": "Ponte Vecchio",
+            "d": "The medieval bridge lined with goldsmiths."
+          },
+          {
+            "n": "Galleria dell'Accademia",
+            "d": "Home of Michelangelo's David."
+          }
+        ],
+        "more": [
+          {
+            "n": "Piazzale Michelangelo",
+            "d": "The classic panoramic viewpoint over the city."
+          }
+        ]
+      },
+      "venice": {
+        "name": "Venice",
+        "main": [
+          {
+            "n": "St. Mark's Basilica",
+            "d": "The golden-domed cathedral on the great square."
+          },
+          {
+            "n": "Doge's Palace",
+            "d": "The Gothic palace and the Bridge of Sighs."
+          },
+          {
+            "n": "Grand Canal",
+            "d": "The main waterway, by vaporetto or gondola."
+          },
+          {
+            "n": "Rialto Bridge",
+            "d": "The famous arched bridge and its market."
+          }
+        ],
+        "more": [
+          {
+            "n": "Murano & Burano",
+            "d": "The glass and lace islands of the lagoon."
+          }
+        ]
+      },
+      "milan": {
+        "name": "Milan",
+        "main": [
+          {
+            "n": "Duomo di Milano",
+            "d": "The vast Gothic cathedral, with rooftop access."
+          },
+          {
+            "n": "Galleria Vittorio Emanuele II",
+            "d": "The ornate 19th-century shopping arcade."
+          },
+          {
+            "n": "The Last Supper",
+            "d": "Leonardo's mural at Santa Maria delle Grazie (book well ahead)."
+          },
+          {
+            "n": "Sforza Castle",
+            "d": "The Renaissance fortress and its museums."
+          }
+        ],
+        "more": [
+          {
+            "n": "Lake Como",
+            "d": "The scenic lake, an easy train day trip."
+          }
+        ]
+      }
+    }
+  },
+  "ES": {
+    "main": [
+      {
+        "n": "Sagrada Familia",
+        "d": "Gaudi's still-unfinished basilica in Barcelona."
+      },
+      {
+        "n": "Alhambra",
+        "d": "Granada's hilltop Moorish palace-fortress and gardens."
+      },
+      {
+        "n": "Park Guell",
+        "d": "Gaudi's mosaic-tiled park overlooking Barcelona."
+      },
+      {
+        "n": "Mezquita of Cordoba",
+        "d": "Mosque-cathedral of red-and-white arches."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ronda",
+        "d": "Cliff-top town split by a deep gorge and a stone bridge."
+      }
+    ],
+    "cities": {
+      "barcelona": {
+        "name": "Barcelona",
+        "main": [
+          {
+            "n": "Sagrada Familia",
+            "d": "Gaudi's still-unfinished basilica (book ahead)."
+          },
+          {
+            "n": "Park Guell",
+            "d": "Gaudi's mosaic park overlooking the city."
+          },
+          {
+            "n": "Gothic Quarter & La Rambla",
+            "d": "The medieval old town and its famous boulevard."
+          },
+          {
+            "n": "Casa Batllo",
+            "d": "Gaudi's whimsical, bone-like modernista house."
+          }
+        ],
+        "more": [
+          {
+            "n": "Montjuic",
+            "d": "A hill of gardens, museums, and the magic fountain."
+          }
+        ]
+      },
+      "madrid": {
+        "name": "Madrid",
+        "main": [
+          {
+            "n": "Prado Museum",
+            "d": "A world-class collection of European masters."
+          },
+          {
+            "n": "Retiro Park",
+            "d": "The grand city park with a boating lake and glass palace."
+          },
+          {
+            "n": "Royal Palace",
+            "d": "The lavish official royal residence."
+          },
+          {
+            "n": "Puerta del Sol & Plaza Mayor",
+            "d": "The city's central squares."
+          }
+        ],
+        "more": [
+          {
+            "n": "Toledo",
+            "d": "A walled medieval city, a short train ride south."
+          }
+        ]
+      },
+      "valencia": {
+        "name": "Valencia",
+        "main": [
+          {
+            "n": "City of Arts and Sciences",
+            "d": "Calatrava's futuristic white complex, with the Oceanografic aquarium."
+          },
+          {
+            "n": "Old Town & Cathedral",
+            "d": "The Miguelete tower and the cathedral's Holy Grail chapel."
+          },
+          {
+            "n": "Central Market",
+            "d": "A grand Modernista hall, one of Europe's great food markets."
+          },
+          {
+            "n": "Turia Gardens",
+            "d": "A long park laid out in the city's old diverted riverbed."
+          }
+        ],
+        "more": [
+          {
+            "n": "La Malvarrosa",
+            "d": "The city beach, near the birthplace of paella."
+          },
+          {
+            "n": "Bioparc",
+            "d": "An immersive African-themed zoo."
+          }
+        ]
+      },
+      "las palmas": {
+        "name": "Las Palmas",
+        "main": [
+          {
+            "n": "Playa de Las Canteras",
+            "d": "A long golden city beach sheltered by a natural reef."
+          },
+          {
+            "n": "Vegueta",
+            "d": "The historic old quarter and Casa de Colon, tied to Columbus."
+          },
+          {
+            "n": "Maspalomas Dunes",
+            "d": "Desert-like dunes and a lighthouse in the island's south."
+          },
+          {
+            "n": "Roque Nublo",
+            "d": "The iconic rock monolith in the volcanic highlands."
+          }
+        ],
+        "more": [
+          {
+            "n": "Puerto de Mogan",
+            "d": "A pretty canal-laced fishing village, the 'little Venice' of the island."
+          },
+          {
+            "n": "Tejeda",
+            "d": "Scenic mountain villages inside the ancient caldera."
+          }
+        ]
+      },
+      "seville": {
+        "name": "Seville",
+        "main": [
+          {
+            "n": "Real Alcazar",
+            "d": "A stunning Mudejar royal palace and its gardens."
+          },
+          {
+            "n": "Seville Cathedral & Giralda",
+            "d": "The vast Gothic cathedral and its Moorish bell tower."
+          },
+          {
+            "n": "Plaza de Espana",
+            "d": "The grand semicircular plaza in Maria Luisa Park."
+          },
+          {
+            "n": "Barrio Santa Cruz",
+            "d": "The old quarter of orange-scented lanes and hidden plazas."
+          }
+        ],
+        "more": [
+          {
+            "n": "Metropol Parasol",
+            "d": "The giant wooden 'mushrooms' with a rooftop walkway."
+          },
+          {
+            "n": "Triana",
+            "d": "The ceramics-and-flamenco quarter across the river."
+          }
+        ]
+      }
+    }
+  },
+  "PT": {
+    "main": [
+      {
+        "n": "Belem Tower",
+        "d": "Riverside fortress from Lisbon's age of exploration."
+      },
+      {
+        "n": "Pena Palace",
+        "d": "Sintra's flamboyant multicolored hilltop palace."
+      },
+      {
+        "n": "Douro Valley",
+        "d": "Terraced wine country cruised by boat or train."
+      }
+    ],
+    "more": [
+      {
+        "n": "Livraria Lello",
+        "d": "Porto's ornate old bookshop with a curved red staircase."
+      }
+    ],
+    "cities": {
+      "lisbon": {
+        "name": "Lisbon",
+        "main": [
+          {
+            "n": "Belem Tower",
+            "d": "The riverside fortress from the age of exploration."
+          },
+          {
+            "n": "Jeronimos Monastery",
+            "d": "The ornate Manueline monastery in Belem."
+          },
+          {
+            "n": "Alfama & Sao Jorge Castle",
+            "d": "The old Moorish quarter below the hilltop castle."
+          },
+          {
+            "n": "Tram 28",
+            "d": "The vintage tram that rattles through the old districts."
+          }
+        ],
+        "more": [
+          {
+            "n": "Sintra",
+            "d": "Fairy-tale palaces in the hills, a short train ride away."
+          }
+        ]
+      },
+      "porto": {
+        "name": "Porto",
+        "main": [
+          {
+            "n": "Ribeira",
+            "d": "The riverfront old town of tiled houses under the bridge."
+          },
+          {
+            "n": "Livraria Lello",
+            "d": "An ornate old bookshop with a curved red staircase."
+          },
+          {
+            "n": "Dom Luis I Bridge",
+            "d": "The double-deck iron bridge over the Douro."
+          },
+          {
+            "n": "Port cellars",
+            "d": "Tour and taste at the port lodges in Gaia."
+          }
+        ],
+        "more": [
+          {
+            "n": "Douro Valley",
+            "d": "Terraced wine country up the river."
+          }
+        ]
+      },
+      "funchal": {
+        "name": "Funchal",
+        "main": [
+          {
+            "n": "Monte & the cable car",
+            "d": "Ride up to the hilltop gardens, then toboggan down in wicker sledges."
+          },
+          {
+            "n": "Old Town (Zona Velha)",
+            "d": "The painted doors, cafes, and cable-car quarter by the sea."
+          },
+          {
+            "n": "Mercado dos Lavradores",
+            "d": "The colorful farmers' and fish market."
+          },
+          {
+            "n": "Cabo Girao",
+            "d": "One of Europe's highest sea-cliff skywalks, just west of town."
+          }
+        ],
+        "more": [
+          {
+            "n": "Levada walks",
+            "d": "Trails following the island's old irrigation channels through laurel forest."
+          },
+          {
+            "n": "Pico do Arieiro",
+            "d": "A high peak walk, spectacular above the clouds."
+          }
+        ]
+      },
+      "faro": {
+        "name": "Faro",
+        "main": [
+          {
+            "n": "Cidade Velha",
+            "d": "The walled old town with its cathedral and the Arco da Vila."
+          },
+          {
+            "n": "Ria Formosa",
+            "d": "A lagoon of islands, sandbars, and birdlife, explored by boat."
+          },
+          {
+            "n": "Praia de Faro",
+            "d": "The city's barrier-island beach."
+          },
+          {
+            "n": "Capela dos Ossos",
+            "d": "The eerie chapel lined with bones."
+          }
+        ],
+        "more": [
+          {
+            "n": "Tavira & Olhao",
+            "d": "Characterful Algarve towns a short train ride away."
+          },
+          {
+            "n": "Ilha Deserta",
+            "d": "An uninhabited sandbar island off the coast."
+          }
+        ]
+      }
+    }
+  },
+  "FR": {
+    "main": [
+      {
+        "n": "Eiffel Tower",
+        "d": "Paris's iron landmark, lit up each night."
+      },
+      {
+        "n": "Louvre",
+        "d": "The world's most-visited museum, home to the Mona Lisa."
+      },
+      {
+        "n": "Palace of Versailles",
+        "d": "Opulent royal palace and formal gardens outside Paris."
+      },
+      {
+        "n": "Mont-Saint-Michel",
+        "d": "Island abbey rising from tidal flats in Normandy."
+      }
+    ],
+    "more": [
+      {
+        "n": "Gorges du Verdon",
+        "d": "Turquoise river canyon in Provence, popular for kayaking."
+      }
+    ],
+    "cities": {
+      "paris": {
+        "name": "Paris",
+        "main": [
+          {
+            "n": "Eiffel Tower",
+            "d": "The iron landmark, lit up on the hour after dark."
+          },
+          {
+            "n": "Louvre",
+            "d": "The world's most-visited museum, home to the Mona Lisa."
+          },
+          {
+            "n": "Notre-Dame",
+            "d": "The Gothic cathedral on the Ile de la Cite."
+          },
+          {
+            "n": "Montmartre & Sacre-Coeur",
+            "d": "The hilltop artists' quarter and white basilica."
+          },
+          {
+            "n": "Arc de Triomphe",
+            "d": "The arch atop the Champs-Elysees, climbable for views."
+          }
+        ],
+        "more": [
+          {
+            "n": "Palace of Versailles",
+            "d": "The opulent palace and gardens, a train ride out."
+          }
+        ]
+      }
+    }
+  },
+  "DE": {
+    "main": [
+      {
+        "n": "Brandenburg Gate",
+        "d": "Berlin's neoclassical landmark and symbol of reunification."
+      },
+      {
+        "n": "Neuschwanstein",
+        "d": "The fairy-tale hilltop castle that inspired Disney."
+      },
+      {
+        "n": "Cologne Cathedral",
+        "d": "Twin-spired Gothic cathedral beside the Rhine."
+      },
+      {
+        "n": "Berlin Wall (East Side Gallery)",
+        "d": "The longest surviving stretch, painted with murals."
+      }
+    ],
+    "more": [
+      {
+        "n": "Saxon Switzerland",
+        "d": "Sandstone rock formations and a famous bridge near Dresden."
+      }
+    ],
+    "cities": {
+      "berlin": {
+        "name": "Berlin",
+        "main": [
+          {
+            "n": "Brandenburg Gate",
+            "d": "The neoclassical landmark and symbol of reunification."
+          },
+          {
+            "n": "Reichstag",
+            "d": "The parliament with a glass dome (free, book ahead)."
+          },
+          {
+            "n": "East Side Gallery",
+            "d": "The longest surviving stretch of the Wall, painted with murals."
+          },
+          {
+            "n": "Museum Island",
+            "d": "A cluster of five great museums on the Spree."
+          }
+        ],
+        "more": [
+          {
+            "n": "Checkpoint Charlie",
+            "d": "The famous Cold War crossing point."
+          }
+        ]
+      },
+      "munich": {
+        "name": "Munich",
+        "main": [
+          {
+            "n": "Marienplatz",
+            "d": "The central square with the Glockenspiel clock show."
+          },
+          {
+            "n": "English Garden",
+            "d": "A huge city park with beer gardens and river surfers."
+          },
+          {
+            "n": "Nymphenburg Palace",
+            "d": "The baroque summer palace and gardens."
+          }
+        ],
+        "more": [
+          {
+            "n": "Neuschwanstein",
+            "d": "The fairy-tale castle, a day trip into the Alps."
+          }
+        ]
+      }
+    }
+  },
+  "NL": {
+    "main": [
+      {
+        "n": "Rijksmuseum",
+        "d": "Amsterdam's grand museum of Dutch masters including Rembrandt."
+      },
+      {
+        "n": "Anne Frank House",
+        "d": "The canal house and hidden annex, now a museum (book ahead)."
+      },
+      {
+        "n": "Keukenhof",
+        "d": "Vast spring tulip gardens, open roughly March to May."
+      }
+    ],
+    "more": [
+      {
+        "n": "Kinderdijk",
+        "d": "A line of 18th-century working windmills, a UNESCO site."
+      }
+    ],
+    "cities": {
+      "amsterdam": {
+        "name": "Amsterdam",
+        "main": [
+          {
+            "n": "Rijksmuseum",
+            "d": "The grand museum of Dutch masters, including Rembrandt."
+          },
+          {
+            "n": "Van Gogh Museum",
+            "d": "The world's largest collection of the painter's work."
+          },
+          {
+            "n": "Anne Frank House",
+            "d": "The canal house and hidden annex (book well ahead)."
+          },
+          {
+            "n": "Canal cruise",
+            "d": "The UNESCO canal ring, best seen from the water."
+          }
+        ],
+        "more": [
+          {
+            "n": "Jordaan",
+            "d": "A charming district of cafes, galleries, and courtyards."
+          }
+        ]
+      }
+    }
+  },
+  "GB": {
+    "main": [
+      {
+        "n": "Tower of London",
+        "d": "Historic riverside fortress that guards the Crown Jewels."
+      },
+      {
+        "n": "British Museum",
+        "d": "Sweeping collection from the Rosetta Stone to the Parthenon marbles."
+      },
+      {
+        "n": "Stonehenge",
+        "d": "Prehistoric stone circle on Salisbury Plain."
+      },
+      {
+        "n": "Edinburgh Castle",
+        "d": "Fortress on a volcanic crag above the Scottish capital."
+      }
+    ],
+    "more": [
+      {
+        "n": "Isle of Skye",
+        "d": "Rugged Hebridean island of cliffs, pools, and jagged ridges."
+      }
+    ],
+    "cities": {
+      "london": {
+        "name": "London",
+        "main": [
+          {
+            "n": "Tower of London",
+            "d": "The riverside fortress guarding the Crown Jewels."
+          },
+          {
+            "n": "British Museum",
+            "d": "From the Rosetta Stone to the Parthenon marbles; free."
+          },
+          {
+            "n": "Westminster & Big Ben",
+            "d": "The Houses of Parliament and the famous clock tower."
+          },
+          {
+            "n": "Buckingham Palace",
+            "d": "The royal residence and the Changing of the Guard."
+          },
+          {
+            "n": "The London Eye",
+            "d": "The giant observation wheel on the South Bank."
+          }
+        ],
+        "more": [
+          {
+            "n": "Borough Market",
+            "d": "A historic food market near London Bridge."
+          }
+        ]
+      },
+      "leicester": {
+        "name": "Leicester",
+        "main": [
+          {
+            "n": "National Space Centre",
+            "d": "The UK's biggest space attraction, under a landmark rocket tower, with a planetarium."
+          },
+          {
+            "n": "King Richard III Visitor Centre",
+            "d": "Built over the car park where the lost king's grave was found; tells the discovery story."
+          },
+          {
+            "n": "Leicester Cathedral",
+            "d": "The medieval cathedral where Richard III was reburied in 2015."
+          },
+          {
+            "n": "The Golden Mile",
+            "d": "Belgrave Road's dazzling strip of Indian restaurants, sweet shops, and jewellers."
+          },
+          {
+            "n": "Leicester Market",
+            "d": "One of Europe's largest outdoor markets, trading for over 700 years."
+          }
+        ],
+        "more": [
+          {
+            "n": "New Walk Museum & Art Gallery",
+            "d": "A free museum of dinosaurs, an Egyptian gallery, and German Expressionist art."
+          },
+          {
+            "n": "Bradgate Park",
+            "d": "A wild deer park with ancient ruins and Old John tower, just outside the city."
+          },
+          {
+            "n": "King Power Stadium",
+            "d": "Home of Leicester City, whose 5000-1 title win is football's great fairy tale."
+          }
+        ]
+      }
+    }
+  },
+  "IE": {
+    "main": [
+      {
+        "n": "Cliffs of Moher",
+        "d": "Sheer Atlantic sea cliffs on the west coast."
+      },
+      {
+        "n": "Book of Kells",
+        "d": "The illuminated medieval gospels at Trinity College Dublin."
+      },
+      {
+        "n": "Ring of Kerry",
+        "d": "Scenic coastal driving loop around the Iveragh Peninsula."
+      }
+    ],
+    "more": [
+      {
+        "n": "Giant's Causeway",
+        "d": "Interlocking basalt columns on the Northern Ireland coast."
+      }
+    ],
+    "cities": {
+      "dublin": {
+        "name": "Dublin",
+        "main": [
+          {
+            "n": "Trinity College & Book of Kells",
+            "d": "The historic campus and its illuminated medieval gospels."
+          },
+          {
+            "n": "Guinness Storehouse",
+            "d": "The brewery experience ending at a rooftop bar."
+          },
+          {
+            "n": "Temple Bar",
+            "d": "The cobbled nightlife and cultural quarter."
+          },
+          {
+            "n": "Kilmainham Gaol",
+            "d": "The former prison central to Irish independence history."
+          }
+        ],
+        "more": [
+          {
+            "n": "St Stephen's Green",
+            "d": "A Victorian park in the city centre."
+          }
+        ]
+      }
+    }
+  },
+  "MX": {
+    "main": [
+      {
+        "n": "Chichen Itza",
+        "d": "The great Maya city crowned by the El Castillo pyramid."
+      },
+      {
+        "n": "Teotihuacan",
+        "d": "Ancient city of the Sun and Moon pyramids near Mexico City."
+      },
+      {
+        "n": "Tulum",
+        "d": "Cliff-top Maya ruins above a Caribbean beach."
+      },
+      {
+        "n": "Frida Kahlo Museum",
+        "d": "The Blue House where the painter lived, in Mexico City."
+      }
+    ],
+    "more": [
+      {
+        "n": "Hierve el Agua",
+        "d": "Petrified mineral 'waterfalls' and cliff-edge pools in Oaxaca."
+      }
+    ],
+    "cities": {
+      "mexico city": {
+        "name": "Mexico City",
+        "main": [
+          {
+            "n": "Zocalo",
+            "d": "The huge main square with the cathedral and Templo Mayor."
+          },
+          {
+            "n": "National Museum of Anthropology",
+            "d": "A superb pre-Hispanic collection in Chapultepec."
+          },
+          {
+            "n": "Frida Kahlo Museum",
+            "d": "The Blue House where the painter lived, in Coyoacan."
+          },
+          {
+            "n": "Teotihuacan",
+            "d": "The pyramids of the Sun and Moon, an hour northeast."
+          },
+          {
+            "n": "Chapultepec Castle",
+            "d": "The hilltop castle and park above Reforma."
+          }
+        ],
+        "more": [
+          {
+            "n": "Xochimilco",
+            "d": "Colorful trajinera boats on the old canals."
+          }
+        ]
+      },
+      "oaxaca": {
+        "name": "Oaxaca",
+        "main": [
+          {
+            "n": "Monte Alban",
+            "d": "The Zapotec hilltop ruins above the city."
+          },
+          {
+            "n": "Santo Domingo",
+            "d": "The lavish baroque church and cultural museum."
+          },
+          {
+            "n": "Zocalo & markets",
+            "d": "The plaza and the food markets of mole and mezcal."
+          }
+        ],
+        "more": [
+          {
+            "n": "Hierve el Agua",
+            "d": "Petrified mineral 'waterfalls' and cliff pools."
+          }
+        ]
+      },
+      "cancun": {
+        "name": "Cancun",
+        "main": [
+          {
+            "n": "Isla Mujeres",
+            "d": "A laid-back island of beaches, a short ferry away."
+          },
+          {
+            "n": "Cenotes",
+            "d": "Freshwater sinkholes for swimming in the jungle inland."
+          },
+          {
+            "n": "Playa Delfines",
+            "d": "A public beach with the Cancun sign and open water."
+          }
+        ],
+        "more": [
+          {
+            "n": "Chichen Itza",
+            "d": "The great Maya pyramid city, a day trip inland."
+          }
+        ]
+      },
+      "guadalajara": {
+        "name": "Guadalajara",
+        "main": [
+          {
+            "n": "Historic Centre",
+            "d": "The cathedral, plazas, and Teatro Degollado."
+          },
+          {
+            "n": "Tlaquepaque",
+            "d": "An artsy district of galleries and mariachi."
+          },
+          {
+            "n": "Hospicio Cabanas",
+            "d": "A UNESCO chapel with Orozco's murals."
+          }
+        ]
+      },
+      "merida": {
+        "name": "Merida",
+        "main": [
+          {
+            "n": "Plaza Grande",
+            "d": "The colonial main square, ringed by the cathedral and the Casa de Montejo."
+          },
+          {
+            "n": "Paseo de Montejo",
+            "d": "The grand tree-lined boulevard of old mansions and the Maya museum."
+          },
+          {
+            "n": "Uxmal",
+            "d": "A superbly preserved Maya city of Puuc architecture, an hour south."
+          },
+          {
+            "n": "Cenotes",
+            "d": "Freshwater sinkholes for swimming near Cuzama and Homun, an easy trip out."
+          }
+        ],
+        "more": [
+          {
+            "n": "Chichen Itza",
+            "d": "The great Maya pyramid city, closer to Merida than to Cancun."
+          },
+          {
+            "n": "Izamal",
+            "d": "The 'yellow city' of ochre-painted streets and a hilltop convent."
+          },
+          {
+            "n": "Celestun",
+            "d": "A coastal reserve where flamingos gather, west of the city."
+          }
+        ]
+      },
+      "tulum": {
+        "name": "Tulum",
+        "main": [
+          {
+            "n": "Tulum Ruins",
+            "d": "Maya ruins on a cliff above a turquoise Caribbean beach."
+          },
+          {
+            "n": "Cenotes",
+            "d": "Crystal sinkholes like Dos Ojos and Gran Cenote for swimming and diving."
+          },
+          {
+            "n": "Playa Paraiso",
+            "d": "The postcard white-sand beach below the ruins."
+          },
+          {
+            "n": "Sian Ka'an",
+            "d": "A vast biosphere reserve of lagoons and wildlife, south of town."
+          }
+        ],
+        "more": [
+          {
+            "n": "Akumal",
+            "d": "A calm bay to snorkel with sea turtles, up the coast."
+          },
+          {
+            "n": "Coba",
+            "d": "A jungle Maya site with a tall pyramid, inland."
+          }
+        ]
+      },
+      "san miguel de allende": {
+        "name": "San Miguel de Allende",
+        "main": [
+          {
+            "n": "Parroquia de San Miguel Arcangel",
+            "d": "The pink neo-Gothic church spires over the main square."
+          },
+          {
+            "n": "El Jardin",
+            "d": "The central plaza, the heart of town life."
+          },
+          {
+            "n": "Fabrica La Aurora",
+            "d": "An old textile factory reborn as art galleries and studios."
+          },
+          {
+            "n": "Rooftop bars & lanes",
+            "d": "The cobbled colonial streets and sunset rooftop views."
+          }
+        ],
+        "more": [
+          {
+            "n": "Canada de la Virgen",
+            "d": "An ancient pyramid site in the countryside outside town."
+          },
+          {
+            "n": "La Gruta hot springs",
+            "d": "Thermal pools and tunnels in the nearby hills."
+          }
+        ]
+      }
+    }
+  },
+  "BR": {
+    "main": [
+      {
+        "n": "Christ the Redeemer",
+        "d": "The mountaintop statue over Rio de Janeiro."
+      },
+      {
+        "n": "Sugarloaf Mountain",
+        "d": "Rio peak reached by cable car for bay views."
+      },
+      {
+        "n": "Iguazu Falls",
+        "d": "A vast wall of waterfalls on the Argentine border."
+      },
+      {
+        "n": "Copacabana",
+        "d": "Rio's famous crescent beach and promenade."
+      }
+    ],
+    "more": [
+      {
+        "n": "Lencois Maranhenses",
+        "d": "White dunes dotted with rain-fed turquoise lagoons."
+      }
+    ],
+    "cities": {
+      "rio de janeiro": {
+        "name": "Rio de Janeiro",
+        "main": [
+          {
+            "n": "Christ the Redeemer",
+            "d": "The mountaintop statue atop Corcovado, reached by cog train."
+          },
+          {
+            "n": "Sugarloaf Mountain",
+            "d": "Cable car up the granite peak for bay views."
+          },
+          {
+            "n": "Copacabana Beach",
+            "d": "The famous crescent beach and mosaic promenade."
+          },
+          {
+            "n": "Ipanema Beach",
+            "d": "Rio's chic beach, best at sunset from Arpoador."
+          },
+          {
+            "n": "Selaron Steps",
+            "d": "The tiled staircase between Lapa and Santa Teresa."
+          }
+        ],
+        "more": [
+          {
+            "n": "Tijuca National Park",
+            "d": "Urban rainforest with waterfalls and viewpoints."
+          }
+        ]
+      },
+      "sao paulo": {
+        "name": "Sao Paulo",
+        "main": [
+          {
+            "n": "Avenida Paulista & MASP",
+            "d": "The city's main avenue and its landmark art museum on red pillars."
+          },
+          {
+            "n": "Ibirapuera Park",
+            "d": "Sao Paulo's great park of museums and lakes."
+          },
+          {
+            "n": "Municipal Market",
+            "d": "The stained-glass market hall famous for mortadella sandwiches."
+          },
+          {
+            "n": "Beco do Batman",
+            "d": "An alley covered in ever-changing street art in Vila Madalena."
+          }
+        ],
+        "more": [
+          {
+            "n": "Pinacoteca",
+            "d": "The state art museum by the Luz station."
+          }
+        ]
+      },
+      "salvador": {
+        "name": "Salvador",
+        "main": [
+          {
+            "n": "Pelourinho",
+            "d": "The colorful UNESCO old town of baroque churches and cobbles."
+          },
+          {
+            "n": "Elevador Lacerda",
+            "d": "The Art Deco lift linking the upper and lower cities."
+          },
+          {
+            "n": "Farol da Barra",
+            "d": "The lighthouse and beach at the bay's mouth."
+          }
+        ]
+      },
+      "florianopolis": {
+        "name": "Florianopolis",
+        "main": [
+          {
+            "n": "Praia da Joaquina & Mole",
+            "d": "The island's famous surf and party beaches."
+          },
+          {
+            "n": "Lagoa da Conceicao",
+            "d": "The lagoon that is the hub of nightlife and watersports."
+          },
+          {
+            "n": "Santo Antonio de Lisboa",
+            "d": "An Azorean fishing village known for its oysters and sunsets."
+          },
+          {
+            "n": "Ilha do Campeche",
+            "d": "A protected island of clear water, trails, and ancient rock art."
+          }
+        ],
+        "more": [
+          {
+            "n": "Joaquina dunes",
+            "d": "Sandboarding on the dunes beside the beach."
+          },
+          {
+            "n": "North-island beaches",
+            "d": "Jurere and Ingleses, calmer and family-friendly."
+          }
+        ]
+      }
+    }
+  },
+  "AR": {
+    "main": [
+      {
+        "n": "Iguazu Falls",
+        "d": "Enormous chain of waterfalls shared with Brazil."
+      },
+      {
+        "n": "Perito Moreno Glacier",
+        "d": "A huge, advancing glacier you can watch calve into a lake."
+      },
+      {
+        "n": "La Boca",
+        "d": "Buenos Aires barrio of brightly painted houses and tango."
+      },
+      {
+        "n": "Recoleta Cemetery",
+        "d": "City of elaborate mausoleums, including Eva Peron's tomb."
+      }
+    ],
+    "more": [
+      {
+        "n": "Quebrada de Humahuaca",
+        "d": "Multicolored rock valley in the northern Andes."
+      }
+    ],
+    "cities": {
+      "buenos aires": {
+        "name": "Buenos Aires",
+        "main": [
+          {
+            "n": "Caminito",
+            "d": "The brightly painted lane of La Boca and tango."
+          },
+          {
+            "n": "Recoleta Cemetery",
+            "d": "A city of ornate mausoleums, including Eva Peron's."
+          },
+          {
+            "n": "Plaza de Mayo",
+            "d": "The historic square with the pink Casa Rosada."
+          },
+          {
+            "n": "San Telmo",
+            "d": "Cobbled streets and a famous Sunday antiques market."
+          }
+        ],
+        "more": [
+          {
+            "n": "Teatro Colon",
+            "d": "The grand opera house, by guided tour."
+          }
+        ]
+      }
+    }
+  },
+  "PE": {
+    "main": [
+      {
+        "n": "Machu Picchu",
+        "d": "The Inca citadel high in the cloud forest above the Urubamba."
+      },
+      {
+        "n": "Sacred Valley",
+        "d": "Inca ruins and markets along the river near Cusco."
+      },
+      {
+        "n": "Rainbow Mountain",
+        "d": "A striped, mineral-colored ridge at high altitude."
+      },
+      {
+        "n": "Lake Titicaca",
+        "d": "The high-altitude lake with the floating Uros reed islands."
+      }
+    ],
+    "more": [
+      {
+        "n": "Nazca Lines",
+        "d": "Giant ancient designs in the desert, seen from the air."
+      }
+    ],
+    "cities": {
+      "cusco": {
+        "name": "Cusco",
+        "main": [
+          {
+            "n": "Plaza de Armas",
+            "d": "The colonial heart with the cathedral and Inca foundations."
+          },
+          {
+            "n": "Sacsayhuaman",
+            "d": "Massive Inca stone walls on a hill above the city."
+          },
+          {
+            "n": "San Pedro Market",
+            "d": "A lively local market of produce and crafts."
+          },
+          {
+            "n": "Sacred Valley",
+            "d": "Inca ruins and markets along the river, and the gateway to Machu Picchu."
+          }
+        ],
+        "more": [
+          {
+            "n": "Rainbow Mountain",
+            "d": "A striped high-altitude ridge, a long day trip."
+          }
+        ]
+      },
+      "lima": {
+        "name": "Lima",
+        "main": [
+          {
+            "n": "Historic Centre",
+            "d": "The UNESCO old town around Plaza Mayor."
+          },
+          {
+            "n": "Miraflores",
+            "d": "Clifftop parks and the Malecon over the Pacific."
+          },
+          {
+            "n": "Barranco",
+            "d": "The bohemian district of murals and the Bridge of Sighs."
+          },
+          {
+            "n": "Larco Museum",
+            "d": "Pre-Columbian art in a garden mansion."
+          }
+        ]
+      }
+    }
+  },
+  "CO": {
+    "main": [
+      {
+        "n": "Walled City of Cartagena",
+        "d": "Colorful Caribbean colonial old town inside stone walls."
+      },
+      {
+        "n": "Comuna 13",
+        "d": "Medellin hillside of murals and escalators, once notorious, now transformed."
+      },
+      {
+        "n": "Cocora Valley",
+        "d": "Cloud-forest valley of towering wax palms near Salento."
+      }
+    ],
+    "more": [
+      {
+        "n": "Cano Cristales",
+        "d": "The 'river of five colors,' vivid red for part of the year."
+      }
+    ],
+    "cities": {
+      "medellin": {
+        "name": "Medellin",
+        "main": [
+          {
+            "n": "Comuna 13",
+            "d": "A hillside of murals and outdoor escalators, once notorious, now transformed."
+          },
+          {
+            "n": "Plaza Botero",
+            "d": "The downtown square of Botero's plump bronze figures."
+          },
+          {
+            "n": "Parque Arvi",
+            "d": "A nature reserve reached by the scenic Metrocable."
+          }
+        ],
+        "more": [
+          {
+            "n": "Guatape",
+            "d": "A colorful town and the El Penol rock, a day trip."
+          }
+        ]
+      },
+      "bogota": {
+        "name": "Bogota",
+        "main": [
+          {
+            "n": "La Candelaria",
+            "d": "The historic old center of colonial streets and museums."
+          },
+          {
+            "n": "Monserrate",
+            "d": "A funicular to the church-topped peak over the city."
+          },
+          {
+            "n": "Gold Museum",
+            "d": "A dazzling collection of pre-Hispanic goldwork."
+          }
+        ]
+      },
+      "cartagena": {
+        "name": "Cartagena",
+        "main": [
+          {
+            "n": "Walled City",
+            "d": "The colorful colonial old town inside stone ramparts."
+          },
+          {
+            "n": "Getsemani",
+            "d": "A once-gritty barrio of street art and nightlife."
+          },
+          {
+            "n": "Castillo San Felipe",
+            "d": "The great hilltop Spanish fortress."
+          }
+        ],
+        "more": [
+          {
+            "n": "Rosario Islands",
+            "d": "Clear-water Caribbean isles by boat."
+          }
+        ]
+      }
+    }
+  },
+  "CL": {
+    "main": [
+      {
+        "n": "Torres del Paine",
+        "d": "Patagonian park of granite towers, glaciers, and lakes."
+      },
+      {
+        "n": "Atacama Desert",
+        "d": "The world's driest desert, with geysers, salt flats, and clear skies."
+      },
+      {
+        "n": "Valparaiso",
+        "d": "Hillside port city of funiculars and street art."
+      }
+    ],
+    "more": [
+      {
+        "n": "Easter Island",
+        "d": "Remote Pacific island of the giant moai statues."
+      }
+    ],
+    "cities": {
+      "santiago": {
+        "name": "Santiago",
+        "main": [
+          {
+            "n": "Cerro San Cristobal",
+            "d": "A funicular to the hilltop views and statue."
+          },
+          {
+            "n": "Plaza de Armas",
+            "d": "The colonial main square and cathedral."
+          },
+          {
+            "n": "Barrio Bellavista",
+            "d": "The bohemian district below the hill."
+          }
+        ],
+        "more": [
+          {
+            "n": "Valparaiso",
+            "d": "The hillside port of funiculars and murals, a day trip."
+          }
+        ]
+      }
+    }
+  },
+  "GE": {
+    "main": [
+      {
+        "n": "Old Tbilisi",
+        "d": "Balconied old town of sulfur baths, churches, and a hilltop fortress."
+      },
+      {
+        "n": "Gergeti Trinity Church",
+        "d": "Lone church below Mount Kazbek in the high Caucasus."
+      },
+      {
+        "n": "Uplistsikhe",
+        "d": "Ancient cave town carved into a rocky hillside."
+      }
+    ],
+    "more": [
+      {
+        "n": "Vardzia",
+        "d": "Sprawling cave monastery dug into a cliff face."
+      }
+    ],
+    "cities": {
+      "tbilisi": {
+        "name": "Tbilisi",
+        "main": [
+          {
+            "n": "Old Town & Narikala",
+            "d": "The balconied old quarter below the hilltop fortress."
+          },
+          {
+            "n": "Sulfur baths",
+            "d": "The domed bathhouses of the Abanotubani district."
+          },
+          {
+            "n": "Holy Trinity Cathedral",
+            "d": "The huge modern Sameba cathedral over the city."
+          },
+          {
+            "n": "Rustaveli Avenue",
+            "d": "The grand main avenue of theaters and museums."
+          }
+        ],
+        "more": [
+          {
+            "n": "Mtskheta",
+            "d": "The ancient former capital and its churches, nearby."
+          }
+        ]
+      },
+      "batumi": {
+        "name": "Batumi",
+        "main": [
+          {
+            "n": "Batumi Boulevard",
+            "d": "The long seaside promenade running beside the beach."
+          },
+          {
+            "n": "Ali and Nino",
+            "d": "The moving steel statue of two figures that slowly pass through each other."
+          },
+          {
+            "n": "Piazza & Old Town",
+            "d": "The Italianate square and the old quarter's lanes."
+          },
+          {
+            "n": "Botanical Garden",
+            "d": "A lush hillside garden overlooking the Black Sea."
+          }
+        ],
+        "more": [
+          {
+            "n": "Gonio Fortress",
+            "d": "A Roman-era fort just south of the city."
+          },
+          {
+            "n": "Makhuntseti Falls",
+            "d": "A waterfall and old arched bridge in the Adjara mountains inland."
+          }
+        ]
+      }
+    }
+  },
+  "US": {
+    "main": [
+      {
+        "n": "Grand Canyon",
+        "d": "The mile-deep canyon carved by the Colorado River in Arizona."
+      },
+      {
+        "n": "Statue of Liberty",
+        "d": "The harbor monument reached by ferry from Manhattan."
+      },
+      {
+        "n": "Yellowstone",
+        "d": "The first national park, famed for geysers and wildlife."
+      },
+      {
+        "n": "Golden Gate Bridge",
+        "d": "San Francisco's landmark red suspension bridge."
+      }
+    ],
+    "more": [
+      {
+        "n": "Antelope Canyon",
+        "d": "Narrow, light-shafted slot canyon on Navajo land in Arizona."
+      }
+    ],
+    "cities": {
+      "new york": {
+        "name": "New York City",
+        "main": [
+          {
+            "n": "Statue of Liberty & Ellis Island",
+            "d": "Ferry from Battery Park to the harbor icon and the immigration museum."
+          },
+          {
+            "n": "Central Park",
+            "d": "The 843-acre green heart of Manhattan, good on foot or by bike."
+          },
+          {
+            "n": "Times Square",
+            "d": "The neon crossroads of Midtown, brightest after dark."
+          },
+          {
+            "n": "Empire State Building",
+            "d": "Art Deco skyscraper with observatories on the 86th and 102nd floors."
+          },
+          {
+            "n": "Metropolitan Museum of Art",
+            "d": "One of the world's great museums, on Museum Mile."
+          }
+        ],
+        "more": [
+          {
+            "n": "The High Line",
+            "d": "Elevated park on a former rail line above the West Side."
+          },
+          {
+            "n": "9/11 Memorial & Museum",
+            "d": "Reflecting pools and museum at the World Trade Center site."
+          }
+        ]
+      },
+      "los angeles": {
+        "name": "Los Angeles",
+        "main": [
+          {
+            "n": "Griffith Observatory",
+            "d": "Hilltop observatory with city views and the Hollywood Sign behind it."
+          },
+          {
+            "n": "Hollywood Walk of Fame",
+            "d": "The star-studded sidewalk along Hollywood Boulevard."
+          },
+          {
+            "n": "Santa Monica Pier",
+            "d": "Classic pier with a Ferris wheel at the end of Route 66."
+          },
+          {
+            "n": "Getty Center",
+            "d": "Hilltop art museum and gardens with free entry (paid parking)."
+          },
+          {
+            "n": "Venice Beach",
+            "d": "Boardwalk of Muscle Beach, skaters, and street performers."
+          }
+        ],
+        "more": [
+          {
+            "n": "Universal Studios Hollywood",
+            "d": "Theme park and working studio backlot tour."
+          }
+        ]
+      },
+      "san francisco": {
+        "name": "San Francisco",
+        "main": [
+          {
+            "n": "Golden Gate Bridge",
+            "d": "Walk or cycle the landmark red suspension bridge."
+          },
+          {
+            "n": "Alcatraz Island",
+            "d": "The former island prison, toured by ferry (book ahead)."
+          },
+          {
+            "n": "Fisherman's Wharf & Pier 39",
+            "d": "Waterfront of sea lions, seafood, and bay views."
+          },
+          {
+            "n": "Painted Ladies",
+            "d": "The row of Victorian houses at Alamo Square."
+          },
+          {
+            "n": "Cable cars",
+            "d": "Ride the historic hill-climbing cable cars downtown."
+          }
+        ],
+        "more": [
+          {
+            "n": "Muir Woods",
+            "d": "Old-growth coastal redwoods just north across the bridge."
+          }
+        ]
+      },
+      "chicago": {
+        "name": "Chicago",
+        "main": [
+          {
+            "n": "Millennium Park",
+            "d": "Home of Cloud Gate, the mirrored 'Bean' sculpture."
+          },
+          {
+            "n": "Art Institute of Chicago",
+            "d": "A great art museum beside the park."
+          },
+          {
+            "n": "Skydeck at Willis Tower",
+            "d": "Glass-floored ledges 1,353 feet up."
+          },
+          {
+            "n": "Navy Pier",
+            "d": "Lakefront pier of rides, boats, and a Ferris wheel."
+          },
+          {
+            "n": "Chicago Riverwalk",
+            "d": "Waterfront path best seen on an architecture boat tour."
+          }
+        ]
+      },
+      "las vegas": {
+        "name": "Las Vegas",
+        "main": [
+          {
+            "n": "The Strip",
+            "d": "The neon boulevard of themed casino resorts."
+          },
+          {
+            "n": "Fremont Street Experience",
+            "d": "Downtown's canopy of lights and old-school casinos."
+          },
+          {
+            "n": "Bellagio Fountains",
+            "d": "Choreographed water shows in front of the Bellagio."
+          },
+          {
+            "n": "Red Rock Canyon",
+            "d": "Red sandstone cliffs and a scenic loop 20 miles west."
+          }
+        ],
+        "more": [
+          {
+            "n": "Hoover Dam",
+            "d": "The colossal dam on the Colorado River, 45 minutes away."
+          }
+        ]
+      },
+      "new orleans": {
+        "name": "New Orleans",
+        "main": [
+          {
+            "n": "French Quarter",
+            "d": "The historic heart of jazz, wrought iron, and Creole food."
+          },
+          {
+            "n": "Bourbon Street",
+            "d": "The famous nightlife strip in the Quarter."
+          },
+          {
+            "n": "Garden District",
+            "d": "Streetcar past antebellum mansions and oak-lined avenues."
+          },
+          {
+            "n": "St. Louis Cathedral",
+            "d": "The landmark church over Jackson Square."
+          }
+        ],
+        "more": [
+          {
+            "n": "Swamp tours",
+            "d": "Bayous and alligators in the wetlands outside town."
+          }
+        ]
+      },
+      "miami": {
+        "name": "Miami",
+        "main": [
+          {
+            "n": "South Beach",
+            "d": "The famous sand and people-watching of Miami Beach."
+          },
+          {
+            "n": "Art Deco Historic District",
+            "d": "Pastel 1930s architecture along Ocean Drive."
+          },
+          {
+            "n": "Wynwood Walls",
+            "d": "An open-air district of large-scale street murals."
+          },
+          {
+            "n": "Little Havana",
+            "d": "Calle Ocho's Cuban cafes, cigars, and domino park."
+          }
+        ],
+        "more": [
+          {
+            "n": "Everglades",
+            "d": "Sawgrass wetlands and airboat tours west of the city."
+          }
+        ]
+      },
+      "washington": {
+        "name": "Washington, D.C.",
+        "main": [
+          {
+            "n": "National Mall",
+            "d": "The monument-lined green from the Capitol to the Lincoln Memorial."
+          },
+          {
+            "n": "Smithsonian museums",
+            "d": "World-class museums along the Mall, most of them free."
+          },
+          {
+            "n": "Lincoln Memorial",
+            "d": "The seated Lincoln above the Reflecting Pool."
+          },
+          {
+            "n": "US Capitol",
+            "d": "The seat of Congress, with tours from the visitor center."
+          },
+          {
+            "n": "White House",
+            "d": "View the executive mansion from Pennsylvania Avenue."
+          }
+        ]
+      },
+      "boston": {
+        "name": "Boston",
+        "main": [
+          {
+            "n": "Freedom Trail",
+            "d": "A red-brick path linking 16 Revolution-era sites."
+          },
+          {
+            "n": "Faneuil Hall & Quincy Market",
+            "d": "Historic marketplace of food stalls and street performers."
+          },
+          {
+            "n": "Fenway Park",
+            "d": "The oldest ballpark in the majors, home of the Red Sox."
+          },
+          {
+            "n": "Boston Common & Public Garden",
+            "d": "The country's oldest park and its swan boats."
+          }
+        ],
+        "more": [
+          {
+            "n": "Harvard & MIT",
+            "d": "The historic campuses across the river in Cambridge."
+          }
+        ]
+      },
+      "seattle": {
+        "name": "Seattle",
+        "main": [
+          {
+            "n": "Space Needle",
+            "d": "The 1962 World's Fair tower with a rotating glass floor."
+          },
+          {
+            "n": "Pike Place Market",
+            "d": "The waterfront market of fishmongers and the first Starbucks."
+          },
+          {
+            "n": "Chihuly Garden and Glass",
+            "d": "Vivid blown-glass sculptures beside the Needle."
+          },
+          {
+            "n": "Museum of Pop Culture",
+            "d": "Frank Gehry building of music and sci-fi exhibits."
+          }
+        ],
+        "more": [
+          {
+            "n": "Bainbridge Island",
+            "d": "A scenic ferry ride across Puget Sound."
+          }
+        ]
+      },
+      "honolulu": {
+        "name": "Honolulu",
+        "main": [
+          {
+            "n": "Waikiki Beach",
+            "d": "The famous crescent of sand below Diamond Head."
+          },
+          {
+            "n": "Diamond Head",
+            "d": "A crater-rim hike to sweeping coastal views."
+          },
+          {
+            "n": "Pearl Harbor",
+            "d": "The USS Arizona Memorial and historic sites."
+          },
+          {
+            "n": "Hanauma Bay",
+            "d": "A protected cove for snorkeling (reservations required)."
+          }
+        ]
+      },
+      "austin": {
+        "name": "Austin",
+        "main": [
+          {
+            "n": "Texas State Capitol",
+            "d": "The grand pink-granite capitol, taller than the US one."
+          },
+          {
+            "n": "South Congress (SoCo)",
+            "d": "A strip of vintage shops, food trucks, and the 'I love you so much' wall."
+          },
+          {
+            "n": "Lady Bird Lake",
+            "d": "The riverfront trail for kayaking and running."
+          },
+          {
+            "n": "Barton Springs Pool",
+            "d": "A spring-fed natural swimming pool in Zilker Park."
+          }
+        ],
+        "more": [
+          {
+            "n": "Congress Ave Bridge bats",
+            "d": "Dusk flight of 1.5 million bats in summer."
+          }
+        ]
+      }
+    }
+  },
+  "CA": {
+    "main": [
+      {
+        "n": "Banff National Park",
+        "d": "Turquoise lakes and jagged Rockies, including Lake Louise and Moraine Lake."
+      },
+      {
+        "n": "Niagara Falls",
+        "d": "The thundering falls, best seen from the Canadian side."
+      },
+      {
+        "n": "Old Quebec",
+        "d": "Walled French colonial old town, the only one north of Mexico."
+      },
+      {
+        "n": "CN Tower",
+        "d": "Toronto's landmark tower with a glass floor and skyline views."
+      }
+    ],
+    "more": [
+      {
+        "n": "Cabot Trail",
+        "d": "Coastal driving loop around Cape Breton in Nova Scotia."
+      }
+    ],
+    "cities": {
+      "toronto": {
+        "name": "Toronto",
+        "main": [
+          {
+            "n": "CN Tower",
+            "d": "The landmark tower with a glass floor and EdgeWalk."
+          },
+          {
+            "n": "Royal Ontario Museum",
+            "d": "Natural history and world cultures in a crystal-clad building."
+          },
+          {
+            "n": "Distillery District",
+            "d": "A pedestrian quarter of Victorian industrial buildings."
+          },
+          {
+            "n": "St. Lawrence Market",
+            "d": "A historic food market downtown."
+          }
+        ],
+        "more": [
+          {
+            "n": "Toronto Islands",
+            "d": "Car-free islands with skyline views, by ferry."
+          }
+        ]
+      },
+      "vancouver": {
+        "name": "Vancouver",
+        "main": [
+          {
+            "n": "Stanley Park",
+            "d": "A huge seaside park with a forested seawall loop."
+          },
+          {
+            "n": "Granville Island",
+            "d": "A public market and artisan district under the bridge."
+          },
+          {
+            "n": "Capilano Suspension Bridge",
+            "d": "A swaying bridge over a forest canyon."
+          },
+          {
+            "n": "Gastown",
+            "d": "The cobbled old quarter with the steam clock."
+          }
+        ],
+        "more": [
+          {
+            "n": "Grouse Mountain",
+            "d": "A gondola and trails above the city."
+          }
+        ]
+      },
+      "montreal": {
+        "name": "Montreal",
+        "main": [
+          {
+            "n": "Old Montreal",
+            "d": "Cobbled streets, the Old Port, and Notre-Dame Basilica."
+          },
+          {
+            "n": "Mount Royal",
+            "d": "The park hill with the city lookout."
+          },
+          {
+            "n": "Jean-Talon Market",
+            "d": "A large open-air food market in Little Italy."
+          }
+        ]
+      }
+    }
+  },
+  "SE": {
+    "main": [
+      {
+        "n": "Gamla Stan",
+        "d": "Stockholm's medieval old town of cobbled lanes and the Royal Palace."
+      },
+      {
+        "n": "Vasa Museum",
+        "d": "A fully intact 17th-century warship raised from the harbor."
+      },
+      {
+        "n": "Abisko National Park",
+        "d": "Prime northern-lights viewing in Swedish Lapland."
+      }
+    ],
+    "more": [
+      {
+        "n": "Icehotel",
+        "d": "Rebuilt each winter from ice and snow, in Jukkasjarvi."
+      }
+    ]
+  },
+  "NO": {
+    "main": [
+      {
+        "n": "Geirangerfjord",
+        "d": "A dramatic UNESCO fjord of cliffs and waterfalls."
+      },
+      {
+        "n": "Bryggen",
+        "d": "Bergen's colorful old Hanseatic wharf."
+      },
+      {
+        "n": "Pulpit Rock",
+        "d": "A flat cliff platform high above the Lysefjord (Preikestolen)."
+      },
+      {
+        "n": "Lofoten Islands",
+        "d": "Sharp peaks rising from the sea over fishing villages."
+      }
+    ],
+    "more": [
+      {
+        "n": "Trolltunga",
+        "d": "A rock ledge jutting over a lake, reached by a long hike."
+      }
+    ]
+  },
+  "DK": {
+    "main": [
+      {
+        "n": "Nyhavn",
+        "d": "Copenhagen's photogenic canal lined with colorful townhouses."
+      },
+      {
+        "n": "Tivoli Gardens",
+        "d": "A historic amusement park and pleasure garden in the city center."
+      },
+      {
+        "n": "The Little Mermaid",
+        "d": "The small bronze statue on the harbor promenade."
+      }
+    ],
+    "more": [
+      {
+        "n": "Kronborg Castle",
+        "d": "The seaside castle that inspired Shakespeare's Elsinore."
+      }
+    ],
+    "cities": {
+      "copenhagen": {
+        "name": "Copenhagen",
+        "main": [
+          {
+            "n": "Nyhavn",
+            "d": "The postcard canal of colorful townhouses and old wooden boats."
+          },
+          {
+            "n": "Tivoli Gardens",
+            "d": "The historic amusement park and gardens in the city center."
+          },
+          {
+            "n": "Rosenborg Castle",
+            "d": "A Renaissance castle housing the crown jewels, in the King's Garden."
+          },
+          {
+            "n": "Christiania",
+            "d": "The free-spirited, self-governing neighborhood."
+          }
+        ],
+        "more": [
+          {
+            "n": "The Little Mermaid",
+            "d": "The small bronze statue on the harbor promenade."
+          },
+          {
+            "n": "Reffen street food",
+            "d": "Harborside food stalls and swimming spots at Refshaleoen."
+          }
+        ]
+      }
+    }
+  },
+  "FI": {
+    "main": [
+      {
+        "n": "Suomenlinna",
+        "d": "A sea fortress across several islands off Helsinki."
+      },
+      {
+        "n": "Helsinki Cathedral",
+        "d": "The white neoclassical landmark above Senate Square."
+      },
+      {
+        "n": "Lapland",
+        "d": "The Arctic north for northern lights, huskies, and Santa in Rovaniemi."
+      }
+    ],
+    "more": [
+      {
+        "n": "Temppeliaukio Church",
+        "d": "A church quarried into solid rock in Helsinki."
+      }
+    ]
+  },
+  "IS": {
+    "main": [
+      {
+        "n": "Golden Circle",
+        "d": "A loop taking in Thingvellir, the Geysir hot springs, and Gullfoss falls."
+      },
+      {
+        "n": "Blue Lagoon",
+        "d": "A geothermal spa of milky-blue mineral water."
+      },
+      {
+        "n": "Jokulsarlon",
+        "d": "A glacier lagoon dotted with floating icebergs."
+      },
+      {
+        "n": "Reykjavik",
+        "d": "The compact capital with Hallgrimskirkja church and harbor life."
+      }
+    ],
+    "more": [
+      {
+        "n": "Landmannalaugar",
+        "d": "Rhyolite mountains in rainbow colors, in the highlands."
+      }
+    ],
+    "cities": {
+      "reykjavik": {
+        "name": "Reykjavik",
+        "main": [
+          {
+            "n": "Hallgrimskirkja",
+            "d": "The soaring concrete church with a tower lift for city views."
+          },
+          {
+            "n": "Sun Voyager",
+            "d": "The steel viking-ship sculpture on the waterfront."
+          },
+          {
+            "n": "Harpa",
+            "d": "The glittering glass concert hall by the old harbor."
+          },
+          {
+            "n": "Golden Circle",
+            "d": "Thingvellir, Geysir, and Gullfoss, the classic day loop from the city."
+          }
+        ],
+        "more": [
+          {
+            "n": "Blue Lagoon",
+            "d": "The milky-blue geothermal spa between the city and the airport."
+          },
+          {
+            "n": "Whale watching",
+            "d": "Boat trips from the old harbor to spot whales and puffins."
+          }
+        ]
+      }
+    }
+  },
+  "HR": {
+    "main": [
+      {
+        "n": "Dubrovnik Old Town",
+        "d": "Walled seaside city with marble streets and encircling ramparts."
+      },
+      {
+        "n": "Plitvice Lakes",
+        "d": "Terraced turquoise lakes linked by waterfalls and boardwalks."
+      },
+      {
+        "n": "Diocletian's Palace",
+        "d": "A living Roman palace at the heart of Split."
+      }
+    ],
+    "more": [
+      {
+        "n": "Krka National Park",
+        "d": "Waterfalls you can walk right up to, near Sibenik."
+      }
+    ],
+    "cities": {
+      "split": {
+        "name": "Split",
+        "main": [
+          {
+            "n": "Diocletian's Palace",
+            "d": "A living Roman palace whose walls and cellars form the old town."
+          },
+          {
+            "n": "Riva promenade",
+            "d": "The palm-lined seafront where the city gathers."
+          },
+          {
+            "n": "Cathedral of St. Domnius",
+            "d": "A cathedral built into the emperor's mausoleum, with a climbable bell tower."
+          },
+          {
+            "n": "Marjan Hill",
+            "d": "A forested park above town with viewpoints and hidden coves."
+          }
+        ],
+        "more": [
+          {
+            "n": "Krka waterfalls",
+            "d": "A national park of tiered falls, an easy day trip inland."
+          },
+          {
+            "n": "Hvar & Brac",
+            "d": "Islands a short ferry away, for Hvar town and Zlatni Rat beach."
+          }
+        ]
+      },
+      "zagreb": {
+        "name": "Zagreb",
+        "main": [
+          {
+            "n": "Upper Town (Gornji Grad)",
+            "d": "The medieval hill of St. Mark's tiled-roof church, reached by funicular."
+          },
+          {
+            "n": "Ban Jelacic Square",
+            "d": "The central square and pulse of the city."
+          },
+          {
+            "n": "Dolac Market",
+            "d": "The open-air farmers' market above the main square."
+          },
+          {
+            "n": "Museum of Broken Relationships",
+            "d": "A quirky, moving museum of donated mementos and their stories."
+          }
+        ],
+        "more": [
+          {
+            "n": "Mirogoj Cemetery",
+            "d": "A grand arcaded cemetery, one of Europe's most beautiful."
+          },
+          {
+            "n": "Maksimir Park",
+            "d": "A large English-style park with the city zoo."
+          }
+        ]
+      }
+    }
+  },
+  "CZ": {
+    "main": [
+      {
+        "n": "Charles Bridge",
+        "d": "Prague's statue-lined medieval stone bridge over the Vltava."
+      },
+      {
+        "n": "Prague Castle",
+        "d": "A vast hilltop complex with St Vitus Cathedral."
+      },
+      {
+        "n": "Old Town Square",
+        "d": "Home to the astronomical clock and Gothic towers."
+      }
+    ],
+    "more": [
+      {
+        "n": "Cesky Krumlov",
+        "d": "A fairy-tale town wrapped in a river bend, with a castle above."
+      }
+    ],
+    "cities": {
+      "prague": {
+        "name": "Prague",
+        "main": [
+          {
+            "n": "Charles Bridge",
+            "d": "The statue-lined medieval bridge over the Vltava."
+          },
+          {
+            "n": "Prague Castle",
+            "d": "The vast hilltop complex with St Vitus Cathedral."
+          },
+          {
+            "n": "Old Town Square",
+            "d": "Home to the astronomical clock and Gothic towers."
+          },
+          {
+            "n": "Jewish Quarter (Josefov)",
+            "d": "Historic synagogues and the old cemetery."
+          }
+        ],
+        "more": [
+          {
+            "n": "Petrin Hill",
+            "d": "A park and lookout tower reached by funicular."
+          }
+        ]
+      }
+    }
+  },
+  "HU": {
+    "main": [
+      {
+        "n": "Hungarian Parliament",
+        "d": "The riverside Gothic Revival landmark of Budapest."
+      },
+      {
+        "n": "Szechenyi Baths",
+        "d": "Grand outdoor thermal baths in a neo-baroque palace."
+      },
+      {
+        "n": "Fisherman's Bastion",
+        "d": "Fairy-tale terraces with views over the Danube and Pest."
+      }
+    ],
+    "more": [
+      {
+        "n": "Ruin bars",
+        "d": "Bars built into derelict buildings in the old Jewish Quarter."
+      }
+    ],
+    "cities": {
+      "budapest": {
+        "name": "Budapest",
+        "main": [
+          {
+            "n": "Hungarian Parliament",
+            "d": "The riverside Gothic Revival landmark."
+          },
+          {
+            "n": "Szechenyi Baths",
+            "d": "Grand outdoor thermal baths in a neo-baroque palace."
+          },
+          {
+            "n": "Fisherman's Bastion",
+            "d": "Fairy-tale terraces overlooking the Danube."
+          },
+          {
+            "n": "Buda Castle",
+            "d": "The hilltop palace complex above the river."
+          }
+        ],
+        "more": [
+          {
+            "n": "Ruin bars",
+            "d": "Bars built into derelict buildings in the old Jewish Quarter."
+          }
+        ]
+      }
+    }
+  },
+  "RO": {
+    "main": [
+      {
+        "n": "Bran Castle",
+        "d": "The clifftop castle marketed as Dracula's, in Transylvania."
+      },
+      {
+        "n": "Palace of the Parliament",
+        "d": "Bucharest's colossal government building, among the world's largest."
+      },
+      {
+        "n": "Transfagarasan",
+        "d": "A spectacular mountain road of hairpin bends (summer only)."
+      }
+    ],
+    "more": [
+      {
+        "n": "Painted Monasteries",
+        "d": "Frescoed Orthodox monasteries in Bucovina."
+      }
+    ]
+  },
+  "AU": {
+    "main": [
+      {
+        "n": "Sydney Opera House",
+        "d": "The sail-roofed icon on Sydney Harbour."
+      },
+      {
+        "n": "Great Barrier Reef",
+        "d": "The world's largest coral reef, for snorkeling and diving."
+      },
+      {
+        "n": "Uluru",
+        "d": "The vast red monolith sacred to the Anangu, glowing at sunset."
+      },
+      {
+        "n": "Great Ocean Road",
+        "d": "A coastal drive past the Twelve Apostles sea stacks."
+      }
+    ],
+    "more": [
+      {
+        "n": "Kangaroo Island",
+        "d": "Wildlife-rich island of sea lions, koalas, and rugged coast."
+      }
+    ],
+    "cities": {
+      "sydney": {
+        "name": "Sydney",
+        "main": [
+          {
+            "n": "Sydney Opera House",
+            "d": "The sail-roofed icon on the harbor; tours available."
+          },
+          {
+            "n": "Sydney Harbour Bridge",
+            "d": "Walk the deck or climb to the summit."
+          },
+          {
+            "n": "Bondi to Coogee walk",
+            "d": "A clifftop coastal path past beaches."
+          },
+          {
+            "n": "The Rocks",
+            "d": "The historic quarter of lanes and weekend markets."
+          }
+        ],
+        "more": [
+          {
+            "n": "Blue Mountains",
+            "d": "Eucalyptus valleys and the Three Sisters, a day trip west."
+          }
+        ]
+      },
+      "melbourne": {
+        "name": "Melbourne",
+        "main": [
+          {
+            "n": "Federation Square",
+            "d": "The civic plaza by the river and galleries."
+          },
+          {
+            "n": "Queen Victoria Market",
+            "d": "A sprawling historic market of food and goods."
+          },
+          {
+            "n": "Laneway street art",
+            "d": "Hosier Lane and the graffiti-covered arcades."
+          },
+          {
+            "n": "Royal Botanic Gardens",
+            "d": "Lush gardens along the Yarra."
+          }
+        ],
+        "more": [
+          {
+            "n": "Great Ocean Road",
+            "d": "The Twelve Apostles coastal drive, a day trip."
+          }
+        ]
+      }
+    }
+  },
+  "NZ": {
+    "main": [
+      {
+        "n": "Milford Sound",
+        "d": "A fiord of sheer cliffs and waterfalls in Fiordland."
+      },
+      {
+        "n": "Hobbiton",
+        "d": "The preserved movie-set village on a Waikato farm."
+      },
+      {
+        "n": "Tongariro Alpine Crossing",
+        "d": "A volcanic day hike past emerald crater lakes."
+      },
+      {
+        "n": "Queenstown",
+        "d": "Adventure-sports hub on a lake ringed by mountains."
+      }
+    ],
+    "more": [
+      {
+        "n": "Waitomo Glowworm Caves",
+        "d": "Boat through caves lit by thousands of glowworms."
+      }
+    ]
+  },
+  "IL": {
+    "main": [
+      {
+        "n": "Old City of Jerusalem",
+        "d": "Walled holy city of the Western Wall, Holy Sepulchre, and Dome of the Rock."
+      },
+      {
+        "n": "Dead Sea",
+        "d": "Float effortlessly in the mineral-heavy water at the lowest point on land."
+      },
+      {
+        "n": "Masada",
+        "d": "A cliff-top fortress with sweeping desert views, best at sunrise."
+      },
+      {
+        "n": "Tel Aviv beaches",
+        "d": "A lively Mediterranean beachfront and promenade."
+      }
+    ],
+    "more": [
+      {
+        "n": "Baha'i Gardens",
+        "d": "Terraced gardens cascading down Mount Carmel in Haifa."
+      }
+    ]
+  },
+  "QA": {
+    "main": [
+      {
+        "n": "Museum of Islamic Art",
+        "d": "I. M. Pei's landmark museum on Doha's waterfront."
+      },
+      {
+        "n": "Souq Waqif",
+        "d": "A restored market of spices, textiles, and cafes."
+      },
+      {
+        "n": "The Corniche",
+        "d": "A waterfront promenade along Doha Bay."
+      }
+    ],
+    "more": [
+      {
+        "n": "Khor Al Adaid",
+        "d": "The 'inland sea' where dunes meet the Gulf, reached by 4x4."
+      }
+    ]
+  },
+  "OM": {
+    "main": [
+      {
+        "n": "Sultan Qaboos Grand Mosque",
+        "d": "Muscat's serene mosque with a vast handwoven carpet."
+      },
+      {
+        "n": "Wahiba Sands",
+        "d": "Rolling desert dunes with overnight camps."
+      },
+      {
+        "n": "Wadi Shab",
+        "d": "A turquoise canyon of pools you swim and wade through."
+      }
+    ],
+    "more": [
+      {
+        "n": "Jebel Shams",
+        "d": "Oman's highest peak, above a deep 'Grand Canyon'."
+      }
+    ]
+  },
+  "SA": {
+    "main": [
+      {
+        "n": "Hegra (Mada'in Salih)",
+        "d": "Nabataean rock-cut tombs, a sister site to Petra."
+      },
+      {
+        "n": "Diriyah",
+        "d": "The restored mud-brick birthplace of the Saudi state near Riyadh."
+      },
+      {
+        "n": "Edge of the World",
+        "d": "A dramatic escarpment dropping to the desert plain."
+      }
+    ],
+    "more": [
+      {
+        "n": "Al-Balad",
+        "d": "Jeddah's old town of coral-stone houses and carved wooden balconies."
+      }
+    ]
+  },
+  "TW": {
+    "main": [
+      {
+        "n": "Taipei 101",
+        "d": "The bamboo-shaped skyscraper with a high-speed observatory."
+      },
+      {
+        "n": "Taroko Gorge",
+        "d": "A marble canyon of tunnels, trails, and a jade-green river."
+      },
+      {
+        "n": "Sun Moon Lake",
+        "d": "A scenic mountain lake with temples and cycling paths."
+      },
+      {
+        "n": "Jiufen",
+        "d": "A hillside town of tea houses and red lanterns above the sea."
+      }
+    ],
+    "more": [
+      {
+        "n": "Kenting National Park",
+        "d": "Beaches and coral coast at the island's southern tip."
+      }
+    ],
+    "cities": {
+      "taipei": {
+        "name": "Taipei",
+        "main": [
+          {
+            "n": "Taipei 101",
+            "d": "The bamboo-shaped tower with an observatory, once the world's tallest."
+          },
+          {
+            "n": "National Palace Museum",
+            "d": "The world's greatest collection of Chinese imperial art."
+          },
+          {
+            "n": "Chiang Kai-shek Memorial Hall",
+            "d": "The grand memorial hall and its ceremonial plaza."
+          },
+          {
+            "n": "Shilin Night Market",
+            "d": "The biggest and best-known of the city's night markets."
+          },
+          {
+            "n": "Longshan Temple",
+            "d": "An ornate, incense-filled temple in the old town."
+          }
+        ],
+        "more": [
+          {
+            "n": "Jiufen",
+            "d": "A hillside old street of teahouses and lanterns, atmospheric in the rain."
+          },
+          {
+            "n": "Beitou hot springs",
+            "d": "Geothermal baths in a green valley north of the center."
+          }
+        ]
+      }
+    }
+  },
+  "HK": {
+    "main": [
+      {
+        "n": "Victoria Peak",
+        "d": "The tram to the summit for the classic skyline view."
+      },
+      {
+        "n": "Tian Tan Buddha",
+        "d": "A giant seated bronze Buddha on Lantau Island."
+      },
+      {
+        "n": "Star Ferry",
+        "d": "The historic harbor crossing between Kowloon and Hong Kong Island."
+      },
+      {
+        "n": "Temple Street Night Market",
+        "d": "Street stalls, food, and fortune tellers after dark."
+      }
+    ],
+    "more": [
+      {
+        "n": "Dragon's Back",
+        "d": "A ridge hike with sea views, close to the city."
+      }
+    ]
+  },
+  "CR": {
+    "main": [
+      {
+        "n": "Arenal Volcano",
+        "d": "A near-perfect cone with hot springs and rainforest around it."
+      },
+      {
+        "n": "Monteverde Cloud Forest",
+        "d": "Misty forest of hanging bridges and zip lines."
+      },
+      {
+        "n": "Manuel Antonio",
+        "d": "A national park where rainforest meets beach, full of monkeys and sloths."
+      }
+    ],
+    "more": [
+      {
+        "n": "Rio Celeste",
+        "d": "A waterfall and river of startling turquoise in Tenorio park."
+      }
+    ]
+  },
+  "DO": {
+    "main": [
+      {
+        "n": "Colonial Zone",
+        "d": "Santo Domingo's old quarter, the oldest European city in the Americas."
+      },
+      {
+        "n": "Punta Cana",
+        "d": "Palm-fringed white-sand resort beaches."
+      },
+      {
+        "n": "Los Haitises",
+        "d": "A national park of mangroves, caves, and karst islets."
+      }
+    ],
+    "more": [
+      {
+        "n": "27 Charcos de Damajagua",
+        "d": "Waterfalls you jump and slide down near Puerto Plata."
+      }
+    ]
+  },
+  "PA": {
+    "main": [
+      {
+        "n": "Panama Canal",
+        "d": "Watch ships transit the locks at Miraflores."
+      },
+      {
+        "n": "Casco Viejo",
+        "d": "Panama City's restored colonial old town of plazas and rooftop bars."
+      },
+      {
+        "n": "San Blas Islands",
+        "d": "Palm-dotted Caribbean isles run by the Indigenous Guna."
+      }
+    ],
+    "more": [
+      {
+        "n": "Bocas del Toro",
+        "d": "A laid-back Caribbean archipelago of beaches and reefs."
+      }
+    ]
+  },
+  "TZ": {
+    "main": [
+      {
+        "n": "Serengeti",
+        "d": "Endless plains famed for big cats and the great migration."
+      },
+      {
+        "n": "Ngorongoro Crater",
+        "d": "A collapsed volcano teeming with wildlife."
+      },
+      {
+        "n": "Mount Kilimanjaro",
+        "d": "Africa's highest peak, climbed over several days."
+      },
+      {
+        "n": "Zanzibar",
+        "d": "Spice island of Stone Town and white-sand beaches."
+      }
+    ],
+    "more": [
+      {
+        "n": "Lake Natron",
+        "d": "A caustic red soda lake and flamingo breeding ground."
+      }
+    ]
+  },
+  "TN": {
+    "main": [
+      {
+        "n": "Medina of Tunis",
+        "d": "A UNESCO old city of souks, mosques, and palaces."
+      },
+      {
+        "n": "Carthage",
+        "d": "Ruins of the ancient Phoenician and Roman city by the sea."
+      },
+      {
+        "n": "El Djem",
+        "d": "One of the best-preserved Roman amphitheaters anywhere."
+      },
+      {
+        "n": "Sidi Bou Said",
+        "d": "A blue-and-white clifftop village above the Mediterranean."
+      }
+    ],
+    "more": [
+      {
+        "n": "Matmata",
+        "d": "Underground cave dwellings used as a Star Wars filming location."
+      }
+    ]
+  },
+  "BG": {
+    "cities": {
+      "sofia": {
+        "name": "Sofia",
+        "main": [
+          {
+            "n": "Alexander Nevsky Cathedral",
+            "d": "The gold-domed Orthodox cathedral that is the city's landmark, with a crypt of icons."
+          },
+          {
+            "n": "Boyana Church",
+            "d": "UNESCO-listed medieval church on the outskirts, famous for its 13th-century frescoes."
+          },
+          {
+            "n": "St. Sofia Church",
+            "d": "The 6th-century basilica the city is named after, with Roman ruins beneath it."
+          },
+          {
+            "n": "Vitosha Mountain",
+            "d": "The mountain on Sofia's edge, for hiking in summer and skiing in winter."
+          }
+        ],
+        "more": [
+          {
+            "n": "Ancient Serdica",
+            "d": "Excavated Roman streets and ruins on show beneath the city center by the metro."
+          },
+          {
+            "n": "Rila Monastery",
+            "d": "Bulgaria's grandest monastery, a UNESCO site and popular day trip in the mountains south of Sofia."
+          }
+        ]
+      },
+      "plovdiv": {
+        "name": "Plovdiv",
+        "main": [
+          {
+            "n": "Ancient Roman Theatre",
+            "d": "A remarkably intact 2nd-century theatre on the old town hill, still used for performances."
+          },
+          {
+            "n": "Old Town",
+            "d": "Cobbled slopes of colorful National Revival mansions, many now house museums and galleries."
+          },
+          {
+            "n": "Kapana",
+            "d": "The 'trap' creative quarter of narrow lanes full of cafes, craft shops, and street art."
+          },
+          {
+            "n": "Roman Stadium",
+            "d": "Remains of the ancient stadium under the main pedestrian street, once seating 30,000."
+          }
+        ],
+        "more": [
+          {
+            "n": "Nebet Tepe",
+            "d": "Ancient hilltop fortress ruins with the best views over the city, especially at sunset."
+          },
+          {
+            "n": "Bachkovo Monastery",
+            "d": "A major medieval monastery in the Rhodope mountains, an easy day trip south."
+          }
+        ]
+      },
+      "varna": {
+        "name": "Varna",
+        "main": [
+          {
+            "n": "Archaeological Museum",
+            "d": "Home to the Varna Gold, the oldest worked gold treasure ever found."
+          },
+          {
+            "n": "Sea Garden",
+            "d": "The long seafront park along the Black Sea, with beaches, an aquarium, and a zoo."
+          },
+          {
+            "n": "Roman Thermae",
+            "d": "Extensive ruins of the largest Roman public baths in the Balkans."
+          },
+          {
+            "n": "Cathedral of the Assumption",
+            "d": "Varna's domed landmark cathedral overlooking the central square."
+          }
+        ],
+        "more": [
+          {
+            "n": "Aladzha Monastery",
+            "d": "A medieval monastery carved into a cliff face in the woods north of the city."
+          },
+          {
+            "n": "Stone Forest (Pobiti Kamani)",
+            "d": "Naturally formed stone columns rising from sandy ground west of Varna."
+          }
+        ]
+      }
+    }
+  },
+  "RS": {
+    "cities": {
+      "belgrade": {
+        "name": "Belgrade",
+        "main": [
+          {
+            "n": "Belgrade Fortress & Kalemegdan",
+            "d": "The hilltop fortress and park over the Sava-Danube confluence."
+          },
+          {
+            "n": "Church of Saint Sava",
+            "d": "One of the world's largest Orthodox churches, glittering inside."
+          },
+          {
+            "n": "Skadarlija",
+            "d": "The cobbled bohemian quarter of traditional taverns (kafanas)."
+          },
+          {
+            "n": "Knez Mihailova",
+            "d": "The lively pedestrian street of shops and cafes."
+          }
+        ],
+        "more": [
+          {
+            "n": "Ada Ciganlija",
+            "d": "A river-island beach and lake, the city's summer playground."
+          },
+          {
+            "n": "Zemun",
+            "d": "An old Austro-Hungarian riverside quarter with the Gardos Tower."
+          }
+        ]
+      }
+    }
+  },
+  "EE": {
+    "cities": {
+      "tallinn": {
+        "name": "Tallinn",
+        "main": [
+          {
+            "n": "Old Town",
+            "d": "One of Europe's best-preserved medieval towns, all walls and spires (UNESCO)."
+          },
+          {
+            "n": "Toompea Hill",
+            "d": "The upper town of Alexander Nevsky Cathedral and viewing terraces."
+          },
+          {
+            "n": "Town Hall Square",
+            "d": "The medieval market square (Raekoja plats) at the heart of the old town."
+          },
+          {
+            "n": "Telliskivi Creative City",
+            "d": "A hip quarter of studios, street art, and food in old rail buildings."
+          }
+        ],
+        "more": [
+          {
+            "n": "Kadriorg Palace & KUMU",
+            "d": "A baroque palace, park, and Estonia's main art museum."
+          },
+          {
+            "n": "Seaplane Harbour",
+            "d": "A maritime museum inside vast former seaplane hangars."
+          }
+        ]
+      }
+    }
+  },
+  "CH": {
+    "cities": {
+      "zurich": {
+        "name": "Zurich",
+        "main": [
+          {
+            "n": "Old Town (Altstadt)",
+            "d": "Medieval lanes along the Limmat, with the Grossmunster and Fraumunster churches."
+          },
+          {
+            "n": "Lake Zurich",
+            "d": "Promenades, boat trips, and summer swimming right by the center."
+          },
+          {
+            "n": "Bahnhofstrasse",
+            "d": "The famous shopping boulevard from the station to the lake."
+          },
+          {
+            "n": "Uetliberg",
+            "d": "The city mountain, with a viewpoint and easy ridge trails."
+          }
+        ],
+        "more": [
+          {
+            "n": "Kunsthaus",
+            "d": "Zurich's major art museum, strong on modern works."
+          },
+          {
+            "n": "Rhine Falls",
+            "d": "Europe's largest waterfall, a short trip north near Schaffhausen."
+          }
+        ]
+      },
+      "interlaken": {
+        "name": "Interlaken",
+        "main": [
+          {
+            "n": "Harder Kulm",
+            "d": "A funicular to a viewpoint over the town and its two lakes."
+          },
+          {
+            "n": "Jungfraujoch",
+            "d": "The railway to the 'Top of Europe' saddle, glacier, and ice palace."
+          },
+          {
+            "n": "Lakes Thun & Brienz",
+            "d": "The turquoise lakes flanking the town, best seen by boat."
+          },
+          {
+            "n": "Grindelwald First",
+            "d": "Cliff walks, the First Flyer zipline, and classic Alpine views."
+          }
+        ],
+        "more": [
+          {
+            "n": "Lauterbrunnen",
+            "d": "The valley of 72 waterfalls, below Staubbach Falls."
+          },
+          {
+            "n": "Schynige Platte",
+            "d": "A cog railway to an Alpine ridge and botanical garden."
+          }
+        ]
+      }
+    }
+  },
+  "AT": {
+    "cities": {
+      "vienna": {
+        "name": "Vienna",
+        "main": [
+          {
+            "n": "Schonbrunn Palace",
+            "d": "The Habsburg summer palace and its gardens."
+          },
+          {
+            "n": "St Stephen's Cathedral",
+            "d": "The Gothic cathedral at the city's heart."
+          },
+          {
+            "n": "Belvedere",
+            "d": "A baroque palace housing Klimt's 'The Kiss'."
+          },
+          {
+            "n": "Hofburg",
+            "d": "The sprawling imperial palace complex."
+          }
+        ],
+        "more": [
+          {
+            "n": "Naschmarkt",
+            "d": "A long market of food stalls and eateries."
+          }
+        ]
+      }
+    }
+  }
+}
