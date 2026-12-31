@@ -1,0 +1,412 @@
+{
+  "TH": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in rural forested areas along the Myanmar, Cambodia, and Laos borders. None in Bangkok, Chiang Mai, Phuket, Koh Samui, or Pattaya.",
+    "yf": false
+  },
+  "VN": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas, especially the central highlands. None in Hanoi, Ho Chi Minh City, Da Nang, Nha Trang, or the river deltas.",
+    "yf": false
+  },
+  "KH": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas. None in Phnom Penh or central Siem Reap (Angkor Wat).",
+    "yf": false
+  },
+  "LA": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas. None in Vientiane.",
+    "yf": false
+  },
+  "ID": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas, and high in Papua. None in Jakarta or the main Bali tourist areas.",
+    "yf": false
+  },
+  "PH": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas, especially Palawan, Mindanao, and Sulu. None in Manila, Cebu, or Bohol.",
+    "yf": false
+  },
+  "MY": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the forested interior of Borneo (Sabah and Sarawak). None in Kuala Lumpur or Penang.",
+    "yf": false
+  },
+  "MM": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in rural areas.",
+    "yf": false
+  },
+  "SG": {
+    "rec": [
+      "Hepatitis A"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "IN": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in nearly all areas, including cities, except some high-altitude Himalayan areas.",
+    "yf": false
+  },
+  "NP": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in the rural low-altitude Terai districts. None in Kathmandu or on the high trekking routes.",
+    "yf": false
+  },
+  "LK": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "BD": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk mainly in the Chittagong Hill Tracts. None in Dhaka.",
+    "yf": false
+  },
+  "PK": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas below about 8,200 feet.",
+    "yf": false
+  },
+  "CN": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "CDC notes very low residual risk in rural Yunnan near the Myanmar border, with no preventive medication recommended. None in the cities or on usual travel routes.",
+    "yf": false
+  },
+  "EG": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "MA": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "JO": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "TR": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "KE": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas below about 8,200 feet, including the game parks. Only rare cases in central Nairobi.",
+    "yf": "Recommended for most areas, except travel limited to Nairobi, the northeastern counties, or most of the coast."
+  },
+  "TZ": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas below about 5,900 feet.",
+    "yf": "Not recommended for most travelers. A certificate is required only if you arrive from a country with yellow fever."
+  },
+  "UG": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A vaccination certificate is required for all arriving travelers."
+  },
+  "RW": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Not recommended for most travelers. A certificate is required only if you arrive from a country with yellow fever."
+  },
+  "NG": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A certificate is required for entry."
+  },
+  "GH": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A certificate is required for entry."
+  },
+  "SN": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A certificate is required for entry."
+  },
+  "ET": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas below about 8,200 feet, including Addis Ababa.",
+    "yf": "Recommended, except in the Afar and Somali regions."
+  },
+  "CD": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A certificate is required for entry."
+  },
+  "CM": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": "Recommended. A certificate is required for entry."
+  },
+  "ZA": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the low-altitude northeast: Limpopo, Mpumalanga (including Kruger National Park), and northeastern KwaZulu-Natal. None in Cape Town, Johannesburg, or Durban.",
+    "yf": false
+  },
+  "BW": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the northern areas (Okavango, Chobe, Ngamiland). None in Gaborone or the south.",
+    "yf": false
+  },
+  "NA": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the northern regions (Zambezi/Caprivi, Kavango, Ohangwena). None in Windhoek, the south, or the coast.",
+    "yf": false
+  },
+  "ZW": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the Zambezi valley and lowveld, and seasonal around Victoria Falls. Lower in Harare and Bulawayo.",
+    "yf": false
+  },
+  "MZ": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in all areas.",
+    "yf": false
+  },
+  "BR": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the Amazon states (Acre, Amapá, Amazonas, Rondônia, Roraima, and parts of Pará, Mato Grosso, and Maranhão). None in Rio de Janeiro, São Paulo, Brasília, or Iguaçu Falls.",
+    "yf": "Recommended for most of the country, now including Rio de Janeiro and São Paulo (city and coast) and Iguaçu Falls."
+  },
+  "PE": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the Amazon lowlands, especially Loreto. None in Lima, Cusco, or Machu Picchu.",
+    "yf": "Recommended for the Amazon and jungle regions below about 7,500 feet."
+  },
+  "BO": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the lowland and northern Amazon areas. None in La Paz, the highlands, or Uyuni.",
+    "yf": "Recommended for the lowland areas."
+  },
+  "CO": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in rural lowland areas. None in Bogotá or at high altitude.",
+    "yf": "Recommended for many areas."
+  },
+  "EC": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in the Amazon (Orellana, Sucumbíos) and the coastal lowlands. None in Quito, the highlands, or the Galápagos.",
+    "yf": "Recommended for the Amazon. Not needed for the Galápagos or the highlands."
+  },
+  "VE": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in widespread rural and Amazon areas, including the Angel Falls area. None in Caracas.",
+    "yf": "Recommended for most areas."
+  },
+  "PA": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk east of the Canal (Darién, Guna Yala, eastern Panamá province). Only rare cases in Panama City or the Canal area.",
+    "yf": "Recommended for the mainland east of the Canal Zone. Not Panama City, the west, or the San Blas Islands."
+  },
+  "PY": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": "Recommended for most areas."
+  },
+  "AR": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": "Recommended for Corrientes and Misiones provinces, which include Iguazú Falls. Not required for entry."
+  },
+  "CL": {
+    "rec": [
+      "Hepatitis A"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "MX": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in some rural southern areas (Chiapas, Campeche, and southern Chihuahua). None in the resort areas (Cancún, Riviera Maya) or along the US border.",
+    "yf": false
+  },
+  "CR": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in Alajuela and Limón provinces. None in San José or the main Pacific tourist areas.",
+    "yf": false
+  },
+  "GT": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in rural areas below about 5,000 feet (Escuintla, Alta Verapaz, Izabal). None in Guatemala City, Antigua, or Lake Atitlán.",
+    "yf": false
+  },
+  "DO": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": "Risk in some provinces, including La Altagracia (Punta Cana), Azua, San Juan, and Santo Domingo. Rare elsewhere.",
+    "yf": false
+  },
+  "FJ": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid"
+    ],
+    "malaria": false,
+    "yf": false
+  },
+  "PG": {
+    "rec": [
+      "Hepatitis A",
+      "Typhoid",
+      "Japanese encephalitis"
+    ],
+    "malaria": "Risk in all areas (high).",
+    "yf": false
+  }
+}
